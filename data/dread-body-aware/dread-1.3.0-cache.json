@@ -409394,8 +409394,438 @@
           "vulnerability": 0
         }
       }
+    },
+    "1238713f440f690e9acc": {
+      "storyId": "1238713f440f690e9acc",
+      "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
+      "source": "The Guardian AI",
+      "published": "2026-11-28T08:00:34.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "ec087c76938f2ce53dae3de3",
+      "bodyFingerprint": "900531dfcaad830134d596c1",
+      "bodyCharacterCount": 6197,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-28T13:04:15.660Z",
+      "assessment": {
+        "centralEvent": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Explore more on these topics Hospitality industry AI (artificial intelligence) Meta Chatbots Restaurants Food Food & drink industry news Share Reuse this content More on this story More on this story AI labs sitting on ‘bombshell’ revelatio",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 35,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6277a1a353e33fcd9205": {
+      "storyId": "6277a1a353e33fcd9205",
+      "url": "https://mashable.com/tech/nov-28-askanymodel-ai-pro-plan-lifetime-subscription",
+      "title": "Black Friday pricing extended: Get lifetime access to AskAnyModel AI Pro for $27.97",
+      "source": "Mashable AI",
+      "published": "2026-11-28T09:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2f794380531b78615408dcd7",
+      "bodyFingerprint": "871736f0dad3a94c3713336f",
+      "bodyCharacterCount": 3995,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-28T13:04:15.669Z",
+      "assessment": {
+        "centralEvent": "Black Friday pricing extended: Get lifetime access to AskAnyModel AI Pro for $27.97",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Up to 2 messages/day.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 36,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "43f9e58dd7798c2e1504": {
+      "storyId": "43f9e58dd7798c2e1504",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai",
+      "title": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst",
+      "source": "The Guardian AI",
+      "published": "2026-11-28T07:00:34.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "6dae49e50cfdfaad18cf8666",
+      "bodyFingerprint": "5c9aa4972f99219778839fbb",
+      "bodyCharacterCount": 7489,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-28T13:04:15.673Z",
+      "assessment": {
+        "centralEvent": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "ShieldFont uses a dictionary of nearly 12,000 words that it scrambles when they are detected in writing, in such a way that the result seems grammatically and semantically legible, all while actually being nonsense.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 56,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "706ea6928c481bd862d8": {
+      "storyId": "706ea6928c481bd862d8",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_campaign=rss&at_medium=RSS",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "source": "BBC News AI",
+      "published": "2026-11-28T11:35:34.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "9bc3b587500ce49d80e8d9c7",
+      "bodyFingerprint": "c8b29e8abb391ec82096d2e5",
+      "bodyCharacterCount": 2974,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-28T13:04:15.678Z",
+      "assessment": {
+        "centralEvent": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image source, Reuters By Amy Walker Published 1 hour ago ChatGPT-maker OpenAI has counter-sued Apple, alleging that the iPhone maker stole trade secrets through a former employee.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 16,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "bd0ed2699aaa42692176": {
+      "storyId": "bd0ed2699aaa42692176",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn",
+      "source": "The Guardian AI",
+      "published": "2026-11-28T05:00:30.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4b71ce8b5574fdcf277ad5c4",
+      "bodyFingerprint": "0bf1ce928242ee5a02e9c0fb",
+      "bodyCharacterCount": 7661,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-28T13:04:15.685Z",
+      "assessment": {
+        "centralEvent": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "If this happened, then spy agencies, governments, banks and private companies could be forced to very suddenly update the foundations of how they communicate, or risk extremely sensitive information being widely exposed.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Explore more on these topics AI (artificial intelligence) Hacking Computing news Share Reuse this content More on this story More on this story ‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings South Korean",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "title",
+            "excerpt": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 44,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.18,
+        "rawScore": 48.18,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "18efd8547a8dca89dee2": {
+      "storyId": "18efd8547a8dca89dee2",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
+      "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
+      "source": "The Guardian AI",
+      "published": "2026-11-28T05:00:30.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2a176435d28b38d0b51188e3",
+      "bodyFingerprint": "05f17bf803f535e1a1792b13",
+      "bodyCharacterCount": 5923,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-28T13:04:15.695Z",
+      "assessment": {
+        "centralEvent": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "These proofs have not been fully verified by humans, but they have been verified by a rigorous coding language called Lean, so mathematicians think they are likely to be substantive.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 53,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "d3a1874eaee4953bfafb": {
+      "storyId": "d3a1874eaee4953bfafb",
+      "url": "https://www.inc.com/dan-schawbel/ai-is-saving-workers-time-so-why-might-they-be-working-more/91441421",
+      "title": "AI Is Saving Workers Time. So Why Might They Be Working More?",
+      "source": "Inc. AI",
+      "published": "2026-11-28T04:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "883471b5e0c6f17ccc771c10",
+      "bodyFingerprint": "34492b1f42e8aaf2562035d2",
+      "bodyCharacterCount": 56,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-11-28T13:04:15.709Z",
+      "assessment": {
+        "centralEvent": "AI Is Saving Workers Time. So Why Might They Be Working More?",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 6,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-11-28T03:56:04.418Z"
+  "updatedAt": "2026-11-28T13:04:15.709Z"
 }
