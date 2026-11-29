@@ -410490,8 +410490,62 @@
           "vulnerability": 0
         }
       }
+    },
+    "279403dd72f043dae075": {
+      "storyId": "279403dd72f043dae075",
+      "url": "https://news.sky.com/story/students-will-be-taught-about-financial-scams-and-ai-in-major-curriculum-overhaul-13617855",
+      "title": "Students will be taught about financial scams and AI in curriculum overhaul",
+      "source": "Sky News AI",
+      "published": "2026-11-29T00:28:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "cbff07d6594ad20b42ded929",
+      "bodyFingerprint": "56692c8a3e2bcb2e6eed91b6",
+      "bodyCharacterCount": 165,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-11-29T02:07:50.629Z",
+      "assessment": {
+        "centralEvent": "Students will be taught about financial scams and AI in curriculum overhaul",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-11-28T20:57:42.988Z"
+  "updatedAt": "2026-11-29T02:07:50.630Z"
 }
