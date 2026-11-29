@@ -410697,8 +410697,769 @@
           "vulnerability": 0
         }
       }
+    },
+    "205e57d24e23ea852e19": {
+      "storyId": "205e57d24e23ea852e19",
+      "url": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+      "title": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
+      "source": "The Guardian AI",
+      "published": "2026-11-29T15:00:11.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f82f9b32d3ad67fbbe251d0c",
+      "bodyFingerprint": "98139b4a20eedfa1908b9078",
+      "bodyCharacterCount": 5419,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-29T19:18:16.372Z",
+      "assessment": {
+        "centralEvent": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "title",
+            "excerpt": "This US small business hasn’t laid off anyone in over 75 years.",
+            "matchedRule": "/\\b(?:lost jobs|job losses|laid off|displaced workers?|denied benefits?)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "South Korean minister quits after AI cheating scandal engulfs university exams Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day of trading AI demand will push up interest rates around the world, IMF head warns Acto",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "His company, the Marks Group PC, provides technology and financial management services to SMBs in the US and abroad Explore more on these topics US small business Opinion AI (artificial intelligence) comment Share Reuse this content More on",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 52,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.18,
+        "rawScore": 48.18,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "357dfc9cdadffc92dfd9": {
+      "storyId": "357dfc9cdadffc92dfd9",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "source": "TechCrunch AI",
+      "published": "2026-11-29T15:36:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "6efcf9f3e1f791d7697c7349",
+      "bodyFingerprint": "2eab9c17d3e9a797de002257",
+      "bodyCharacterCount": 5919,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-29T19:18:16.381Z",
+      "assessment": {
+        "centralEvent": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "As Virani chose to focus on his health and family and uncertainty over when he would return, investors decided to cancel the round and revisit funding upon his return, leaving the financial due diligence incomplete, the spokesperson told Te",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Rocket’s website shows its shutdown date Image Credits: Jagmeet Singh / TechCrunch Last week, Indian outlet Moneycontrol reported that Rocket’s efforts to raise fresh funding had fallen through after financial due diligence reportedly uncov",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "In a notice emailed to its users, Rocket said it would shut down on December 31 and urged them to download their code and data before that date.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 3,
+            "source": "body",
+            "excerpt": "At the time of its seed funding announcement, Rocket co-founder and CEO Vishal Virani told TechCrunch that the startup had surpassed 400,000 users and reached $4.5 million in annual recurring revenue.",
+            "matchedRule": "/\\b(?:repeated|recurring|ongoing pattern|pattern of|again and again)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 37,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.59,
+        "rawScore": 26.59,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.235,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 1,
+          "recurrence": 3,
+          "vulnerability": 0
+        }
+      }
+    },
+    "f29b63b92c579a5d5bb5": {
+      "storyId": "f29b63b92c579a5d5bb5",
+      "url": "https://www.theguardian.com/technology/2026/nov/29/ai-may-not-have-a-soul-but-our-encounters-with-it-may-transform-ours",
+      "title": "AI may not have a soul, but our encounters with it may transform ours | Letter",
+      "source": "The Guardian AI",
+      "published": "2026-11-29T17:59:01.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "51273708fc04c265f641d8fe",
+      "bodyFingerprint": "0251ca1418793cee86a68851",
+      "bodyCharacterCount": 1899,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-29T19:18:16.387Z",
+      "assessment": {
+        "centralEvent": "AI may not have a soul, but our encounters with it may transform ours | Letter",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "That seems to me a question worthy of serious theological attention.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 27,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "305c846b2a246b3c0452": {
+      "storyId": "305c846b2a246b3c0452",
+      "url": "https://www.inc.com/rachel-suleymanov/ai-expected-reduce-engineering-jobs-software-company-it-created-more/91438296",
+      "title": "AI Was Expected to Reduce Engineering Jobs. But at This Software Company, It Created More",
+      "source": "Inc. AI",
+      "published": "2026-11-29T14:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "8b2800f928cb3106e648214d",
+      "bodyFingerprint": "1a6feb86ae6fb81f462c6754",
+      "bodyCharacterCount": 143,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-11-29T19:18:16.417Z",
+      "assessment": {
+        "centralEvent": "AI Was Expected to Reduce Engineering Jobs. But at This Software Company, It Created More",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 6,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "22750a9ab7315834e9dc": {
+      "storyId": "22750a9ab7315834e9dc",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+      "title": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
+      "source": "The Guardian AI",
+      "published": "2026-11-29T13:00:11.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "90edcfb9b19d97377933e7ce",
+      "bodyFingerprint": "37fbe678d07f90462e7a06f9",
+      "bodyCharacterCount": 6706,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-29T19:18:16.421Z",
+      "assessment": {
+        "centralEvent": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Without the staggeringly wasteful surveillance work of an AI agent constantly sorting through my unnavigable emails, I would have missed the commissioning note completely.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "It looks for a particular restaurant reservation slot for me every 15 minutes for seven hours, and a human friend nabs it through non-AI means with ease.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Amazon sees it as a competitor and has blocked it from making purchases, while Walmart, Marks & Spencer, Sainsbury’s and Ocado are signed up as partners.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 4,
+            "source": "body",
+            "excerpt": "As another experiment, every day Muse sends me hundreds of job vacancies suitable for journalists and other job-seekers looking for work in the AI industry because the AI industry has destroyed their own job security.",
+            "matchedRule": "/\\b(?:widespread and continuous|continuously occurring|every day|daily occurrence)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 48,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.02,
+        "rawScore": 48.02,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.365,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 1,
+          "recurrence": 4,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9d7d34e243ed264961f0": {
+      "storyId": "9d7d34e243ed264961f0",
+      "url": "https://www.inc.com/temilola-agbede/etsy-ai-clause-backlash-brand-exit-plan/91443124",
+      "title": "The Etsy AI Clause Backlash Proves Why Every Brand Needs an Exit Plan",
+      "source": "Inc. AI",
+      "published": "2026-11-29T14:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "85c6d0df2f9480a1735dcfbf",
+      "bodyFingerprint": "2eb0ea20dc73f7e0a356335f",
+      "bodyCharacterCount": 162,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-11-29T19:18:16.433Z",
+      "assessment": {
+        "centralEvent": "The Etsy AI Clause Backlash Proves Why Every Brand Needs an Exit Plan",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "title",
+            "excerpt": "The Etsy AI Clause Backlash Proves Why Every Brand Needs an Exit Plan",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 24,
+        "rawScore": 24,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "c89615b10740b867d2fa": {
+      "storyId": "c89615b10740b867d2fa",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+      "title": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
+      "source": "ScienceDaily Technology",
+      "published": "2026-11-29T13:07:19.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "807054e0f59ca0a504182083",
+      "bodyFingerprint": "175575d8a7c009c7163538fd",
+      "bodyCharacterCount": 11037,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-29T19:18:16.665Z",
+      "assessment": {
+        "centralEvent": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "These specially engineered materials can passively control vibrations at surfaces exposed to flowing fluids, including air.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Hussein has now demonstrated that arranging these structures in a coiled configuration allows them to influence vibrations across multiple frequencies.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "In 2011, he co-founded the Phononics 20xx conference series, which has since become a prominent international gathering for researchers in the field.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Experimental Nose Drops Restore Youthful Memory in Mice",
+            "matchedRule": "/\\b(?:substantial effort|costly recovery|rebuild|restore|remediation|months to recover)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "A commercial airplane can burn more than 10,000 gallons of jet fuel during a single cross-country flight.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 72,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.78,
+        "rawScore": 48.78,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.435,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 3,
+          "reach": 4,
+          "reversibility": 2,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "7fe5a12658c19c7c0c6f": {
+      "storyId": "7fe5a12658c19c7c0c6f",
+      "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+      "title": "Who will reap the riches of the AI Gilded Age?",
+      "source": "The Guardian AI",
+      "published": "2026-11-29T11:00:07.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "440f386907e097f8646b8d78",
+      "bodyFingerprint": "e5738701720bae8a01565a36",
+      "bodyCharacterCount": 7430,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-29T19:18:16.681Z",
+      "assessment": {
+        "centralEvent": "Who will reap the riches of the AI Gilded Age?",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Explore more on these topics Anthropic AI (artificial intelligence) The super-rich US income inequality IPOs Dario Amodei Technology sector analysis Share Reuse this content More on this story More on this story AI labs sitting on ‘bombshel",
+            "matchedRule": "/\\b(?:lost jobs|job losses|laid off|displaced workers?|denied benefits?)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "South Korean minister quits after AI cheating scandal engulfs university exams Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day of trading AI demand will push up interest rates around the world, IMF head warns Acto",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Explore more on these topics Anthropic AI (artificial intelligence) The super-rich US income inequality IPOs Dario Amodei Technology sector analysis Share Reuse this content More on this story More on this story AI labs sitting on ‘bombshel",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 55,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.18,
+        "rawScore": 48.18,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b7603bc3255fab83b4c8": {
+      "storyId": "b7603bc3255fab83b4c8",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+      "title": "Black hole collisions may obey a surprisingly simple law of nature",
+      "source": "ScienceDaily Technology",
+      "published": "2026-11-29T11:03:12.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "e2a9e254ded407146f36fc68",
+      "bodyFingerprint": "a109a4037589124fe2ef7582",
+      "bodyCharacterCount": 12193,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-29T19:18:16.709Z",
+      "assessment": {
+        "centralEvent": "Black hole collisions may obey a surprisingly simple law of nature",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "summary",
+            "excerpt": "Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.",
+            "matchedRule": "/\\b(?:investigation|researchers?|officials?|court|regulator)\\b.*\\b(?:found|concluded|reported|ruled)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 69,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ffa32598ef05b967ee71": {
+      "storyId": "ffa32598ef05b967ee71",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+      "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+      "source": "ScienceDaily Technology",
+      "published": "2026-11-29T12:55:28.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "92fbe7d3edee4037fb6d63ee",
+      "bodyFingerprint": "a291a869e29f5b84e66b8f15",
+      "bodyCharacterCount": 10206,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-29T19:18:16.714Z",
+      "assessment": {
+        "centralEvent": "Ice at Mars’ north pole is far cleaner than scientists thought",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Researchers discovered layers of relatively clean ice separated by dustier layers, with dust concentrations closer to 3% rather than 25% in exposed older ice.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Researchers discovered layers of relatively clean ice separated by dustier layers, with dust concentrations closer to 3% rather than 25% in exposed older ice.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The view is based on images taken by ESA’s Mars Express and generated using elevation data from the Mars Orbiter Laser Altimeter (MOLA) on board the NASA Mars Global Surveyor mission.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Experimental Nose Drops Restore Youthful Memory in Mice",
+            "matchedRule": "/\\b(?:substantial effort|costly recovery|rebuild|restore|remediation|months to recover)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 75,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 49.01,
+        "rawScore": 49.01,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.455,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 2,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6e3f1dc2aa848823c334": {
+      "storyId": "6e3f1dc2aa848823c334",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+      "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+      "source": "ScienceDaily Technology",
+      "published": "2026-11-29T11:26:47.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "382b69f6e9f33ff7afa3da14",
+      "bodyFingerprint": "7d978d38bb34984dad59a17a",
+      "bodyCharacterCount": 9882,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-29T19:18:16.779Z",
+      "assessment": {
+        "centralEvent": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "19, 2025  Researchers have found a way to make “dark excitons”—normally invisible quantum states of light—shine dramatically brighter by trapping them inside a tiny gold-nanotube optical cavity.",
+            "matchedRule": "/\\b(?:investigation|researchers?|officials?|court|regulator)\\b.*\\b(?:found|concluded|reported|ruled)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 70,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-11-29T10:28:56.372Z"
+  "updatedAt": "2026-11-29T19:18:16.779Z"
 }
