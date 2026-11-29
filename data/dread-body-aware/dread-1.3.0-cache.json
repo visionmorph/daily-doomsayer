@@ -410544,8 +410544,161 @@
           "vulnerability": 0
         }
       }
+    },
+    "9d4e9c562e57fd093649": {
+      "storyId": "9d4e9c562e57fd093649",
+      "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+      "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+      "source": "The Guardian AI",
+      "published": "2026-11-29T06:00:03.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "818c3c46b91eb8189749888a",
+      "bodyFingerprint": "eb61923bf184c37504db4569",
+      "bodyCharacterCount": 8476,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-29T10:28:56.334Z",
+      "assessment": {
+        "centralEvent": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The pressure has not let up.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "It’s not just for mathematicians, it’s for everybody.” Explore more on these topics Mathematics AI (artificial intelligence) Anthropic OpenAI Research news Share Reuse this content More on this story More on this story AI labs sitting on ‘b",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "It’s not just for mathematicians, it’s for everybody.” Explore more on these topics Mathematics AI (artificial intelligence) Anthropic OpenAI Research news Share Reuse this content More on this story More on this story AI labs sitting on ‘b",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 1,
+            "source": "body",
+            "excerpt": "But he swiftly recovered.",
+            "matchedRule": "/\\b(?:patched|fixed|restored|recovered|reversible|quickly resolved)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 68,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.59,
+        "rawScore": 28.59,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.4175,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 1,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "df3cb7fa35d92c357a82": {
+      "storyId": "df3cb7fa35d92c357a82",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_campaign=rss&at_medium=RSS",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "source": "BBC News AI",
+      "published": "2026-11-29T02:28:05.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "aa4fa3069b87a824f1385d02",
+      "bodyFingerprint": "f34ecc097bbe16927fbff346",
+      "bodyCharacterCount": 2326,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-29T10:28:56.372Z",
+      "assessment": {
+        "centralEvent": "Google halts 'illegal construction' of Belgian AI data centre",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image source, AFP via Getty Images By Victoria Bourne BBC News Published 8 hours ago Google has halted what Belgian authorities called the \"illegal construction\" of an artificial intelligence (AI) data centre.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 3 supported factors; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 17,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.05,
+        "rawScore": 25.05,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.095,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 1,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-11-29T02:07:50.630Z"
+  "updatedAt": "2026-11-29T10:28:56.372Z"
 }
