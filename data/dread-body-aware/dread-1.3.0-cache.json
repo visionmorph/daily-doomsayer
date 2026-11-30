@@ -411458,8 +411458,324 @@
           "vulnerability": 0
         }
       }
+    },
+    "a3fee5fc8afbd7315b29": {
+      "storyId": "a3fee5fc8afbd7315b29",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "source": "TechCrunch AI",
+      "published": "2026-11-29T21:54:57.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "15d9f4fbb62f2841e3d1b2e8",
+      "bodyFingerprint": "8dbb744fd2fd910207707640",
+      "bodyCharacterCount": 6505,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-30T01:56:54.711Z",
+      "assessment": {
+        "centralEvent": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Xpanceo has demonstrated more than 28 working prototypes, including AR displays, biosensing and integrated power systems, the CTO said.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 43,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8e4bba6cb4448b8e0e4d": {
+      "storyId": "8e4bba6cb4448b8e0e4d",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "source": "TechCrunch AI",
+      "published": "2026-11-29T21:29:31.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4bc9686c2d8cb44912dc2221",
+      "bodyFingerprint": "896b33e4a248c7723ad796dd",
+      "bodyCharacterCount": 3536,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-30T01:56:54.718Z",
+      "assessment": {
+        "centralEvent": "Whatever you do with AI, don’t use it to secretly record your dates",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 20,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "512e6210ed674ab4cd62": {
+      "storyId": "512e6210ed674ab4cd62",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "source": "The Verge AI",
+      "published": "2026-11-29T21:43:48.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "8999e2e81cb67603b92a9bca",
+      "bodyFingerprint": "66bb5f9a5ac3406e52e3b527",
+      "bodyCharacterCount": 3972,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-30T01:56:54.730Z",
+      "assessment": {
+        "centralEvent": "Jensen Huang scheduled to testify before Congress this week",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "But even Republicans have expressed skepticism about Huang’s return as Nvidia CEO and President Trump’s alleged pressure campaign to have him reinstated.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Dominic Preston Nov 26 Most Popular Most Popular The best Cyber Monday deals you can already shop Almost every great Black Friday deal is still available You can get a Pixel 11 Pro for what flagship phones used to cost People are pissed abo",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Dominic Preston Nov 26 Now Nvidia’s stopped sending chips to Southeast Asia too.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 24,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.7,
+        "rawScore": 26.7,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.245,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "cfa42965cd661db89ee7": {
+      "storyId": "cfa42965cd661db89ee7",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_campaign=rss&at_medium=RSS",
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "source": "BBC News AI",
+      "published": "2026-11-29T20:59:29.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "64d67dfbd45b3f9496f86765",
+      "bodyFingerprint": "889aabbbaf74ce335161864a",
+      "bodyCharacterCount": 5707,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-30T01:56:54.739Z",
+      "assessment": {
+        "centralEvent": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Ashlie Bolton, head of fraud risk at Starling Bank, said retailers must remain vigilant, especially if they have refund without return policies. \"They only need to succeed occasionally to make a profit... granting refunds without checking o",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image source, Supplied Image caption, Mollie Warrington, who provided the BBC with the image, said the clay looked too lumpy along the edges, and the piece on the right looks too large to be from one of her mugs By Kate Morgan Wales communi",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Image source, Supplied Image caption, Mollie Warrington, who provided the BBC with the image, said the clay looked too lumpy along the edges, and the piece on the right looks too large to be from one of her mugs By Kate Morgan Wales communi",
+            "matchedRule": "/\\b(?:one|single|individual|local)\\b.*\\b(?:person|organization|company|system|community|incident)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 20,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.7,
+        "rawScore": 46.7,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.245,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4050922ccba3e3337ac2": {
+      "storyId": "4050922ccba3e3337ac2",
+      "url": "https://mashable.com/tech/claude-users-claim-ai-chatbot-sabotaging-their-work-anthropic-denies",
+      "title": "Claude users claim the AI chatbot is sabotaging their work",
+      "source": "Mashable AI",
+      "published": "2026-11-29T19:45:03.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "aa8928fa4cc910d5ee5e00b0",
+      "bodyFingerprint": "2fae0d405d579ee8a7745676",
+      "bodyCharacterCount": 4796,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-30T01:56:54.811Z",
+      "assessment": {
+        "centralEvent": "Claude users claim the AI chatbot is sabotaging their work",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "These users, who appear to be mostly researchers and developers, have shared screenshots of Claude refusing to perform certain tasks or performing requests incorrectly.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 26,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-11-29T19:18:16.779Z"
+  "updatedAt": "2026-11-30T01:56:54.811Z"
 }
