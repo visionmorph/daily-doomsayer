@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-11-29T19:00:00.000Z",
+  "generatedAt": "2026-11-30T01:00:00.000Z",
   "daily": [
     {
       "period": "2026-11-29",
@@ -17,11 +17,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "https://www.sciencedaily.com/images/1920/australia-nullarbor-plain-caves.webp",
           "peak": 69.28,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-11-29",
           "firstObservedAt": "2026-11-29T10:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 69.28
         },
         {
@@ -31,11 +31,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Ars Technica AI",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2284791219-1024x648.jpg",
           "peak": 52.22,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-11-29",
           "firstObservedAt": "2026-11-29T10:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 52.22
         },
         {
@@ -45,11 +45,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-11-29",
           "firstObservedAt": "2026-11-29T10:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 51.23
         },
         {
@@ -59,11 +59,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-Datacenter-Health-01-press.jpg?itok=GrhdbTzT",
           "peak": 49.83,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-11-29",
           "firstObservedAt": "2026-11-29T10:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 49.83
         },
         {
@@ -73,11 +73,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/master/pass/GettyImages-2306037065.jpg",
           "peak": 49.09,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-11-29",
           "firstObservedAt": "2026-11-29T10:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 49.09
         },
         {
@@ -87,12 +87,40 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/B_V4.jpg",
           "peak": 49.01,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-11-29",
           "firstObservedAt": "2026-11-29T10:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 49.01
+        },
+        {
+          "storyId": "ffa32598ef05b967ee71",
+          "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+          "source": "ScienceDaily Technology",
+          "image": "",
+          "peak": 49.01,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-11-29",
+          "firstObservedAt": "2026-11-30T01:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
+          "average": 49.01
+        },
+        {
+          "storyId": "c89615b10740b867d2fa",
+          "title": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+          "source": "ScienceDaily Technology",
+          "image": "",
+          "peak": 48.78,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-11-29",
+          "firstObservedAt": "2026-11-30T01:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
+          "average": 48.78
         },
         {
           "storyId": "7109319592d6c390603d",
@@ -101,11 +129,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 48.59,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-11-29",
           "firstObservedAt": "2026-11-29T10:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 48.59
         },
         {
@@ -115,40 +143,12 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-Math-AI-01-press.jpg?itok=kKHwiUOm",
           "peak": 48.51,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-11-29",
           "firstObservedAt": "2026-11-29T10:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 48.51
-        },
-        {
-          "storyId": "2f60d24207b6324a64a6",
-          "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-          "source": "ScienceDaily Technology",
-          "image": "",
-          "peak": 48.51,
-          "observations": 2,
-          "daysTracked": 1,
-          "peakDate": "2026-11-29",
-          "firstObservedAt": "2026-11-29T10:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
-          "average": 48.51
-        },
-        {
-          "storyId": "58eb837256d0180b82a8",
-          "title": "Trump is destroying the rule of law in the US – to protect himself and the tech titans he worships as new gods | Jonathan Freedland",
-          "url": "https://www.theguardian.com/commentisfree/2026/nov/27/donald-trump-destroying-us-law-tech-titans-jensen-huang-nvidia",
-          "source": "The Guardian AI",
-          "image": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/254_0_3291_2633/master/3291.jpg?width=800&dpr=2&s=none&crop=none",
-          "peak": 48.45,
-          "observations": 1,
-          "daysTracked": 1,
-          "peakDate": "2026-11-29",
-          "firstObservedAt": "2026-11-29T10:00:00.000Z",
-          "lastObservedAt": "2026-11-29T10:00:00.000Z",
-          "average": 48.45
         }
       ]
     },
@@ -13373,11 +13373,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "https://www.sciencedaily.com/images/1920/australia-nullarbor-plain-caves.webp",
           "peak": 69.28,
-          "observations": 9,
+          "observations": 10,
           "daysTracked": 4,
           "peakDate": "2026-11-26",
           "firstObservedAt": "2026-11-27T02:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 69.28
         },
         {
@@ -13387,11 +13387,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Ars Technica AI",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2284791219-1024x648.jpg",
           "peak": 52.22,
-          "observations": 16,
+          "observations": 17,
           "daysTracked": 6,
           "peakDate": "2026-11-24",
           "firstObservedAt": "2026-11-24T10:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 52.22
         },
         {
@@ -13401,11 +13401,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 18,
+          "observations": 19,
           "daysTracked": 7,
           "peakDate": "2026-11-23",
           "firstObservedAt": "2026-11-23T12:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 51.23
         },
         {
@@ -13415,11 +13415,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-Datacenter-Health-01-press.jpg?itok=GrhdbTzT",
           "peak": 49.83,
-          "observations": 18,
+          "observations": 19,
           "daysTracked": 7,
           "peakDate": "2026-11-23",
           "firstObservedAt": "2026-11-23T12:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 49.83
         },
         {
@@ -13457,11 +13457,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/master/pass/GettyImages-2306037065.jpg",
           "peak": 49.09,
-          "observations": 13,
+          "observations": 14,
           "daysTracked": 5,
           "peakDate": "2026-11-25",
           "firstObservedAt": "2026-11-25T15:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 49.09
         },
         {
@@ -13471,11 +13471,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/B_V4.jpg",
           "peak": 49.01,
-          "observations": 18,
+          "observations": 19,
           "daysTracked": 7,
           "peakDate": "2026-11-23",
           "firstObservedAt": "2026-11-23T12:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 49.01
         },
         {
@@ -15475,11 +15475,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "https://www.sciencedaily.com/images/1920/australia-nullarbor-plain-caves.webp",
           "peak": 69.28,
-          "observations": 9,
+          "observations": 10,
           "daysTracked": 4,
           "peakDate": "2026-11-26",
           "firstObservedAt": "2026-11-27T02:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 69.28
         },
         {
@@ -15489,11 +15489,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Ars Technica AI",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2284791219-1024x648.jpg",
           "peak": 52.22,
-          "observations": 16,
+          "observations": 17,
           "daysTracked": 6,
           "peakDate": "2026-11-24",
           "firstObservedAt": "2026-11-24T10:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 52.22
         },
         {
@@ -15517,11 +15517,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 95,
+          "observations": 96,
           "daysTracked": 29,
           "peakDate": "2026-11-01",
           "firstObservedAt": "2026-11-01T07:00:00.000Z",
-          "lastObservedAt": "2026-11-29T19:00:00.000Z",
+          "lastObservedAt": "2026-11-30T01:00:00.000Z",
           "average": 51.23
         }
       ]
