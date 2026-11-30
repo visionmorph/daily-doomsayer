@@ -411774,8 +411774,708 @@
           "vulnerability": 0
         }
       }
+    },
+    "6a039af339b2b4b6e935": {
+      "storyId": "6a039af339b2b4b6e935",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_campaign=rss&at_medium=RSS",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "source": "BBC News AI",
+      "published": "2026-11-30T10:17:10.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "86dda10c6e04191b898c188a",
+      "bodyFingerprint": "b292203b791eaba2246e8f8f",
+      "bodyCharacterCount": 5533,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-30T11:41:33.774Z",
+      "assessment": {
+        "centralEvent": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The hearing is behind closed doors, but it is still a dressing down for a man seen as beyond criticism only a matter of weeks ago.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image source, Getty Images By Michael Race Business reporter Published 30 November 2026, 06:02 GMT Updated 1 hour ago Jensen Huang was reinstated to the top job at Nvidia just 11 days after resigning in disgrace, but the saga is far from ov",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "On Tuesday, he will appear before US Congress to answer questions related to a string of events that moved global markets and raised serious concerns about national security.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 48,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.18,
+        "rawScore": 28.18,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "c4a79d2e00603b2269e2": {
+      "storyId": "c4a79d2e00603b2269e2",
+      "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_campaign=rss&at_medium=RSS",
+      "title": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
+      "source": "BBC News AI",
+      "published": "2026-11-30T09:03:40.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "173d26710dd8ee312e73760a",
+      "bodyFingerprint": "c78c5a2806aa27601dc026b5",
+      "bodyCharacterCount": 7516,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-30T11:41:33.788Z",
+      "assessment": {
+        "centralEvent": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Gove told BBC Radio 4's Today programme that the new changes risked steering some pupils away from academic subjects. \"The danger is that, at an early stage, subjects like geography, history and modern foreign languages are seen as somehow ",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image source, Gemma Laister / BBC By Branwen Jeffreys , Education Editor and Hope Rhodes , Education Producer Published 30 November 2026, 00:09 GMT Updated 2 hours ago The biggest change in England's schools for more than a decade will see ",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Image source, Gemma Laister / BBC Image caption, Some Year 10 pupils in Wigan learn construction skills alongside their GCSEs The current national curriculum in England, which describes the detail of what pupils should study in different su",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 42,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.68,
+        "rawScore": 27.68,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.335,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "2cf6f60b61c28595febc": {
+      "storyId": "2cf6f60b61c28595febc",
+      "url": "https://www.politico.eu/article/eu-must-lead-on-robotics-commission-ai-envoy-says",
+      "title": "EU must lead on robotics, Commission AI envoy says",
+      "source": "POLITICO Europe AI",
+      "published": "2026-11-30T11:17:15.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d6cd9adf867cea7dceff7129",
+      "bodyFingerprint": "47a2ba2e48bacd296c29b4fb",
+      "bodyCharacterCount": 2519,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-30T11:41:33.810Z",
+      "assessment": {
+        "centralEvent": "EU must lead on robotics, Commission AI envoy says",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Jim Hagemann Snabe has unveiled his preliminary recommendations for deploying AI to yield the highest value for Europe.",
+            "matchedRule": "/\\b(?:still developing|preliminary|early findings?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 15,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9296bd02302dbb32f3c0": {
+      "storyId": "9296bd02302dbb32f3c0",
+      "url": "https://www.inc.com/sage-swaby/why-some-workers-thrive-under-ai-pressure-while-others-burn-out-according-to-psychology/91411672",
+      "title": "Why Some Workers Thrive Under AI Pressure While Others Burn Out, According to Psychology",
+      "source": "Inc. AI",
+      "published": "2026-11-30T08:30:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b96a1b5d00918497998b4068",
+      "bodyFingerprint": "9e9d499e6ba2270622018b29",
+      "bodyCharacterCount": 219,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-11-30T11:41:33.872Z",
+      "assessment": {
+        "centralEvent": "Why Some Workers Thrive Under AI Pressure While Others Burn Out, According to Psychology",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "title",
+            "excerpt": "Why Some Workers Thrive Under AI Pressure While Others Burn Out, According to Psychology",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "title",
+            "excerpt": "Why Some Workers Thrive Under AI Pressure While Others Burn Out, According to Psychology",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 2 supported factors; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 24.55,
+        "rawScore": 24.55,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6953996e567c010c9951": {
+      "storyId": "6953996e567c010c9951",
+      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai",
+      "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+      "source": "WIRED AI",
+      "published": "2026-11-30T07:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "79a9b06b48d064e44b0aa9c8",
+      "bodyFingerprint": "01a7ce2d50df5df88882ac2c",
+      "bodyCharacterCount": 10569,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-30T11:41:34.109Z",
+      "assessment": {
+        "centralEvent": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Close Banner 00 Days : 00 Hours : 00 Minutes : 00 Seconds Explore Now Unlimited Access for 24 Hours.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 93,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "33e5f23ea74e74a0be7c": {
+      "storyId": "33e5f23ea74e74a0be7c",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+      "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+      "source": "The Guardian AI",
+      "published": "2026-11-30T08:00:33.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f1fe03218f6f56959269f4c5",
+      "bodyFingerprint": "c0d844c2185a5ef384f72476",
+      "bodyCharacterCount": 3373,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-30T11:41:34.114Z",
+      "assessment": {
+        "centralEvent": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "John Enser, a copyright and media expert at the law firm CMS, said there were “no direct protections” for performers over digital replicas in the UK and any change would require legislation. skip past newsletter promotion after newsletter p",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "A proposal to relax copyright law to let AI companies use such content freely has been walked back by ministers after widespread opposition from the creative industries.",
+            "matchedRule": "/\\b(?:proposal|proposed|planned|considering|expects?|predicts?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 17,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 44.55,
+        "rawScore": 44.55,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "7a6e5005133ce8ef5377": {
+      "storyId": "7a6e5005133ce8ef5377",
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "source": "WIRED AI",
+      "published": "2026-11-30T08:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "00394fd1f2c42c85aee4d1f5",
+      "bodyFingerprint": "d09a2c34c2de88ec181c89f5",
+      "bodyCharacterCount": 9210,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-30T11:41:34.124Z",
+      "assessment": {
+        "centralEvent": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Make WIRED a preferred source in Google Andy Greenberg is a senior writer for WIRED covering hacking, cybersecurity, and surveillance.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Close Banner 00 Days : 00 Hours : 00 Minutes : 00 Seconds Explore Now Unlimited Access for 24 Hours.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "He’s the author of the books Tracers in the Dark: The Global Hunt for the Crime Lords of Cryptocurrency and Sandworm: A New Era of Cyberwar and the Hunt for the Kremlin's Most Dangerous Hackers .",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Finally, even its exotic encryption isn't actually implemented in the preview demonstration in a practical way yet: Due to an hour-long process required to generate the keys used in the Bel-0's encryption system, the demo version currently ",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 52,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.51,
+        "rawScore": 48.51,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.41,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "57b63e3d5097ec1ce6bf": {
+      "storyId": "57b63e3d5097ec1ce6bf",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+      "title": "Hear the eerily human AI bots cold calling Australians about their super",
+      "source": "The Guardian AI",
+      "published": "2026-11-30T06:00:30.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "199b52bf044637e4e4079a70",
+      "bodyFingerprint": "f89c1ce4c5d7038419feab76",
+      "bodyCharacterCount": 5020,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-30T11:41:34.131Z",
+      "assessment": {
+        "centralEvent": "Hear the eerily human AI bots cold calling Australians about their super",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The slip exposes what the corporate regulator is warning Australians to hang up on: the latest breed of lifelike AI cold callers, built to sound human.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Designed to generate leads for financial firms, bots like Alex make large volumes of calls, funnelling consumers toward advisers who encourage switching super funds, according to the Australian Securities and Investments Commission.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Airbnb guests freed from chores involving ‘significant effort’ under new global rules Fast-fashion giant Shein outperforms several Australian retailers on ethics, report says In test for Australia’s best dishwasher detergent, tablets triump",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 3 supported factors; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 24,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.05,
+        "rawScore": 25.05,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.095,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 1,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8d9145221ffc47cf2740": {
+      "storyId": "8d9145221ffc47cf2740",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "title": "A new model helps AI and humans team up effectively",
+      "source": "MIT News AI",
+      "published": "2026-11-30T05:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "5479116a428d09caae56f576",
+      "bodyFingerprint": "0e417abe350f0edb7a4af64c",
+      "bodyCharacterCount": 9971,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-30T11:41:34.224Z",
+      "assessment": {
+        "centralEvent": "A new model helps AI and humans team up effectively",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "In this case, the interface could surface the model’s uncertainty to the radiologist and prompt them to seek other information sources.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "For instance, the framework could be used to pinpoint situations where a radiologist would be likely to assume their incorrect diagnosis is verified because the AI agrees with them.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 1,
+            "source": "body",
+            "excerpt": "In situations with a low level of correlation neglect, one could encourage the human to use AI to increase their trust in the system.",
+            "matchedRule": "/\\b(?:one|single|individual|local)\\b.*\\b(?:person|organization|company|system|community|incident)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 54,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.14,
+        "rawScore": 26.14,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.195,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4d85576d185031ffc3bf": {
+      "storyId": "4d85576d185031ffc3bf",
+      "url": "https://www.politico.eu/sponsored-content/qa-inside-the-fight-against-ai-powered-travel-fraud",
+      "title": "Q&A: Inside the fight against AI-powered travel fraud",
+      "source": "POLITICO Europe AI",
+      "published": "2026-11-30T04:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "625b4c030e0cd0ce876a3039",
+      "bodyFingerprint": "416a8ddd15b63b566e283157",
+      "bodyCharacterCount": 9162,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-11-30T11:41:34.277Z",
+      "assessment": {
+        "centralEvent": "Q&A: Inside the fight against AI-powered travel fraud",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "title",
+            "excerpt": "Q&A: Inside the fight against AI-powered travel fraud",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The English is flawless, the logo is familiar and it wants your card details confirmed within 24 hours.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "body",
+            "excerpt": "A single booking often involves several systems and communication channels.",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "A single booking often involves several systems and communication channels.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 66,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.52,
+        "rawScore": 47.52,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.32,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 2,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-11-30T01:56:54.811Z"
+  "updatedAt": "2026-11-30T11:41:34.277Z"
 }
