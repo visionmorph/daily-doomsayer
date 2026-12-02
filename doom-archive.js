@@ -5,8 +5,153 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-01T19:00:00.000Z",
+  "generatedAt": "2026-12-02T16:00:00.000Z",
   "daily": [
+    {
+      "period": "2026-12-02",
+      "stories": [
+        {
+          "storyId": "3bf44cdfb8f59b7f06d5",
+          "title": "Kaiser Permanente nurses say technology is making their jobs — and patient care — worse",
+          "url": "https://themarkup.org/artificial-intelligence/2026/07/09/kaiser-permanente-nurses-say-technology-is-making-their-jobs-and-patient-care-worse",
+          "source": "The Markup AI",
+          "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
+          "peak": 51.23,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-02",
+          "firstObservedAt": "2026-12-02T16:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
+          "average": 51.23
+        },
+        {
+          "storyId": "71c4631f575b0ad325b2",
+          "title": "The Confessions of an AI Fraud Kingpin",
+          "url": "https://www.404media.co/the-confessions-of-an-ai-fraud-kingpin-onlyfake-owner-nazarenko/",
+          "source": "404 Media AI",
+          "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/B_V4.jpg",
+          "peak": 49.01,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-02",
+          "firstObservedAt": "2026-12-02T16:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
+          "average": 49.01
+        },
+        {
+          "storyId": "ca6e96fc737c80857e91",
+          "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+          "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+          "source": "The Guardian AI",
+          "image": "https://i.guim.co.uk/img/media/c7c7de55f0bcead7dde301d5c19330ea16bf1760/335_0_3335_2668/master/3335.jpg?width=800&dpr=2&s=none&crop=none",
+          "peak": 49.01,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-02",
+          "firstObservedAt": "2026-12-02T16:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
+          "average": 49.01
+        },
+        {
+          "storyId": "20b6191399d32c5074b3",
+          "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+          "source": "WIRED AI",
+          "image": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/master/pass/113026-Abtrophic.jpg",
+          "peak": 48.84,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-02",
+          "firstObservedAt": "2026-12-02T16:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
+          "average": 48.84
+        },
+        {
+          "storyId": "7109319592d6c390603d",
+          "title": "Character.AI’s December Bankruptcy Sale is Too Soon to Protect Kids’ Data",
+          "url": "https://techpolicy.press/characterai-december-bankruptcy-sale-is-too-soon-to-protect-kids-data",
+          "source": "Tech Policy Press AI",
+          "image": "",
+          "peak": 48.59,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-02",
+          "firstObservedAt": "2026-12-02T16:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
+          "average": 48.59
+        },
+        {
+          "storyId": "7a6e5005133ce8ef5377",
+          "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "source": "WIRED AI",
+          "image": "https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/master/pass/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif",
+          "peak": 48.51,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-02",
+          "firstObservedAt": "2026-12-02T16:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
+          "average": 48.51
+        },
+        {
+          "storyId": "29c6398dc2aba28f7ebb",
+          "title": "Following the “mathocalypse,” mathematicians consider the future",
+          "url": "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120",
+          "source": "MIT News AI",
+          "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-Math-AI-01-press.jpg?itok=kKHwiUOm",
+          "peak": 48.51,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-02",
+          "firstObservedAt": "2026-12-02T16:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
+          "average": 48.51
+        },
+        {
+          "storyId": "72f2e683df07d6e4e23d",
+          "title": "AI Chatbots Need the Guardrails Social Media Never Got",
+          "url": "https://techpolicy.press/ai-chatbots-need-the-guardrails-social-media-never-got",
+          "source": "Tech Policy Press AI",
+          "image": "",
+          "peak": 48.45,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-02",
+          "firstObservedAt": "2026-12-02T16:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
+          "average": 48.45
+        },
+        {
+          "storyId": "a8d6cfaec298d66393e8",
+          "title": "The Department of Justice Is Using AI Detector Pangram Against Defense Attorneys",
+          "url": "https://www.404media.co/the-department-of-justice-is-using-ai-detector-pangram-against-defense-attorneys/",
+          "source": "404 Media AI",
+          "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/CleanShot-2026-11-17-at-7.11.44-AM@2x.png",
+          "peak": 48.29,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-02",
+          "firstObservedAt": "2026-12-02T16:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
+          "average": 48.29
+        },
+        {
+          "storyId": "f5db67302c41ee979293",
+          "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+          "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News AI",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a73c/live/262cd5d0-ed5d-11f1-99b6-a35a62fa4264.jpg",
+          "peak": 48.18,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-02",
+          "firstObservedAt": "2026-12-02T16:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
+          "average": 48.18
+        }
+      ]
+    },
     {
       "period": "2026-12-01",
       "stories": [
@@ -13677,11 +13822,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 3,
-          "daysTracked": 2,
+          "observations": 4,
+          "daysTracked": 3,
           "peakDate": "2026-11-30",
           "firstObservedAt": "2026-11-30T11:00:00.000Z",
-          "lastObservedAt": "2026-12-01T19:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
           "average": 51.23
         },
         {
@@ -13719,11 +13864,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/B_V4.jpg",
           "peak": 49.01,
-          "observations": 3,
-          "daysTracked": 2,
+          "observations": 4,
+          "daysTracked": 3,
           "peakDate": "2026-11-30",
           "firstObservedAt": "2026-11-30T11:00:00.000Z",
-          "lastObservedAt": "2026-12-01T19:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
           "average": 49.01
         },
         {
@@ -13741,17 +13886,31 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "average": 49.01
         },
         {
+          "storyId": "ca6e96fc737c80857e91",
+          "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+          "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+          "source": "The Guardian AI",
+          "image": "https://i.guim.co.uk/img/media/c7c7de55f0bcead7dde301d5c19330ea16bf1760/335_0_3335_2668/master/3335.jpg?width=800&dpr=2&s=none&crop=none",
+          "peak": 49.01,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-02",
+          "firstObservedAt": "2026-12-02T16:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
+          "average": 49.01
+        },
+        {
           "storyId": "20b6191399d32c5074b3",
           "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
           "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/master/pass/113026-Abtrophic.jpg",
           "peak": 48.84,
-          "observations": 1,
-          "daysTracked": 1,
+          "observations": 2,
+          "daysTracked": 2,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-01T19:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
           "average": 48.84
         },
         {
@@ -13767,20 +13926,6 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "firstObservedAt": "2026-11-30T11:00:00.000Z",
           "lastObservedAt": "2026-12-01T19:00:00.000Z",
           "average": 48.78
-        },
-        {
-          "storyId": "7109319592d6c390603d",
-          "title": "Character.AI’s December Bankruptcy Sale is Too Soon to Protect Kids’ Data",
-          "url": "https://techpolicy.press/characterai-december-bankruptcy-sale-is-too-soon-to-protect-kids-data",
-          "source": "Tech Policy Press AI",
-          "image": "",
-          "peak": 48.59,
-          "observations": 3,
-          "daysTracked": 2,
-          "peakDate": "2026-11-30",
-          "firstObservedAt": "2026-11-30T11:00:00.000Z",
-          "lastObservedAt": "2026-12-01T19:00:00.000Z",
-          "average": 48.59
         }
       ]
     },
@@ -15826,11 +15971,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 1,
-          "daysTracked": 1,
+          "observations": 2,
+          "daysTracked": 2,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-01T19:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
           "average": 51.23
         },
         {
@@ -15848,6 +15993,20 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "average": 49.83
         },
         {
+          "storyId": "71c4631f575b0ad325b2",
+          "title": "The Confessions of an AI Fraud Kingpin",
+          "url": "https://www.404media.co/the-confessions-of-an-ai-fraud-kingpin-onlyfake-owner-nazarenko/",
+          "source": "404 Media AI",
+          "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/B_V4.jpg",
+          "peak": 49.01,
+          "observations": 2,
+          "daysTracked": 2,
+          "peakDate": "2026-12-01",
+          "firstObservedAt": "2026-12-01T19:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
+          "average": 49.01
+        },
+        {
           "storyId": "ffa32598ef05b967ee71",
           "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
           "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
@@ -15862,17 +16021,17 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "average": 49.01
         },
         {
-          "storyId": "71c4631f575b0ad325b2",
-          "title": "The Confessions of an AI Fraud Kingpin",
-          "url": "https://www.404media.co/the-confessions-of-an-ai-fraud-kingpin-onlyfake-owner-nazarenko/",
-          "source": "404 Media AI",
-          "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/B_V4.jpg",
+          "storyId": "ca6e96fc737c80857e91",
+          "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+          "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+          "source": "The Guardian AI",
+          "image": "https://i.guim.co.uk/img/media/c7c7de55f0bcead7dde301d5c19330ea16bf1760/335_0_3335_2668/master/3335.jpg?width=800&dpr=2&s=none&crop=none",
           "peak": 49.01,
           "observations": 1,
           "daysTracked": 1,
-          "peakDate": "2026-12-01",
-          "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-01T19:00:00.000Z",
+          "peakDate": "2026-12-02",
+          "firstObservedAt": "2026-12-02T16:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
           "average": 49.01
         },
         {
@@ -15882,11 +16041,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/master/pass/113026-Abtrophic.jpg",
           "peak": 48.84,
-          "observations": 1,
-          "daysTracked": 1,
+          "observations": 2,
+          "daysTracked": 2,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-01T19:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
           "average": 48.84
         },
         {
@@ -15910,11 +16069,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 48.59,
-          "observations": 1,
-          "daysTracked": 1,
+          "observations": 2,
+          "daysTracked": 2,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-01T19:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
           "average": 48.59
         },
         {
@@ -15924,11 +16083,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/master/pass/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif",
           "peak": 48.51,
-          "observations": 1,
-          "daysTracked": 1,
+          "observations": 2,
+          "daysTracked": 2,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-01T19:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
           "average": 48.51
         },
         {
@@ -15938,26 +16097,12 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-Math-AI-01-press.jpg?itok=kKHwiUOm",
           "peak": 48.51,
-          "observations": 1,
-          "daysTracked": 1,
+          "observations": 2,
+          "daysTracked": 2,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-01T19:00:00.000Z",
+          "lastObservedAt": "2026-12-02T16:00:00.000Z",
           "average": 48.51
-        },
-        {
-          "storyId": "72f2e683df07d6e4e23d",
-          "title": "AI Chatbots Need the Guardrails Social Media Never Got",
-          "url": "https://techpolicy.press/ai-chatbots-need-the-guardrails-social-media-never-got",
-          "source": "Tech Policy Press AI",
-          "image": "",
-          "peak": 48.45,
-          "observations": 1,
-          "daysTracked": 1,
-          "peakDate": "2026-12-01",
-          "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-01T19:00:00.000Z",
-          "average": 48.45
         }
       ]
     },
