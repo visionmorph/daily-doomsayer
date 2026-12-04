@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-04T09:00:00.000Z",
+  "generatedAt": "2026-12-04T19:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-04",
@@ -17,11 +17,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-04",
           "firstObservedAt": "2026-12-04T09:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
           "average": 51.23
         },
         {
@@ -31,11 +31,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/B_V4.jpg",
           "peak": 49.01,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-04",
           "firstObservedAt": "2026-12-04T09:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
           "average": 49.01
         },
         {
@@ -45,12 +45,40 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 49.01,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-04",
           "firstObservedAt": "2026-12-04T09:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
           "average": 49.01
+        },
+        {
+          "storyId": "cc2b04bff32fdacedc46",
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "source": "TechCrunch AI",
+          "image": "",
+          "peak": 49.01,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-04",
+          "firstObservedAt": "2026-12-04T19:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
+          "average": 49.01
+        },
+        {
+          "storyId": "47925761b744bb106dd6",
+          "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+          "source": "Ars Technica AI",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
+          "peak": 48.76,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-04",
+          "firstObservedAt": "2026-12-04T19:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
+          "average": 48.76
         },
         {
           "storyId": "7109319592d6c390603d",
@@ -73,11 +101,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 48.45,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-04",
           "firstObservedAt": "2026-12-04T09:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
           "average": 48.45
         },
         {
@@ -87,26 +115,12 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/CleanShot-2026-11-17-at-7.11.44-AM@2x.png",
           "peak": 48.29,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-04",
           "firstObservedAt": "2026-12-04T09:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
           "average": 48.29
-        },
-        {
-          "storyId": "f5db67302c41ee979293",
-          "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
-          "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News AI",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a73c/live/262cd5d0-ed5d-11f1-99b6-a35a62fa4264.jpg",
-          "peak": 48.18,
-          "observations": 1,
-          "daysTracked": 1,
-          "peakDate": "2026-12-04",
-          "firstObservedAt": "2026-12-04T09:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
-          "average": 48.18
         },
         {
           "storyId": "7f3cf867d5ac4edca650",
@@ -115,11 +129,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Rest of World AI",
           "image": "https://fastly.restofworld.org/uploads/2026/11/Africa-AI-Companions-2.jpg?width=380&dpr=2&crop=16:9",
           "peak": 48.18,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-04",
           "firstObservedAt": "2026-12-04T09:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
           "average": 48.18
         },
         {
@@ -129,25 +143,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "EFF AI",
           "image": "https://www.eff.org/files/banner_library/flock-comic-banner-2.jpg",
           "peak": 48.18,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-04",
           "firstObservedAt": "2026-12-04T09:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
-          "average": 48.18
-        },
-        {
-          "storyId": "7ca162416a245caf5c4e",
-          "title": "Should AI be judging our credit worthiness?",
-          "url": "https://www.bbc.co.uk/news/articles/c6d94pzk9vleo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News AI",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5352/live/663fec10-d765-11f1-93e1-3b657b665bcf.jpg",
-          "peak": 48.18,
-          "observations": 1,
-          "daysTracked": 1,
-          "peakDate": "2026-12-04",
-          "firstObservedAt": "2026-12-04T09:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
           "average": 48.18
         }
       ]
@@ -14112,11 +14112,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 6,
+          "observations": 7,
           "daysTracked": 5,
           "peakDate": "2026-11-30",
           "firstObservedAt": "2026-11-30T11:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
           "average": 51.23
         },
         {
@@ -14154,11 +14154,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/B_V4.jpg",
           "peak": 49.01,
-          "observations": 6,
+          "observations": 7,
           "daysTracked": 5,
           "peakDate": "2026-11-30",
           "firstObservedAt": "2026-11-30T11:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
           "average": 49.01
         },
         {
@@ -14182,11 +14182,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 49.01,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 2,
           "peakDate": "2026-12-03",
           "firstObservedAt": "2026-12-03T18:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
           "average": 49.01
         },
         {
@@ -14204,18 +14204,18 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "average": 49.01
         },
         {
-          "storyId": "20b6191399d32c5074b3",
-          "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-          "source": "WIRED AI",
-          "image": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/master/pass/113026-Abtrophic.jpg",
-          "peak": 48.84,
-          "observations": 2,
-          "daysTracked": 2,
-          "peakDate": "2026-12-01",
-          "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-02T16:00:00.000Z",
-          "average": 48.84
+          "storyId": "cc2b04bff32fdacedc46",
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "source": "TechCrunch AI",
+          "image": "",
+          "peak": 49.01,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-04",
+          "firstObservedAt": "2026-12-04T19:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
+          "average": 49.01
         }
       ]
     },
@@ -16261,11 +16261,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 4,
+          "observations": 5,
           "daysTracked": 4,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
           "average": 51.23
         },
         {
@@ -16289,11 +16289,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/B_V4.jpg",
           "peak": 49.01,
-          "observations": 4,
+          "observations": 5,
           "daysTracked": 4,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
           "average": 49.01
         },
         {
@@ -16303,11 +16303,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 49.01,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 2,
           "peakDate": "2026-12-03",
           "firstObservedAt": "2026-12-03T18:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
           "average": 49.01
         },
         {
@@ -16339,6 +16339,20 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "average": 49.01
         },
         {
+          "storyId": "cc2b04bff32fdacedc46",
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "source": "TechCrunch AI",
+          "image": "",
+          "peak": 49.01,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-04",
+          "firstObservedAt": "2026-12-04T19:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
+          "average": 49.01
+        },
+        {
           "storyId": "20b6191399d32c5074b3",
           "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
           "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
@@ -16367,32 +16381,18 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "average": 48.78
         },
         {
-          "storyId": "7109319592d6c390603d",
-          "title": "Character.AI’s December Bankruptcy Sale is Too Soon to Protect Kids’ Data",
-          "url": "https://techpolicy.press/characterai-december-bankruptcy-sale-is-too-soon-to-protect-kids-data",
-          "source": "Tech Policy Press AI",
-          "image": "",
-          "peak": 48.59,
-          "observations": 4,
-          "daysTracked": 4,
-          "peakDate": "2026-12-01",
-          "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-04T09:00:00.000Z",
-          "average": 48.59
-        },
-        {
-          "storyId": "29c6398dc2aba28f7ebb",
-          "title": "Following the “mathocalypse,” mathematicians consider the future",
-          "url": "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120",
-          "source": "MIT News AI",
-          "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-Math-AI-01-press.jpg?itok=kKHwiUOm",
-          "peak": 48.51,
-          "observations": 3,
-          "daysTracked": 3,
-          "peakDate": "2026-12-01",
-          "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-03T18:00:00.000Z",
-          "average": 48.51
+          "storyId": "47925761b744bb106dd6",
+          "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+          "source": "Ars Technica AI",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
+          "peak": 48.76,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-04",
+          "firstObservedAt": "2026-12-04T19:00:00.000Z",
+          "lastObservedAt": "2026-12-04T19:00:00.000Z",
+          "average": 48.76
         }
       ]
     },
