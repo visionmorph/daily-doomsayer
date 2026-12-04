@@ -427519,8 +427519,2011 @@
           "vulnerability": 0
         }
       }
+    },
+    "4e66a3221f1bb067aa20": {
+      "storyId": "4e66a3221f1bb067aa20",
+      "url": "https://www.politico.com/news/2026/12/04/bill-gates-ai-congress-01192495",
+      "title": "Bill Gates says AI should be next Congress’ ‘highest priority’",
+      "source": "POLITICO AI",
+      "published": "2026-12-04T08:01:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "856d208c97be7eff67d2deb5",
+      "bodyFingerprint": "6b2df449c1f026af2b1295e6",
+      "bodyCharacterCount": 130,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-04T09:43:52.488Z",
+      "assessment": {
+        "centralEvent": "Bill Gates says AI should be next Congress’ ‘highest priority’",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "60e42713c967c78571be": {
+      "storyId": "60e42713c967c78571be",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_campaign=rss&at_medium=RSS",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "source": "BBC News AI",
+      "published": "2026-12-04T09:37:17.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a6549b64be4e6782921d4d57",
+      "bodyFingerprint": "9290cd3c8f878d7f03b22d29",
+      "bodyCharacterCount": 5008,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.561Z",
+      "assessment": {
+        "centralEvent": "Bitcoin hits two-year low over AI encryption fears",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "If we know stolen encrypted data will be at risk in the future, hackers could steal it now with the plan to break into it in the future - known in the industry as \"harvest now, decrypt later\".",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Related topics International Business Bitcoin Cryptocurrency Artificial intelligence Encryption Cyber-security More on this story Tech companies issue urgent call for advanced security over AI threat Published 18 hours ago What is the threa",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Related topics International Business Bitcoin Cryptocurrency Artificial intelligence Encryption Cyber-security More on this story Tech companies issue urgent call for advanced security over AI threat Published 18 hours ago What is the threa",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 34,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.18,
+        "rawScore": 48.18,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6fad443b9da0d4f87c0b": {
+      "storyId": "6fad443b9da0d4f87c0b",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_campaign=rss&at_medium=RSS",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "source": "BBC News AI",
+      "published": "2026-12-04T07:16:32.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "9c833fa75b0f3626e2bd3d50",
+      "bodyFingerprint": "908e62c1f8b7498b3cdbcd8f",
+      "bodyCharacterCount": 7084,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.568Z",
+      "assessment": {
+        "centralEvent": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "In an ever-polarised Washington, Thursday's hearing displayed a bipartisan agreement - that Huang had put US national security at risk. \"Regretfully, I do believe that computers are being smuggled with our chips in it.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Figure caption, Watch: What we learned from Jensen Huang's tense Senate hearing By Ana Faguy , on Capitol Hill and Rachel Clun , Business reporter Published 3 December 2026 Updated 2 hours ago Nvidia boss Jensen Huang has told US senators h",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "summary",
+            "excerpt": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 40,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.68,
+        "rawScore": 27.68,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.335,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "a0ef836b49f17c9af367": {
+      "storyId": "a0ef836b49f17c9af367",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "source": "The Guardian AI",
+      "published": "2026-12-04T09:02:39.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f15df50b231ec237c938d490",
+      "bodyFingerprint": "ec22645613fe8931acc808e7",
+      "bodyCharacterCount": 3549,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.581Z",
+      "assessment": {
+        "centralEvent": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "In London the FTSE 100 avoided the sell-off as it had fewer stocks directly exposed to the AI sector.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "In London the FTSE 100 avoided the sell-off as it had fewer stocks directly exposed to the AI sector.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 18,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.2,
+        "rawScore": 46.2,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6cabbfded5faa5e72686": {
+      "storyId": "6cabbfded5faa5e72686",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
+      "title": "Trump seems more than willing to hand control to the Huang gang",
+      "source": "The Guardian AI",
+      "published": "2026-12-04T07:00:37.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f64a9c6df9064f8e0f857ae1",
+      "bodyFingerprint": "ceee3bc6c9276e5ba5033ac7",
+      "bodyCharacterCount": 6233,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.631Z",
+      "assessment": {
+        "centralEvent": "Trump seems more than willing to hand control to the Huang gang",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Think of the AI labs, who just issued a warning that their products could soon render useless the encryption methods used to protect everything from the financial sector to the water supply. (And who periodically remind us that they could r",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Photograph: Kevin Dietsch/Getty Images Analysis Trump seems more than willing to hand control to the Huang gang Eduardo Porter The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our futur",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "The six biggest moments from Jensen Huang’s grilling in Congress Read more In three hours of congressional testimony on Wednesday, Huang struggled to convince senators that he had taken national security seriously, and was accused of having",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Think of the AI labs, who just issued a warning that their products could soon render useless the encryption methods used to protect everything from the financial sector to the water supply. (And who periodically remind us that they could r",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 39,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.23,
+        "rawScore": 28.23,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.385,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 3,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "7d90f4cce3eee6f5aa96": {
+      "storyId": "7d90f4cce3eee6f5aa96",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T00:14:12.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d93294a19f35580c9c6c059f",
+      "bodyFingerprint": "81b5fba32dbe504872080cc9",
+      "bodyCharacterCount": 5094,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.651Z",
+      "assessment": {
+        "centralEvent": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "That’s a warning for the future.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Ruben Gallego, D-Ariz., also suggested Huang could be prosecuted if evidence shows he knew of those alleged ties before a recent New York Times report.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Formerly, he was a senior reporter at Quartz, the global business news site, for more than a decade, and began his career as a political reporter in Washington, D.C.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 37,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.63,
+        "rawScore": 27.63,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.33,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "cc2b04bff32fdacedc46": {
+      "storyId": "cc2b04bff32fdacedc46",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T00:35:52.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "98f4ac2db0b8675538d18fef",
+      "bodyFingerprint": "8e5bf2adb8966ecf982fcde2",
+      "bodyCharacterCount": 10583,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.657Z",
+      "assessment": {
+        "centralEvent": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The hearing exposed a gap between the firm yes-or-no answers senators repeatedly demanded and a chorus of “I don’t recall” responses from the CEO.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "On Tuesday, he was grilled by key members of the House Foreign Affairs Committee and the House Select Committee on China for nearly 12 hours.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Britt asked what he personally advocated for, and he said he supported allowing previous generation technologies to “compete globally,” refusing to name China as a global recipient of said chips.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The quarter after Nvidia blocked sales to Megaspeed, it changed how it reported regional revenue.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "I don’t believe a single word that you say,” Ricketts said.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 78,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 49.01,
+        "rawScore": 49.01,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.455,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 1,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "799788783cf06bc0b9d4": {
+      "storyId": "799788783cf06bc0b9d4",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
+      "title": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
+      "source": "The Guardian AI",
+      "published": "2026-12-04T07:00:38.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "524f76a7f9efcb70771e7c64",
+      "bodyFingerprint": "e4510c7980a56587d6cbaf5f",
+      "bodyCharacterCount": 8473,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.680Z",
+      "assessment": {
+        "centralEvent": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The extra carbon pollution could be as great as the annual emissions of Belgium.",
+            "matchedRule": "/\\b(?:material harm|meaningful harm|significant disruption|financial loss|pollution)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "New datacentres are projected to use 153 terawatt hours (TWh) of electricity every year if developers realise all announced plans.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Both with respect to a crowded grid and potential on-site gas connections, datacentre scaling at the current rate is not compatible with the UK’s net zero targets.” A backlash against datacentres has swept the rich world, with voters decisi",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 43,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.69,
+        "rawScore": 47.69,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.335,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "adf2b8351cf17f13e3d8": {
+      "storyId": "adf2b8351cf17f13e3d8",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T22:22:38.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "18f7c2c00efe342137110227",
+      "bodyFingerprint": "0c76c43d50efa328962ea7f8",
+      "bodyCharacterCount": 5469,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.706Z",
+      "assessment": {
+        "centralEvent": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The risk is a web flooded with spammy sites, and even more of the fraud and waste that already plague digital advertising.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "At the time, it reported a $120 million annualized revenue run rate, up from $100 million in February.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Meanwhile, another Indian vibe-coding startup, Rocket.new, told users last week it will shut down Dec.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 3,
+            "source": "body",
+            "excerpt": "The February figure drew some scrutiny because it annualized recent revenue, including usage-based spending, rather than measuring predictable recurring revenue.",
+            "matchedRule": "/\\b(?:repeated|recurring|ongoing pattern|pattern of|again and again)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 43,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.59,
+        "rawScore": 46.59,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.235,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 1,
+          "recurrence": 3,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ab09283efa5ed0cec9b6": {
+      "storyId": "ab09283efa5ed0cec9b6",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "source": "The Verge AI",
+      "published": "2026-12-03T22:59:14.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "59c0b85914c94f452a5ac8aa",
+      "bodyFingerprint": "457205c4ef99558dd55f7724",
+      "bodyCharacterCount": 12290,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.736Z",
+      "assessment": {
+        "centralEvent": "Rumors of the encryption AI apocalypse keep coming",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption 2026 showed that Windows cannot be Xbox Advertiser Content From This is the title for the native ad More in AI OpenAI slapped with a human rights complaint over it",
+            "matchedRule": "/\\b(?:material harm|meaningful harm|significant disruption|financial loss|pollution)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "Rumors of the end of encryption don't seem to be dying down.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Many tech companies have already been testing out post-quantum cryptography for months, if not years.",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 1,
+            "source": "body",
+            "excerpt": "There are some ways that some coins could be recovered, but it could get expensive .” These types of attacks would also accelerate the necessity for post-quantum cryptography for Bitcoin and other cryptocurrencies, which would need to move ",
+            "matchedRule": "/\\b(?:patched|fixed|restored|recovered|reversible|quickly resolved)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Unreleased Anthropic models had found a faster way to attack the “structured lattice” math underpinning two encryption standards that organizations are migrating to in order to protect themselves from the threat of quantum computers.",
+            "matchedRule": "/\\b(?:multiple|several|two|three|four|five)\\b.*\\b(?:incidents?|attacks?|breaches?|cases?|organizations?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 85,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.61,
+        "rawScore": 46.61,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.2375,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 2,
+          "reversibility": 1,
+          "containment": 0,
+          "recurrence": 2,
+          "vulnerability": 0
+        }
+      }
+    },
+    "1d455940003fd12010d4": {
+      "storyId": "1d455940003fd12010d4",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "title": "Silicon Valley, is this your king?",
+      "source": "The Verge AI",
+      "published": "2026-12-03T23:15:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "30c6e90a9ba2fc9e8276332b",
+      "bodyFingerprint": "09b73231f3a6af75a313d128",
+      "bodyCharacterCount": 10534,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.758Z",
+      "assessment": {
+        "centralEvent": "Silicon Valley, is this your king?",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption 2026 showed that Windows cannot be Xbox Advertiser Content From This is the title for the native ad More in AI Rumors of the encryption AI apocalypse keep coming O",
+            "matchedRule": "/\\b(?:material harm|meaningful harm|significant disruption|financial loss|pollution)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Huang confirmed Teter’s testimony today and explained that he’d entertained the notion because — direct quote — “she had some good ideas.” Incredible stuff.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "After a while, I began to wonder if Huang had prepared for this testimony at all Who were these lawyers telling Jensen Huang that not mentioning his affair with his international woman of mystery was just fine, I wonder?",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 80,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.63,
+        "rawScore": 47.63,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.33,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 3,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "12d55e7e931a1f396931": {
+      "storyId": "12d55e7e931a1f396931",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "title": "Could AI be used to predict pregnancy complications?",
+      "source": "MIT News AI",
+      "published": "2026-12-03T22:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4f534f2f01efcaeac13b7d38",
+      "bodyFingerprint": "f6376548077fc716c8b27128",
+      "bodyCharacterCount": 7769,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.807Z",
+      "assessment": {
+        "centralEvent": "Could AI be used to predict pregnancy complications?",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Lucie McCormick | Abdul Latif Jameel Clinic for Machine Learning in Health Publication Date : December 3, 2026 Press Inquiries Press Contact : Alex Ouyang Email: ouyanga@mit.edu Abdul Latif Jameel Clinic for Machine Learning in Health Close",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "“A big goal to study was to figure out what could change literally today if we deployed one of these systems, versus what would we need more information for,” says Cassandra Parent, a PhD candidate in Ghassemi’s lab and the first author on ",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "“There is a pretty consistent desire for the American, and global, public to support healthy pregnancy outcomes,” says Marzyeh Ghassemi, an electrical engineering and computer science associate professor, who was the team’s co-principal inv",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 36,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.08,
+        "rawScore": 27.08,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.28,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "5d9050077246ddf66dec": {
+      "storyId": "5d9050077246ddf66dec",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "title": "Seeing the future with enterprise AI",
+      "source": "MIT News AI",
+      "published": "2026-12-03T21:35:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "1b6ae5a776a0bf7425c1b7e9",
+      "bodyFingerprint": "f6f542ce00603e84a4d11bfa",
+      "bodyCharacterCount": 9976,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.818Z",
+      "assessment": {
+        "centralEvent": "Seeing the future with enterprise AI",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The lab works closely with collaborators in industries as varied as food science, banking, and mining, building AI systems that allow companies to maximize the power of their data and to plan for issues like credit fraud and component failu",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "When he first started out, getting a company set up with an effective AI program required \"software products, education, road maps, and data\" — products to turn data into useful analysis or predictions, education to teach employees how to u",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Sniffing out solutions Kalyan's first important encounter with industry came in 2010, when he began working with a global flavor and fragrance company that develops scents and flavors for major brands across the world.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 3,
+            "source": "body",
+            "excerpt": "But if there was uncertainty or disagreement, they would have to bring the testers back, sometimes again and again.",
+            "matchedRule": "/\\b(?:repeated|recurring|ongoing pattern|pattern of|again and again)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 56,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.07,
+        "rawScore": 48.07,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.37,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 3,
+          "vulnerability": 0
+        }
+      }
+    },
+    "dfee889bce3fe3f5b010": {
+      "storyId": "dfee889bce3fe3f5b010",
+      "url": "https://www.politico.eu/article/dire-us-encryption-warnings-leave-europe-out-of-the-loop",
+      "title": "Dire US encryption warnings leave Europe out of the loop",
+      "source": "POLITICO Europe AI",
+      "published": "2026-12-03T21:16:10.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f2cf83bd3b1816f54c8e9428",
+      "bodyFingerprint": "9c687945ddbff6fe57a448a7",
+      "bodyCharacterCount": 4804,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.881Z",
+      "assessment": {
+        "centralEvent": "Dire US encryption warnings leave Europe out of the loop",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "This time, a series of cryptic messages and swirling rumors have come out of the U.S. that raise concern about the basic stability of the entire internet, forcing European officials to try to gauge the risks and manage public fears with sca",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Different European governments are in communication with each other about the developments, according to two national cyber officials, while the European Commission discussed them internally Wednesday, according to a Commission official.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "National Security Agency called for an “immediate” transition to the safer so-called post-quantum cryptography (PQC), an urgent recommendation quickly backed by the world’s largest tech companies.",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 35,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.59,
+        "rawScore": 26.59,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.235,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "cd3cca152b314f77a6fa": {
+      "storyId": "cd3cca152b314f77a6fa",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "source": "Ars Technica AI",
+      "published": "2026-12-03T21:38:30.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "44b4f98e35eb1e9b83866c3f",
+      "bodyFingerprint": "3335ec31014ebbb997cd9f4c",
+      "bodyCharacterCount": 5518,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.895Z",
+      "assessment": {
+        "centralEvent": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“This demonstrates not just that AI toys are dangerous for kids, but that parents and activists have the power to come together to resist the companies exposing our children to these unsafe products.” “The market for AI toys was moving way ",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "A year-old investigation from NBC News confirmed PIRG’s results and described situations where AI-enabled toys “described historical atrocities in graphic detail when asked” or presented Chinese Communist Party talking points, such as “Taiw",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 31,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.65,
+        "rawScore": 25.65,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "94bcc8641b1b8f6ddf04": {
+      "storyId": "94bcc8641b1b8f6ddf04",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "source": "The Verge AI",
+      "published": "2026-12-03T20:22:46.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "540049ad7e8af8e90519b1a3",
+      "bodyFingerprint": "a331ff4c08281226ab1eb5fd",
+      "bodyCharacterCount": 7046,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.919Z",
+      "assessment": {
+        "centralEvent": "OpenAI slapped with a human rights complaint over its climate pollution",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "title",
+            "excerpt": "OpenAI slapped with a human rights complaint over its climate pollution",
+            "matchedRule": "/\\b(?:material harm|meaningful harm|significant disruption|financial loss|pollution)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The complaint, filed by international organization ClientEarth and European think tank Leitmotiv, won’t require OpenAI to appear in court.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "The complaint, filed by international ...",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“That could potentially be larger than even just related to one single company.” They sent the complaint on December 1st to the “ special procedures ” body of the UN Human Rights Council, which includes experts or “special rapporteurs” that",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 37,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.86,
+        "rawScore": 46.86,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.26,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "3021f7c7bcdb17dd076c": {
+      "storyId": "3021f7c7bcdb17dd076c",
+      "url": "https://mashable.com/tech/crypto-stocks-bitcoin-price-ai-fears",
+      "title": "It’s not just Bitcoin. 6 crypto stocks hit hard by AI fears today.",
+      "source": "Mashable AI",
+      "published": "2026-12-03T20:51:15.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "58902d3bb215b089e03fbf33",
+      "bodyFingerprint": "8cb35aea0831f3b8a247ffe9",
+      "bodyCharacterCount": 3122,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.976Z",
+      "assessment": {
+        "centralEvent": "It’s not just Bitcoin. 6 crypto stocks hit hard by AI fears today.",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Related Stories Bitcoin plunges more than 10% on AI cryptography fears U.S. tech giants issue warning about AI cryptography threat Binance hacked, billions in crypto stolen Binance hack update: How the $6.3 billion crypto hack happened Typi",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "These eight tech giants didn't provide many details, but it seems like they are all deeply worried that AI will soon be able to crack the security technology that basically protects, well, everything we do online.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 31,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 44.55,
+        "rawScore": 44.55,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "26cca545298ab12a4ffd": {
+      "storyId": "26cca545298ab12a4ffd",
+      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing",
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "source": "WIRED AI",
+      "published": "2026-12-03T22:13:08.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "ccd2dfb7f990167fc8a1b7ec",
+      "bodyFingerprint": "ace863f19a648afc17c77032",
+      "bodyCharacterCount": 10088,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:52.996Z",
+      "assessment": {
+        "centralEvent": "Jensen Huang’s Story Keeps Changing",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "He added that Huang has answered “15 hours of Congress’s questions,” and Nvidia general counsel Tim Teter has provided an additional 10 hours of testimony, demonstrating the company’s “broad commitment to partner with government to promote ",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 67,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "954a5cab6888cd47b95a": {
+      "storyId": "954a5cab6888cd47b95a",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T19:59:55.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d04d4e7f157dbae9138a5fc4",
+      "bodyFingerprint": "b15f2ef3e66e95820ecdc0f0",
+      "bodyCharacterCount": 6815,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:53.017Z",
+      "assessment": {
+        "centralEvent": "The most important indicator in AI hasn’t turned red yet",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "S&P’s new Platts US GPU compute price index, which began just last week, shows B200s currently renting at $8.24 per hour.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 42,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "29eed7593d93fa8426fa": {
+      "storyId": "29eed7593d93fa8426fa",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T19:52:11.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f3c27c3864b2808c7dc7af85",
+      "bodyFingerprint": "31292256c162b5cee94c34e0",
+      "bodyCharacterCount": 5016,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:53.036Z",
+      "assessment": {
+        "centralEvent": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Huang told reporters several times that year that there was no evidence of any chip diversion, adding this October, “We’ve studied all their deployments of our GPUs and counted every one.” Warren pointed out that Huang did not even indicate",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "It is my belief that Megaspeed had not diverted chips to China.” The New York Times reported earlier this week that Nvidia’s Blackwell chips, which are among its most powerful and are banned for export into China, were found in 28 servers w",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 37,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.1,
+        "rawScore": 25.1,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "f5b54c566e91fcde9bdc": {
+      "storyId": "f5b54c566e91fcde9bdc",
+      "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
+      "title": "What This Week's Cryptography News Means for You",
+      "source": "EFF AI",
+      "published": "2026-12-03T20:38:31.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "eb19213214088e36ae7381db",
+      "bodyFingerprint": "f567fcc15f9b1cad77330b8d",
+      "bodyCharacterCount": 7982,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:53.053Z",
+      "assessment": {
+        "centralEvent": "What This Week's Cryptography News Means for You",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "This is called “harvest now, decrypt later.” What this week’s vulnerability is likely to change is that some of that harvested data is likely to become decryptable in the short term, without waiting for a big enough quantum computer.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "summary",
+            "excerpt": "In an emailed response to our questions, Meta confirmed they're in the process of rolling out post-quantum protections for WhatsApp.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "summary",
+            "excerpt": "National security agencies can and do capture internet data en masse to decrypt it when quantum computers later become available.",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Meanwhile, quantum computers have been getting better, and earlier this year several advances in the field caused organizations to move up their timeline to migrate to post-quantum algorithms.",
+            "matchedRule": "/\\b(?:multiple|several|two|three|four|five)\\b.*\\b(?:incidents?|attacks?|breaches?|cases?|organizations?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 111,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.8,
+        "rawScore": 27.8,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.345,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 2,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8b2b3880103a74f281ac": {
+      "storyId": "8b2b3880103a74f281ac",
+      "url": "https://mashable.com/tech/ai-parenting-tools-outsourcing-family-life",
+      "title": "AI can read your kid a bedtime story. Should it?",
+      "source": "Mashable AI",
+      "published": "2026-12-03T19:06:07.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "200b2ef43f3616c73cf8364c",
+      "bodyFingerprint": "79394025ec10325d52a1c749",
+      "bodyCharacterCount": 8817,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:53.080Z",
+      "assessment": {
+        "centralEvent": "AI can read your kid a bedtime story. Should it?",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "In July, the company confirmed to TechCrunch that it was piloting the app in select countries.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 74,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "47925761b744bb106dd6": {
+      "storyId": "47925761b744bb106dd6",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing",
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "source": "Ars Technica AI",
+      "published": "2026-12-03T18:39:06.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "3551d5ccc40e73e784b1770d",
+      "bodyFingerprint": "a4866f9081c44a8ca3f0e02d",
+      "bodyCharacterCount": 9344,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:53.114Z",
+      "assessment": {
+        "centralEvent": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Defeated, he has tried to sound-proof her bedroom, but he finds that nothing keeps out the loud din, which sounds like “a distinctive combination of high-pitched squealing, continuous engine roaring, low-frequency rumbling, and tonal hummin",
+            "matchedRule": "/\\b(?:material harm|meaningful harm|significant disruption|financial loss|pollution)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Ever since Microsoft partnered with businesses to build a controversial DataOne data center less than a mile from their New Jersey home, the 24-hour noise not only shakes their walls but also her bed.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 3,
+            "source": "body",
+            "excerpt": "“Chronic noise exposure activates the body’s stress response,” their complaint said, and “epidemiological studies show that environmental noise exposure is associated with elevated risks of hypertension, ischemic heart disease, atrial fibri",
+            "matchedRule": "/\\b(?:long-lasting|lasting damage|years to recover|chronic|only partially reversible)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Every day the data center operates, residents alleged, new violations occur, and it seems clear that the firms “failed to reduce the intensity or duration of the constant noise emitted by the Facilities despite knowledge of the harms caused",
+            "matchedRule": "/\\b(?:widespread and continuous|continuously occurring|every day|daily occurrence)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 53,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.76,
+        "rawScore": 48.76,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.4325,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 3,
+          "containment": 0,
+          "recurrence": 4,
+          "vulnerability": 0
+        }
+      }
+    },
+    "78cd25011b6c81380962": {
+      "storyId": "78cd25011b6c81380962",
+      "url": "https://www.inc.com/sneha-saigal/dont-waste-the-time-that-ai-saves-you-spend-3-hours-a-week-on-this-important-exercise/91445326",
+      "title": "Don’t Waste the Time That AI Saves You—Spend 3 Hours a Week on This Important Exercise",
+      "source": "Inc. AI",
+      "published": "2026-12-03T18:42:49.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b30bb724f56a3406acfe9a1f",
+      "bodyFingerprint": "9f3abb5ac2affded889074cc",
+      "bodyCharacterCount": 191,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-04T09:43:53.129Z",
+      "assessment": {
+        "centralEvent": "Don’t Waste the Time That AI Saves You—Spend 3 Hours a Week on This Important Exercise",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "title",
+            "excerpt": "Don’t Waste the Time That AI Saves You—Spend 3 Hours a Week on This Important Exercise",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 5,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "e80007847ac4e2bdf452": {
+      "storyId": "e80007847ac4e2bdf452",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "source": "The Verge AI",
+      "published": "2026-12-03T18:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b7a28ea5931ff2d1131ffeb5",
+      "bodyFingerprint": "a537f8971babf4de3b4a25e3",
+      "bodyCharacterCount": 4120,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:53.136Z",
+      "assessment": {
+        "centralEvent": "Google has a new game-making tool for ‘co-creation’ with AI",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 31,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "06839bb58138c37dcd37": {
+      "storyId": "06839bb58138c37dcd37",
+      "url": "https://www.inc.com/daniela-pierre-bravo/emma-grede-says-ai-makes-workplace-mentorship-more-important-than-ever/91446514",
+      "title": "Emma Grede Makes Time for an 8 a.m. Call With Aspiring Entrepreneurs. Here’s Why",
+      "source": "Inc. AI",
+      "published": "2026-12-03T20:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "c783331e84ec085f3dec9d14",
+      "bodyFingerprint": "7a465f775ffd118e10ec4b55",
+      "bodyCharacterCount": 70,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-04T09:43:53.137Z",
+      "assessment": {
+        "centralEvent": "Emma Grede Makes Time for an 8 a.m. Call With Aspiring Entrepreneurs. Here’s Why",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "cc81c93ee0e11daafa7c": {
+      "storyId": "cc81c93ee0e11daafa7c",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "title": "My AI shopping agent failed me on Black Friday",
+      "source": "The Verge AI",
+      "published": "2026-12-03T17:42:52.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "6db6439e0e05c70032afab78",
+      "bodyFingerprint": "c660a194ee3970864c010982",
+      "bodyCharacterCount": 9140,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:53.146Z",
+      "assessment": {
+        "centralEvent": "My AI shopping agent failed me on Black Friday",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Nvidia’s head lawyer just made Jensen Huang look even worse Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress Will Congress hunt Jensen Huang for sport?",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 67,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "d44ee207c5415fbe8a6b": {
+      "storyId": "d44ee207c5415fbe8a6b",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "title": "LinkedIn still has a ton of AI posts",
+      "source": "The Verge AI",
+      "published": "2026-12-03T17:30:05.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f98ccf5a8e3390532a8d348b",
+      "bodyFingerprint": "a55bb6668146e4a3be2980f2",
+      "bodyCharacterCount": 3749,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:53.158Z",
+      "assessment": {
+        "centralEvent": "LinkedIn still has a ton of AI posts",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption 2026 showed that Windows cannot be Xbox Advertiser Content From This is the title for the native ad More in AI Rumors of the encryption AI apocalypse keep coming O",
+            "matchedRule": "/\\b(?:material harm|meaningful harm|significant disruption|financial loss|pollution)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Earlier this year, a separate analysis by another AI detection tool, Pangram, showed that between April and June, 41 percent of long-form LinkedIn posts were fully AI-generated, along with 30 percent of short-form posts.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 23,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 45.1,
+        "rawScore": 45.1,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "f066484bea29b4e07659": {
+      "storyId": "f066484bea29b4e07659",
+      "url": "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
+      "title": "Has AI cracked encryption? - The Latest",
+      "source": "The Guardian AI",
+      "published": "2026-12-03T18:33:23.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "1da68ec796d3393bbc78abba",
+      "bodyFingerprint": "635ba16e91161b6801b41d08",
+      "bodyCharacterCount": 816,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-04T09:43:53.215Z",
+      "assessment": {
+        "centralEvent": "Has AI cracked encryption? - The Latest",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 11,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-03T18:14:21.514Z"
+  "updatedAt": "2026-12-04T09:43:53.216Z"
 }
