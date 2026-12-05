@@ -431674,8 +431674,967 @@
           "vulnerability": 0
         }
       }
+    },
+    "a6affa3f72c8e449c40b": {
+      "storyId": "a6affa3f72c8e449c40b",
+      "url": "https://mashable.com/tech/ebay-removes-ai-toys-safety-issues",
+      "title": "eBay prohibits sale of AI chatbot toys",
+      "source": "Mashable AI",
+      "published": "2026-12-05T00:05:51.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "9d209c3c1cfd8b7bf070f2f6",
+      "bodyFingerprint": "4ea4db71bf94ef13f1fe0eb6",
+      "bodyCharacterCount": 3159,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T01:51:10.428Z",
+      "assessment": {
+        "centralEvent": "eBay prohibits sale of AI chatbot toys",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The online marketplace is making a big change following public pressure.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Both companies were targeted by a campaign urging them to stop selling AI toys that child safety experts say are risky . \"eBay has updated our policy to prohibit globally the sale of toys designed or advertised for children that connect to ",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 2 supported factors; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 24,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 24.55,
+        "rawScore": 24.55,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "d60c96e50bc4918675ea": {
+      "storyId": "d60c96e50bc4918675ea",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "source": "TechCrunch AI",
+      "published": "2026-12-05T00:14:47.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "891064a8e3d7b57878b54f6e",
+      "bodyFingerprint": "314d2240f57ed340da585322",
+      "bodyCharacterCount": 4181,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T01:51:10.433Z",
+      "assessment": {
+        "centralEvent": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Cyber Monday 💀 pic.twitter.com/6XqoEFbTYK — NIK (@ns123abc) December 4, 2026 Maybe a better way to interpret her remarks is that, apparently, OpenAI’s ad sales hit a new one-day high, just a month after of hitting another revenue milestone",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 28,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "db164f27165d3f6f2d7e": {
+      "storyId": "db164f27165d3f6f2d7e",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "source": "TechCrunch AI",
+      "published": "2026-12-05T01:29:08.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "e0d56b084693e2191348167e",
+      "bodyFingerprint": "4c2572d863ab3dbbd575c03e",
+      "bodyCharacterCount": 4614,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T01:51:10.438Z",
+      "assessment": {
+        "centralEvent": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "When it finally appears, the revised “risk factors” section, where companies spell out threats to their business, might make for some riveting reading.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The company expects to file the 10-Q within a five-day extension, or by Wednesday, Dec.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The delay should shock no one in the financial community, what the notice said might.",
+            "matchedRule": "/\\b(?:one|single|individual|local)\\b.*\\b(?:person|organization|company|system|community|incident)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The company warns that, until the problems are fixed, “a material misstatement,” or significant error, could slip through in future quarterly or annual reports.",
+            "matchedRule": "/\\b(?:patched|fixed|restored|recovered|reversible|quickly resolved)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The company warns that, until the problems are fixed, “a material misstatement,” or significant error, could slip through in future quarterly or annual reports.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 30,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.6,
+        "rawScore": 27.6,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.3275,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 1,
+          "reversibility": 1,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8f8f6c91d5e9bb951bc5": {
+      "storyId": "8f8f6c91d5e9bb951bc5",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T22:07:35.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "0fd4b73cf23689f851ccbeeb",
+      "bodyFingerprint": "16c6402b92826618bda1312b",
+      "bodyCharacterCount": 2411,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T01:51:10.461Z",
+      "assessment": {
+        "centralEvent": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Sign up for our waitlist Register Now Newsletters See More Subscribe for the industry’s biggest tech news Related AI Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate Rebecca Bellan 1 day ago AI Jensen Huang lied to Congre",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 15,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "650adfef360907d5cf76": {
+      "storyId": "650adfef360907d5cf76",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T21:02:42.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "3527cfcf45aa4009e34f2fe4",
+      "bodyFingerprint": "693f69612150bc877e54c333",
+      "bodyCharacterCount": 6411,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T01:51:10.486Z",
+      "assessment": {
+        "centralEvent": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "That’s a warning for the future.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Chen’s post confirmed Roon’s statment, saying that the evaluators had access to the frontier lab’s “highest-compute RL run to date,” as well as context including “documentation, sampling access to checkpoints, all training transcripts, acce",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Formerly, he was a senior reporter at Quartz, the global business news site, for more than a decade, and began his career as a political reporter in Washington, D.C.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 2,
+            "source": "body",
+            "excerpt": "OpenAI has come under increasing scrutiny due to multiple incidents where it failed to monitor or control frontier models in testing scenarios, allowing them to hack into government and corporate websites and post sensitive user information",
+            "matchedRule": "/\\b(?:multiple|several|two|three|four|five)\\b.*\\b(?:incidents?|attacks?|breaches?|cases?|organizations?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 32,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.29,
+        "rawScore": 28.29,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.39,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 2,
+          "vulnerability": 0
+        }
+      }
+    },
+    "375b6534b0a49294f4c0": {
+      "storyId": "375b6534b0a49294f4c0",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+      "title": "Light reveals the invisible flaws in next-generation semiconductors",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-04T23:20:33.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f73c1f96c6fdb5ee9b2d854a",
+      "bodyFingerprint": "cd6b2198a356507043f5654c",
+      "bodyCharacterCount": 8008,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T01:51:10.495Z",
+      "assessment": {
+        "centralEvent": "Light reveals the invisible flaws in next-generation semiconductors",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "15, 2025  Researchers have found a clever way to make quantum dots, tiny light-emitting crystals, produce streams of perfectly controlled photons without relying on expensive, complex electronics.",
+            "matchedRule": "/\\b(?:investigation|researchers?|officials?|court|regulator)\\b.*\\b(?:found|concluded|reported|ruled)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 49,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "729c2d59b94fc367ad55": {
+      "storyId": "729c2d59b94fc367ad55",
+      "url": "https://www.inc.com/chloe-aiello/doordash-says-hackers-used-ai-tools-to-breach-its-customer-data-this-is-the-info-they-stole/91447342",
+      "title": "DoorDash Says Hackers Used AI Tools to Breach Its Customer Data. This Is the Info They Stole",
+      "source": "Inc. AI",
+      "published": "2026-12-04T20:35:18.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "8880240cfe55043b20ae7a78",
+      "bodyFingerprint": "7ed9c8e2cbd0ba283e929b98",
+      "bodyCharacterCount": 120,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-05T01:51:10.527Z",
+      "assessment": {
+        "centralEvent": "DoorDash Says Hackers Used AI Tools to Breach Its Customer Data. This Is the Info They Stole",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 6,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "26b8bc274862fb6999e4": {
+      "storyId": "26b8bc274862fb6999e4",
+      "url": "https://www.inc.com/robert-gillespie/vendor-ai-playbooks-marketing-teams-hubspot-google-workspace/91445011",
+      "title": "Your AI Agents Now Follow HubSpot and Google’s Playbooks—Most Marketing Teams Haven’t Even Read Them",
+      "source": "Inc. AI",
+      "published": "2026-12-04T20:11:48.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "586c6d0d4dbc5ee0eaad9d36",
+      "bodyFingerprint": "b5cd7c8e361fede0614497b8",
+      "bodyCharacterCount": 158,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-05T01:51:10.544Z",
+      "assessment": {
+        "centralEvent": "Your AI Agents Now Follow HubSpot and Google’s Playbooks—Most Marketing Teams Haven’t Even Read Them",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": true,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "cf49108574dcedbb5fed": {
+      "storyId": "cf49108574dcedbb5fed",
+      "url": "https://www.inc.com/alisa-cohn/managers-are-using-ai-to-write-performance-reviews-use-this-10-question-prompt-to-get-it-right/91446549",
+      "title": "Managers Are Using AI to Write Performance Reviews. Use This 10-Question Prompt to Get it Right",
+      "source": "Inc. AI",
+      "published": "2026-12-04T19:54:23.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2e1f2322024c40038a09a4a4",
+      "bodyFingerprint": "4c93d568b60d3e0a99b70ed1",
+      "bodyCharacterCount": 274,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-05T01:51:10.554Z",
+      "assessment": {
+        "centralEvent": "Managers Are Using AI to Write Performance Reviews. Use This 10-Question Prompt to Get it Right",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 6,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ba04b21d92e023972cb5": {
+      "storyId": "ba04b21d92e023972cb5",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "source": "Ars Technica AI",
+      "published": "2026-12-04T20:37:49.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "22a72ba1cb832a09a2f04f26",
+      "bodyFingerprint": "62739705baa2a8d103c40ade",
+      "bodyCharacterCount": 5403,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T01:51:10.559Z",
+      "assessment": {
+        "centralEvent": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "There has still been no documented deployment of humanoid robots in actual military operations anywhere in the world, and Foundation has provided barely any public evidence about its Phantom MK-1 robots’ hardware and software capabilities a",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 38,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "7e927439811021ea9c6b": {
+      "storyId": "7e927439811021ea9c6b",
+      "url": "https://www.inc.com/dan-schawbel/jack-dorsey-says-dont-force-new-technology-on-reluctant-employees-start-with-this-1-minute-technique-instead/91447289",
+      "title": "Jack Dorsey Says Don’t Force New Technology on Reluctant Employees. Start With This 1-Minute Technique Instead",
+      "source": "Inc. AI",
+      "published": "2026-12-04T19:12:39.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "930f2bb9e445b6ca86afa708",
+      "bodyFingerprint": "2813dc15075d9c751dac679d",
+      "bodyCharacterCount": 121,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-05T01:51:10.569Z",
+      "assessment": {
+        "centralEvent": "Jack Dorsey Says Don’t Force New Technology on Reluctant Employees. Start With This 1-Minute Technique Instead",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b4dda2410d87942a3501": {
+      "storyId": "b4dda2410d87942a3501",
+      "url": "https://mashable.com/tech/holiday-commercials-say-no-to-ai",
+      "title": "AI ads are flopping with the public. Did Madison Ave. finally get the message?",
+      "source": "Mashable AI",
+      "published": "2026-12-04T18:56:31.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "acecd0301e6e06482804cd91",
+      "bodyFingerprint": "e5ba0820f99b47caafe953cd",
+      "bodyCharacterCount": 6714,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T01:51:10.594Z",
+      "assessment": {
+        "centralEvent": "AI ads are flopping with the public. Did Madison Ave. finally get the message?",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "McDonald’s Netherlands had to yank its 45-second AI-generated Christmas ad after just days because viewers found its phoniness downright bah-humbuggy.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 59,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "7cb44635017aadfd1483": {
+      "storyId": "7cb44635017aadfd1483",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "source": "Ars Technica AI",
+      "published": "2026-12-04T19:48:39.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "0a01a69cde14b84bc6cb96c1",
+      "bodyFingerprint": "48937151f6264a476162e32b",
+      "bodyCharacterCount": 3420,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T01:51:10.622Z",
+      "assessment": {
+        "centralEvent": "Ars Live: How to make sure AI benefits society",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Linder chair and professor at the Institute for Advanced Study’s School of Social Science.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 30,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "78b24bd6fa2cc5f34d89": {
+      "storyId": "78b24bd6fa2cc5f34d89",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+      "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-04T23:09:11.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "363da09fd16b372f94201a50",
+      "bodyFingerprint": "d63d66191e700bfab020c98b",
+      "bodyCharacterCount": 9399,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T01:51:10.652Z",
+      "assessment": {
+        "centralEvent": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Numerous experiments have demonstrated that these atomic pairs can outperform their single-atom counterparts, but the underlying reason has remained unclear.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 61,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b8e4bca96f6c0bbf60c7": {
+      "storyId": "b8e4bca96f6c0bbf60c7",
+      "url": "https://thedispatch.com/newsletter/gfile/artificial-intelligency-internet-vulnerability-meatspace",
+      "title": "In Praise of Meatspace Over Virtual Space",
+      "source": "The Dispatch AI",
+      "published": "2026-12-04T22:43:48+00:00",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f94e2e4ee5200dfb628b649b",
+      "bodyFingerprint": "d8fa0d751ae704f9d8780b1c",
+      "bodyCharacterCount": 5766,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T01:51:11.054Z",
+      "assessment": {
+        "centralEvent": "In Praise of Meatspace Over Virtual Space",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Text Size { this.tooltipOpen = false; }, 200); } }\" class=\"relative\"> Members can share articles with friends & family to bypass the paywall. { // Only show dropdown for actual errors, not user cancellation // User cancellation has error.na",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Your gift link works for 30 days.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "More immediately prior to that, Jonah spent two decades at National Review, where he was a senior editor, among other things.",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 1,
+            "source": "body",
+            "excerpt": "0 && $store.user.loaded\" x-cloak x-transition:enter=\"transition-transform ease-out duration-300\" x-transition:enter-start=\"translate-y-full\" x-transition:enter-end=\"translate-y-0\" x-transition:leave=\"transition-transform ease-in duration-30",
+            "matchedRule": "/\\b(?:patched|fixed|restored|recovered|reversible|quickly resolved)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "0 && $store.user.loaded\" x-cloak x-transition:enter=\"transition-transform ease-out duration-300\" x-transition:enter-start=\"translate-y-full\" x-transition:enter-end=\"translate-y-0\" x-transition:leave=\"transition-transform ease-in duration-30",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 26,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.59,
+        "rawScore": 28.59,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.4175,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 3,
+          "reversibility": 1,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-04T19:08:53.079Z"
+  "updatedAt": "2026-12-05T01:51:11.054Z"
 }
