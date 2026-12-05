@@ -433099,8 +433099,888 @@
           "vulnerability": 0
         }
       }
+    },
+    "a1f1ba25014fd4f538a8": {
+      "storyId": "a1f1ba25014fd4f538a8",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "source": "TechCrunch AI",
+      "published": "2026-12-05T18:51:03.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "939639f511645483356b97af",
+      "bodyFingerprint": "ad65a839e127cfd61fb90d28",
+      "bodyCharacterCount": 2312,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T19:17:41.619Z",
+      "assessment": {
+        "centralEvent": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Sign up for our waitlist Register Now Newsletters See More Subscribe for the industry’s biggest tech news Related Hardware XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package Aisha Malik 2 hours ago Governm",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 11,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6006ed602d69be6e7137": {
+      "storyId": "6006ed602d69be6e7137",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+      "title": "Jensen Huang does not recall",
+      "source": "TechCrunch AI",
+      "published": "2026-12-05T16:45:11.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b1d034113921dfdcd3b475a5",
+      "bodyFingerprint": "f4e6f08da62aa3bfd41288c7",
+      "bodyCharacterCount": 5463,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T19:17:41.627Z",
+      "assessment": {
+        "centralEvent": "Jensen Huang does not recall",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "We have received an email with guidance from the White House Counsel’s Office, and we have that guidance.” In their statement about the transcript, Mast and Moolenaar repeated their criticism of Huang’s “willful blindness to his role in our",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door testimony with the House Foreign Affairs Committee, according to a new statement from the committee.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "In one exchange, John Moolenaar (the Republican chairman of the House Select Committee on the Chinese Communist Party) asked Huang if he holds a national security clearance, to which he replied, “From time to time, sir.” When Mast asked abo",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 3,
+            "source": "body",
+            "excerpt": "We have received an email with guidance from the White House Counsel’s Office, and we have that guidance.” In their statement about the transcript, Mast and Moolenaar repeated their criticism of Huang’s “willful blindness to his role in our",
+            "matchedRule": "/\\b(?:repeated|recurring|ongoing pattern|pattern of|again and again)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 27,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.57,
+        "rawScore": 27.57,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.325,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 3,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ff12bf225617f4a94825": {
+      "storyId": "ff12bf225617f4a94825",
+      "url": "https://www.inc.com/david-finkel/ai-traffic-jumped-91-on-cyber-monday-would-your-business-dashboard-have-noticed/91447476",
+      "title": "AI Traffic Jumped 91% on Cyber Monday. Would Your Business Dashboard Have Noticed?",
+      "source": "Inc. AI",
+      "published": "2026-12-05T18:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "34fc24c318f9df9469a88547",
+      "bodyFingerprint": "b1a7ef94f05f2eb07ca71bcd",
+      "bodyCharacterCount": 61,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-05T19:17:41.638Z",
+      "assessment": {
+        "centralEvent": "AI Traffic Jumped 91% on Cyber Monday. Would Your Business Dashboard Have Noticed?",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "2060fa1cfd5b7cd24246": {
+      "storyId": "2060fa1cfd5b7cd24246",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "source": "The Guardian AI",
+      "published": "2026-12-05T19:15:21.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "5c833700eb7cdbd559c5c988",
+      "bodyFingerprint": "682883ecd0fb35a29ff44e74",
+      "bodyCharacterCount": 2185,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T19:17:41.689Z",
+      "assessment": {
+        "centralEvent": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 14,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "872b9412e49550e1a44e": {
+      "storyId": "872b9412e49550e1a44e",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "source": "The Guardian AI",
+      "published": "2026-12-05T13:49:14.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b935327d62a464f16862ff65",
+      "bodyFingerprint": "8de3cffc859afcaaf0940e58",
+      "bodyCharacterCount": 6757,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T19:17:41.723Z",
+      "assessment": {
+        "centralEvent": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Moscow alleged a leaked phone call showed the two countries were plotting to seize Kaliningrad, a Russian exclave between Poland and Lithuania.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "While noting increased awareness among governments, the billionaire, who is also the co-founder of the University of Cambridge’s Centre for the Study of Existential Risk, added: “I don’t think any government on this planet has now realised ",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "From global regulation to ‘kill switch’: five ways the world could rein in AI Read more In a speech addressing the collapse of global trust, Metreweli, the head of MI6 , stressed the world need not turn into a runaway train, and humans coul",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 36,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.08,
+        "rawScore": 47.08,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.28,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "0871a68bb4fc2b8cc01f": {
+      "storyId": "0871a68bb4fc2b8cc01f",
+      "url": "https://www.inc.com/robert-gillespie/canva-ai-assistants-mid-workflow-sales-channel/91445014",
+      "title": "Canva Is Getting Hired Mid-Workflow. Why Every Business Should Treat AI Assistants as a Sales Channel",
+      "source": "Inc. AI",
+      "published": "2026-12-05T14:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "e32feedc37c1344e675231d3",
+      "bodyFingerprint": "85029c4a740d248a2f84d1f8",
+      "bodyCharacterCount": 153,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-05T19:17:41.725Z",
+      "assessment": {
+        "centralEvent": "Canva Is Getting Hired Mid-Workflow. Why Every Business Should Treat AI Assistants as a Sales Channel",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9f4c5b3a363371b36cb7": {
+      "storyId": "9f4c5b3a363371b36cb7",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "source": "The Verge AI",
+      "published": "2026-12-05T15:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2b937328864f460f30736485",
+      "bodyFingerprint": "597b433df87fe556bb7920b7",
+      "bodyCharacterCount": 18023,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T19:17:41.780Z",
+      "assessment": {
+        "centralEvent": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "One way you can see this is that a language model today is exposed to all of these RL environments, all of these tasks it’s said to get great at, and all of these environments today are handcrafted.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video data he wanted at a rate of $100 per hour of video, which apparently is quite high.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "How many people is Odyssey today?",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Nilay Patel AI Business Decoder Podcasts Robot Tech Most Popular Most Popular The Kindle is finally a great gadget Chamberlain is giving itself a permanent license to your data and may use it to train AI Drugs aren’t good for everyone Silic",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "That’s why we wake up every day.",
+            "matchedRule": "/\\b(?:widespread and continuous|continuously occurring|every day|daily occurrence)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 753,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 50.16,
+        "rawScore": 50.16,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.56,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 2,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 4,
+          "vulnerability": 0
+        }
+      }
+    },
+    "088e084722239356e71d": {
+      "storyId": "088e084722239356e71d",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+      "source": "The Guardian AI",
+      "published": "2026-12-05T15:20:27.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "5b915c49e9a6465790bc01a3",
+      "bodyFingerprint": "171b49e6504dafa686be62fe",
+      "bodyCharacterCount": 7585,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T19:17:41.829Z",
+      "assessment": {
+        "centralEvent": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Photograph: Christian Sinibaldi/The Guardian The broad coalition of groups at the March Against the Machines demonstration is demanding government regulation of AI amid widespread concern the technology will do harm to society and the envir",
+            "matchedRule": "/\\b(?:major|widespread|severe)\\b.*\\b(?:outage|breach|disruption|harm|pollution|damage)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existen",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Photograph: Christian Sinibaldi/The Guardian The march came at a time of global concern about the dangers of AI.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "“It’s so irreversible, the scale ... it’s not something that could be put back.” skip past newsletter promotion after newsletter promotion She said that she was “in tears for a week” when the 344-hectare (850-acres) project in the town of G",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Explore more on these topics AI (artificial intelligence) Computing London Protest news Share Reuse this content More on this story More on this story ‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriou",
+            "matchedRule": "/\\b(?:multiple|several|two|three|four|five)\\b.*\\b(?:incidents?|attacks?|breaches?|cases?|organizations?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 47,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.84,
+        "rawScore": 68.84,
+        "band": "ALARMING",
+        "requestedBand": "DIRE",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.44,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "Dire requires strongly confirmed severe harm and at least two aggravating conditions."
+        ],
+        "factors": {
+          "harm": 3,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 2,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9469fee28cf0eda7c7a9": {
+      "storyId": "9469fee28cf0eda7c7a9",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
+      "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
+      "source": "The Guardian AI",
+      "published": "2026-12-05T12:00:27.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4d37a726c93d088401d7950f",
+      "bodyFingerprint": "5c15158e3b743dbd03aaee69",
+      "bodyCharacterCount": 18023,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T19:17:41.868Z",
+      "assessment": {
+        "centralEvent": "Trust me, I’m a doctor ... or am I? The AI medical influencers hawking you supplements you don’t need",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "But it does mean that whether you’re buying a hairbrush or a bike part, there’s no real way of knowing whether you’re doing so from a real-life business, or from a savvy teenager in their childhood bedroom, or from a criminal gang running a",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Alongside the usual ads from health-testing labs and GLP-1 weight-loss providers that I was used to seeing every day, I was also being served a lot more of a particular kind of advertisement; one in which apparently real people talk straigh",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Andrei Skorobogatov is policy director at Global Anti Scam Alliance, a network of financial organisations, government bodies and police forces that work together to prevent scams and minimise their financial and emotional harm.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Alongside the usual ads from health-testing labs and GLP-1 weight-loss providers that I was used to seeing every day, I was also being served a lot more of a particular kind of advertisement; one in which apparently real people talk straigh",
+            "matchedRule": "/\\b(?:widespread and continuous|continuously occurring|every day|daily occurrence)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 121,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 49.5,
+        "rawScore": 49.5,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.5,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 4,
+          "vulnerability": 0
+        }
+      }
+    },
+    "dadb2fef059828408212": {
+      "storyId": "dadb2fef059828408212",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+      "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+      "source": "The Guardian AI",
+      "published": "2026-12-05T13:31:47.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "7862cee2ff20a6664ab41a7a",
+      "bodyFingerprint": "b42cedb3dced88703b341a6e",
+      "bodyCharacterCount": 6345,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T19:17:41.877Z",
+      "assessment": {
+        "centralEvent": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "AI boom in Europe could create as much annual pollution as Belgium AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe ‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
+            "matchedRule": "/\\b(?:material harm|meaningful harm|significant disruption|financial loss|pollution)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "A purported Japanese-language transcript of a call between the two leaders, which the UK has called fake and France a “crude forgery”, first emerged on 1 December, posted by an anonymous blogger with fewer than two dozen followers – and was",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Metreweli spoke of the rise in global conflicts and their expanding dimensions , including cyber and cognitive warfare.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 3 supported factors; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 36,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.05,
+        "rawScore": 25.05,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.095,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 1,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ec03bfb4eb323ad539cd": {
+      "storyId": "ec03bfb4eb323ad539cd",
+      "url": "https://news.sky.com/story/anthropic-and-openai-agressively-changing-their-systems-to-cope-with-ai-advances-13603481",
+      "title": "Anthropic and OpenAI 'aggressively' changing their systems to cope with AI advances",
+      "source": "Sky News AI",
+      "published": "2026-10-25T08:44:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "46decb5d9ae2ed37f9acab71",
+      "bodyFingerprint": "6e6c8c39bd11e155ebed4f14",
+      "bodyCharacterCount": 146,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-05T19:17:42.043Z",
+      "assessment": {
+        "centralEvent": "Anthropic and OpenAI 'aggressively' changing their systems to cope with AI advances",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "c6e82fbcc6d7c04d34a7": {
+      "storyId": "c6e82fbcc6d7c04d34a7",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "source": "WIRED AI",
+      "published": "2026-12-05T13:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "cef3b24924fe9bd96a3563e0",
+      "bodyFingerprint": "81b8abd0647292209bb4f9a7",
+      "bodyCharacterCount": 8662,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T19:17:42.158Z",
+      "assessment": {
+        "centralEvent": "Vagueposting Is Fueling AI-Related Encryption Panic",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Researchers from the security firm ESET published findings this week about Android malware they call TZRat that can gain deep privileges on a victim device to send a real-time screen stream to attackers without any notification or warning t",
+            "matchedRule": "/\\b(?:malware|malicious code|unauthorized access|took over|hijack)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "AI-assisted analysis is helping to unearth more vulnerabilities that need patching in software as well as more avenues to potentially break components of long-standing classical encryption schemes.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "And the US National Institute of Standards and Technology outlined clearly on Thursday that organizations should “aggressively accelerate their planned transition to post-quantum cryptography.” NIST added, too, that “it is both prudent and ",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 43,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.59,
+        "rawScore": 46.59,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.235,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b8fd480fd9a94f4e51b2": {
+      "storyId": "b8fd480fd9a94f4e51b2",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "source": "Nature AI News & Comment",
+      "published": "2026-12-05T00:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d9e55a1e57be79a1744913fb",
+      "bodyFingerprint": "89d29d60c1ad46778f6eed49",
+      "bodyCharacterCount": 76,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-05T19:17:42.838Z",
+      "assessment": {
+        "centralEvent": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": true,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-05T10:46:53.436Z"
+  "updatedAt": "2026-12-05T19:17:42.838Z"
 }
