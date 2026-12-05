@@ -432633,8 +432633,474 @@
           "vulnerability": 0
         }
       }
+    },
+    "66232e36e4ce962bb16f": {
+      "storyId": "66232e36e4ce962bb16f",
+      "url": "https://news.sky.com/story/british-spies-tracking-catastrophic-risks-involving-ai-and-chemical-weapons-mi6-chief-warns-13620184",
+      "title": "World may face 'unprecedented danger' over 'exponential technological change', MI6 chief warns",
+      "source": "Sky News AI",
+      "published": "2026-12-05T08:48:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "236c5a48e31e9a8d222f5a95",
+      "bodyFingerprint": "dfd3064cd58cf4af8b6afa3d",
+      "bodyCharacterCount": 196,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-05T10:46:53.038Z",
+      "assessment": {
+        "centralEvent": "World may face 'unprecedented danger' over 'exponential technological change', MI6 chief warns",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "title",
+            "excerpt": "World may face 'unprecedented danger' over 'exponential technological change', MI6 chief warns",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "The head of MI6 has proposed a crisis hotline with China on artificial intelligence threats as she warned of \"potentially catastrophic risks\" involving chemical, biological and autonomous weapons.",
+            "matchedRule": "/\\b(?:proposal|proposed|planned|considering|expects?|predicts?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 2 supported factors; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 24.55,
+        "rawScore": 24.55,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6692fbf8655179fd928f": {
+      "storyId": "6692fbf8655179fd928f",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_campaign=rss&at_medium=RSS",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "source": "BBC News AI",
+      "published": "2026-12-05T06:57:02.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "015390fc59eb08a438a62e0b",
+      "bodyFingerprint": "407a23199e020baa2f1f8d20",
+      "bodyCharacterCount": 4255,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T10:46:53.406Z",
+      "assessment": {
+        "centralEvent": "Keep AI under human control or risk extinction, Anthropic investor warns",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "title",
+            "excerpt": "Keep AI under human control or risk extinction, Anthropic investor warns",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Figure caption, Watch: Anthropic investor tells the BBC governments are not braced for AI impacts By Laura Kuenssberg and James Gregory Published 5 December 2026, 06:01 GMT Updated 3 hours ago A leading investor in Anthropic has said he doe",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Global regulations have struggled to keep pace with recent AI development, with governments around the world having diverse responses to the rise of the technology. \"I do think there is kind of increased awareness among the governments, but",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 21,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.18,
+        "rawScore": 28.18,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "0d511b26d23666d24947": {
+      "storyId": "0d511b26d23666d24947",
+      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_campaign=rss&at_medium=RSS",
+      "title": "Anthropic investor warns of 'human extinction' threat from AI",
+      "source": "BBC News AI",
+      "published": "2026-12-05T09:14:54.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a25ec66ee6640b6fda5ce56d",
+      "bodyFingerprint": "18719b9903b3d36859bed89c",
+      "bodyCharacterCount": 323,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T10:46:53.411Z",
+      "assessment": {
+        "centralEvent": "Anthropic investor warns of 'human extinction' threat from AI",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Section News Published 1 hour ago Share close panel Share page Copy link About sharing Related topics Artificial intelligence Follow Artificial intelligence Read description",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "baaf38b96b58995dc94a": {
+      "storyId": "baaf38b96b58995dc94a",
+      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_campaign=rss&at_medium=RSS",
+      "title": "Meet the face behind a viral AI chatbot",
+      "source": "BBC News AI",
+      "published": "2026-12-05T07:48:33.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "09a1a50f6831b03b07573b33",
+      "bodyFingerprint": "a4c6af95ada0d75ec1f2b7b1",
+      "bodyCharacterCount": 133,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-05T10:46:53.414Z",
+      "assessment": {
+        "centralEvent": "Meet the face behind a viral AI chatbot",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "3adb9f289ee8df55ea69": {
+      "storyId": "3adb9f289ee8df55ea69",
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_campaign=rss&at_medium=RSS",
+      "title": "Meet the face behind a viral AI chatbot",
+      "source": "BBC News AI",
+      "published": "2026-12-05T06:56:25.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "ae4d57e2812ff9e103dc5f0d",
+      "bodyFingerprint": "a642864e72248676b2c45658",
+      "bodyCharacterCount": 700,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T10:46:53.422Z",
+      "assessment": {
+        "centralEvent": "Meet the face behind a viral AI chatbot",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Subsection BBC Verify Published 3 hours ago Share close panel Share page Copy link About sharing Related topics Artificial intelligence Follow Artificial intelligence Social media Follow Social media Read description",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 9,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "fd6adc8e6a304fb84b68": {
+      "storyId": "fd6adc8e6a304fb84b68",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vg7kpnzl3o?at_campaign=rss&at_medium=RSS",
+      "title": "The Papers: 'Irresponsible' not to pursue EU ties and King's 'Machina Carta' to curb AI",
+      "source": "BBC News AI",
+      "published": "2026-12-05T05:18:05.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f10ec211363711c825f87109",
+      "bodyFingerprint": "be81017a2022aa2171d28996",
+      "bodyCharacterCount": 5577,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T10:46:53.428Z",
+      "assessment": {
+        "centralEvent": "The Papers: 'Irresponsible' not to pursue EU ties and King's 'Machina Carta' to curb AI",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The Daily Telegraph says Thames Water has issued a festive fatberg warning to customers.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Published 5 December 2026, 02:22 GMT Updated 5 hours ago Image caption, The front page of the Guardian leads with UK's First Secretary of State Louise Haigh backing Andy Burnham's plans for closer ties with the European Union.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Image caption, Four London councils, which together will collect more than half the national levy, say they will not have enough time to implement Labour's mansion tax - writes the Daily Telegraph.",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Get Me Out Of Here helped her process the death of her ex Ricky Hatton who died last year.",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Image caption, The Daily Mail writes French police blocked three British journalists trying to film a dinghy on a beach in Hardelot-Plage entering the English channel with 60 migrants on board - on the same day a young girl died on a small ",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 36,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 29.83,
+        "rawScore": 29.83,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.53,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 3,
+          "reversibility": 4,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "5a0ca7742041b5d2a0cd": {
+      "storyId": "5a0ca7742041b5d2a0cd",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
+      "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
+      "source": "The Guardian AI",
+      "published": "2026-12-05T07:00:19.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "162eb610910831404d2297da",
+      "bodyFingerprint": "d9c6bbbdbcbd226af8a99f06",
+      "bodyCharacterCount": 6486,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-05T10:46:53.436Z",
+      "assessment": {
+        "centralEvent": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Extending the licence fee to streamers would only stoke public resentment – but the broadcaster is crucial to our national wellbeing, and we must say so “Slopaganda” is, according to the publishers of the Oxford English Dictionary, official",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 40,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-05T01:51:11.054Z"
+  "updatedAt": "2026-12-05T10:46:53.436Z"
 }
