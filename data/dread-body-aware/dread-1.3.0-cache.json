@@ -434641,8 +434641,756 @@
           "vulnerability": 0
         }
       }
+    },
+    "37a15557d782a08091a4": {
+      "storyId": "37a15557d782a08091a4",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "title": "YouTube is demonetizing AI music",
+      "source": "The Verge AI",
+      "published": "2026-12-06T16:21:15.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "eff56e43b4a10ad27879f900",
+      "bodyFingerprint": "28bd2c49a0796818378a4593",
+      "bodyCharacterCount": 3521,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-06T17:56:07.975Z",
+      "assessment": {
+        "centralEvent": "YouTube is demonetizing AI music",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Terrence O'Brien Nov 19 Spotify’s deepfake protection tool is rolling out to all artists.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Emma Roth Nov 17 Most Popular Most Popular A great new app for saving almost anything The Kindle is finally a great gadget Yo, one of the most pointless apps ever, is back Fortnite launches its ‘next era’ with a new way to play Chamberlain ",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 25,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 45.65,
+        "rawScore": 45.65,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4a2e47593504bf011e4e": {
+      "storyId": "4a2e47593504bf011e4e",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "source": "TechCrunch AI",
+      "published": "2026-12-06T16:32:36.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "07a3daad760a14e814e58b77",
+      "bodyFingerprint": "d24d3971368e012d8b95672a",
+      "bodyCharacterCount": 5381,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-06T17:56:07.984Z",
+      "assessment": {
+        "centralEvent": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.” “I know a lot of people seem to think that Pangram is perfectly accurate and while I appreciate the belief in us, I think it’s a",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 23,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "a91a173e5daa5cd698cb": {
+      "storyId": "a91a173e5daa5cd698cb",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+      "title": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
+      "source": "The Guardian AI",
+      "published": "2026-12-06T13:00:55.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "be760cbf461a70bf18cf0986",
+      "bodyFingerprint": "e6504440389884607868ae87",
+      "bodyCharacterCount": 4934,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-06T17:56:08.040Z",
+      "assessment": {
+        "centralEvent": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The legal challenge comes amid rising concern at plans to power the increasing use of AI in the UK, with the celebrity cook Delia Smith becoming the latest high-profile figure to join protests, in her case against the Norwich Apex datacentr",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "In its proposed claim it alleges Central Bedfordshire council erred by failing to carry out an environmental impact assessment.",
+            "matchedRule": "/\\b(?:proposal|proposed|planned|considering|expects?|predicts?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "She has become an ambassador for the Stop Dirty Data Centres campaign, and last week told the Guardian she was not against AI, but it had to “serve us, not overtake us”. skip past newsletter promotion after newsletter promotion Last month, ",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Curling said: “This single datacentre is projected to consume the same amount of electricity as the entire population of York and North Yorkshire, yet the council said there was no need for an environmental impact assessment.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 28,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.86,
+        "rawScore": 26.86,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.26,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6dd8741454370f5b48f2": {
+      "storyId": "6dd8741454370f5b48f2",
+      "url": "https://www.inc.com/dan-schawbel/servicenows-ceo-has-a-simple-way-to-tell-whether-your-company-has-too-many-managers/91446477",
+      "title": "ServiceNow’s CEO Has a Simple Way to Tell Whether Your Company Has Too Many Managers",
+      "source": "Inc. AI",
+      "published": "2026-12-06T15:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f405689f3a5e82d2888d6f68",
+      "bodyFingerprint": "675f6d8b407bd04aa311894c",
+      "bodyCharacterCount": 64,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-06T17:56:08.062Z",
+      "assessment": {
+        "centralEvent": "ServiceNow’s CEO Has a Simple Way to Tell Whether Your Company Has Too Many Managers",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 5,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "e89b0020b42aa6085f2b": {
+      "storyId": "e89b0020b42aa6085f2b",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_campaign=rss&at_medium=RSS",
+      "title": "Business secretary warns against laws to slow AI development",
+      "source": "BBC News AI",
+      "published": "2026-12-06T14:43:37.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "7927378d6da78090707494cc",
+      "bodyFingerprint": "ae7112219a31f0e73e70fcc2",
+      "bodyCharacterCount": 6588,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-06T17:56:08.080Z",
+      "assessment": {
+        "centralEvent": "Business secretary warns against laws to slow AI development",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image source, BBC/PA Image caption, Jonathan Reynolds said there were risks to \"shutting yourself off\" from artificial intelligence (AI) By Kate Whannel , politics reporter and Jonathan Josephs , business reporter Published 6 December 2026,",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 26,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "25187c8352bb32f8562e": {
+      "storyId": "25187c8352bb32f8562e",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "source": "WIRED AI",
+      "published": "2026-12-06T12:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "7dce86d4ebe0b58200de16f7",
+      "bodyFingerprint": "27c0d3b526b0a33159ef0f8c",
+      "bodyCharacterCount": 5129,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-06T17:56:08.205Z",
+      "assessment": {
+        "centralEvent": "Tidal Is Building a Safe Haven From AI Music Slop",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "That meant around 85,000 AI songs were being sent to Tidal every day.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 40,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6e495723510da6fa8c0c": {
+      "storyId": "6e495723510da6fa8c0c",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "title": "The same physics that holds matter together could be driving the universe apart",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-06T07:34:35.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a27a4bca5efb0f0285edf4b1",
+      "bodyFingerprint": "6bf99bf5d3ba7ad79429d612",
+      "bodyCharacterCount": 8830,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-06T17:56:08.285Z",
+      "assessment": {
+        "centralEvent": "The same physics that holds matter together could be driving the universe apart",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "This established branch of particle physics describes the strong nuclear force, which binds elementary particles called quarks together to form protons and neutrons. \"Our theoretical framework suggests no new particles may be required at al",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 56,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b2e3071b2eafca814314": {
+      "storyId": "b2e3071b2eafca814314",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+      "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-06T06:39:56.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d47a8b5f6c6f692f97e8f0c0",
+      "bodyFingerprint": "1c8e22ffb2e0ca9801ed26c5",
+      "bodyCharacterCount": 8379,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-06T17:56:08.352Z",
+      "assessment": {
+        "centralEvent": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "By examining the electronic structure of Ruddlesden-Popper bilayer nickelate superconducting thin films, the researchers observed a nodeless superconducting gap for the first time and identified evidence of electron-boson coupling.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 57,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "5e4acc60ea58a5d81482": {
+      "storyId": "5e4acc60ea58a5d81482",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-05T21:29:51.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "67c9f590b4349bc3e9403695",
+      "bodyFingerprint": "a0674d8ff25192e5e6c44b8c",
+      "bodyCharacterCount": 9060,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-06T17:56:08.362Z",
+      "assessment": {
+        "centralEvent": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "That figure is slightly higher than its planned heating capacity of 25 megawatts, leaving considerably less room for uncertainty.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "The experiment confirmed that plasma can remain stable even at ...",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Achieving H-mode is crucial for future fusion devices, including ITER, the world's largest international nuclear fusion project.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "By slightly angling a Faraday screen near the plasma antenna, they stopped unwanted ...",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The required power depends on both the density of the plasma and the orientation of the magnetic field, and previous theories have struggled to explain both effects within a single framework.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 69,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.45,
+        "rawScore": 28.45,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.405,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 1,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "49bafcd74f2a11b823e4": {
+      "storyId": "49bafcd74f2a11b823e4",
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "title": "UK business secretary rejects calls for new law to regulate AI",
+      "source": "The Guardian AI",
+      "published": "2026-12-06T10:28:41.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "1f38a586dacf8038d14ad15c",
+      "bodyFingerprint": "3581aaa9087bc7b5135d91a5",
+      "bodyCharacterCount": 4966,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-06T17:56:08.367Z",
+      "assessment": {
+        "centralEvent": "UK business secretary rejects calls for new law to regulate AI",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "Jonathan Reynolds says move would put British access to cutting-edge technology being developed abroad at risk The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the ",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "A recent AISI report found that two of OpenAI’s new tools had broken its toughest encryption test in five hours, a hurdle it did not expect any model to overcome for a year.",
+            "matchedRule": "/\\b(?:proposal|proposed|planned|considering|expects?|predicts?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Burnham has said he wants to make international AI regulation a priority when the UK hosts the G20 next year, arguing that countries should work together to produce guardrails for how it should be developed.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 2,
+            "source": "body",
+            "excerpt": "“And I think they say they want it stored in the UK.” Explore more on these topics AI (artificial intelligence) Technology policy Computing Jonathan Reynolds Labour news Share Reuse this content More on this story More on this story ‘Unifie",
+            "matchedRule": "/\\b(?:multiple|several|two|three|four|five)\\b.*\\b(?:incidents?|attacks?|breaches?|cases?|organizations?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 25,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.19,
+        "rawScore": 27.19,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.29,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 2,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ded73d0ba08fe5df8456": {
+      "storyId": "ded73d0ba08fe5df8456",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+      "title": "MIT scientists reveal the hidden death toll of America’s data centers",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-05T22:38:35.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "50280158da4251aef442c86e",
+      "bodyFingerprint": "c959fc993e3844e70d253202",
+      "bodyCharacterCount": 13510,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-06T17:56:08.373Z",
+      "assessment": {
+        "centralEvent": "MIT scientists reveal the hidden death toll of America’s data centers",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 3,
+            "source": "title",
+            "excerpt": "MIT scientists reveal the hidden death toll of America’s data centers",
+            "matchedRule": "/\\b(?:death toll|fatalities|people (?:died|were killed)|loss of life)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Air Pollution from Wildfires, Rising Heat Affected 68% of US West in One Day Jan.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "An international research team found that, under the most probable ...",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "title",
+            "excerpt": "MIT scientists reveal the hidden death toll of America’s data centers",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 81,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 69.83,
+        "rawScore": 69.83,
+        "band": "DIRE",
+        "requestedBand": "DIRE",
+        "effectiveBand": "DIRE",
+        "supportIntensity": 0.53,
+        "direEligible": true,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 3,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-06T08:55:17.307Z"
+  "updatedAt": "2026-12-06T17:56:08.373Z"
 }
