@@ -434370,8 +434370,279 @@
           "vulnerability": 0
         }
       }
+    },
+    "8308532297f19c5d2cf8": {
+      "storyId": "8308532297f19c5d2cf8",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_campaign=rss&at_medium=RSS",
+      "title": "I let an AI agent organise my life and it became weirdly protective of me",
+      "source": "BBC News AI",
+      "published": "2026-12-06T00:28:18.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "ccf492000477cf196babc223",
+      "bodyFingerprint": "d89694b021a42a7e04a30f99",
+      "bodyCharacterCount": 10538,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-06T08:55:17.141Z",
+      "assessment": {
+        "centralEvent": "I let an AI agent organise my life and it became weirdly protective of me",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image caption, I set up my AI agent as my personal meal planner - every day is sorted for food By Tristan Redman The Global Story podcast Published 8 hours ago I'm watching a cursor whizzing around my laptop screen.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 114,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9f7c969fcfc83e4244a7": {
+      "storyId": "9f7c969fcfc83e4244a7",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_campaign=rss&at_medium=RSS",
+      "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
+      "source": "BBC News AI",
+      "published": "2026-12-06T06:08:17.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b9bebafe2137afe2707c0432",
+      "bodyFingerprint": "15abe4dbe7c4cd0a412edf15",
+      "bodyCharacterCount": 9220,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-06T08:55:17.147Z",
+      "assessment": {
+        "centralEvent": "Why 'housefishing' is making it harder for renters in New York to find a home",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "As generative AI tools like ChatGPT and Gemini become increasingly popular, it may also be creating a new pressure on people to keep up in a competitive market, Mor Naaman, a professor at Cornell Tech suggested. \"If you have a legitimate pr",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Figure caption, Watch: Renters warn of AI 'housefishing' in New York By Thomas Copeland and Alison Benjamin BBC Verify Published 2 hours ago When Alex Fuentes turned up to view an apartment in New York, the small dimly lit rental looked not",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "An analysis of nearly 5,000 listings on a single day in early November found that 29% included at least one image with an invisible AI watermark, although the extent of the alterations varied from light retouches to substantive changes, lik",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 52,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.53,
+        "rawScore": 26.53,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.23,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "e137c1567fe946a3c6ff": {
+      "storyId": "e137c1567fe946a3c6ff",
+      "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+      "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+      "source": "The Guardian AI",
+      "published": "2026-12-06T08:00:50.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "e22eed9701eacf1bd8cffbe5",
+      "bodyFingerprint": "0da57c942f47c73ab24f90e6",
+      "bodyCharacterCount": 4918,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-06T08:55:17.255Z",
+      "assessment": {
+        "centralEvent": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "It says the way the technology will be used includes helping promote and advertise items, developing tools for sellers, and detecting fraud.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Etsy, which has 5.8 million sellers around the world, is also investing in tools to spot misleading images and remove listings that use AI “to create fraudulent inventory”, and creating a route for vendors to report misleading AI imagery.",
+            "matchedRule": "/\\b(?:billions of people|across the world|around the world)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 31,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 45.98,
+        "rawScore": 45.98,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.18,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 0,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "aedcb89c0ee25b571a5f": {
+      "storyId": "aedcb89c0ee25b571a5f",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+      "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+      "source": "The Guardian AI",
+      "published": "2026-12-06T06:00:48.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "566f0cb2dc31c0d59d857dd4",
+      "bodyFingerprint": "07835b880019ec9c3c877103",
+      "bodyCharacterCount": 8216,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-06T08:55:17.307Z",
+      "assessment": {
+        "centralEvent": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Andy Burnham’s minister for AI has no department , and this still feels like a government that runs the risk of green-lighting just about anything in pursuit of “growth”.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“We’ve designed our sites on that whole image,” he said, “and I would be hopeful [that] if they ever do a datacentre award for how beautiful datacentres look, we’ll win first prize.” ILI’s PR then sent me two photographs – one an example of",
+            "matchedRule": "/\\b(?:proposal|proposed|planned|considering|expects?|predicts?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "“Some people don’t like AI,” Wilson told me, “and I respect their opinion ... but we’re evolving as a nation and as a species, and it’s the future.” The next day, as we made a two-part film for the Guardian’s Anywhere But Westminster series",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 3 supported factors; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 67,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.05,
+        "rawScore": 25.05,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.095,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 1,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-06T01:02:17.005Z"
+  "updatedAt": "2026-12-06T08:55:17.307Z"
 }
