@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-07T09:00:00.000Z",
+  "generatedAt": "2026-12-07T23:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-07",
@@ -17,11 +17,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 51.23
         },
         {
@@ -31,11 +31,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
           "peak": 50.16,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 50.16
         },
         {
@@ -45,11 +45,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/B_V4.jpg",
           "peak": 49.01,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 49.01
         },
         {
@@ -59,11 +59,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 49.01,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 49.01
         },
         {
@@ -87,11 +87,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Ars Technica AI",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
           "peak": 48.76,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 48.76
         },
         {
@@ -101,11 +101,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 48.73,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 48.73
         },
         {
@@ -115,11 +115,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 48.62,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 48.62
         },
         {
@@ -129,11 +129,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 48.45,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 48.45
         },
         {
@@ -143,11 +143,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/CleanShot-2026-11-17-at-7.11.44-AM@2x.png",
           "peak": 48.29,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 48.29
         }
       ]
@@ -14519,11 +14519,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 51.23
         },
         {
@@ -14533,11 +14533,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
           "peak": 50.16,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 50.16
         },
         {
@@ -14547,11 +14547,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/B_V4.jpg",
           "peak": 49.01,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 49.01
         },
         {
@@ -14561,11 +14561,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 49.01,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 49.01
         },
         {
@@ -14589,11 +14589,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Ars Technica AI",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
           "peak": 48.76,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 48.76
         },
         {
@@ -14603,11 +14603,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 48.73,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 48.73
         },
         {
@@ -14617,11 +14617,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 48.62,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 48.62
         },
         {
@@ -14631,11 +14631,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 48.45,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 48.45
         },
         {
@@ -14645,11 +14645,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/CleanShot-2026-11-17-at-7.11.44-AM@2x.png",
           "peak": 48.29,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 48.29
         }
       ]
@@ -16869,11 +16869,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 13,
+          "observations": 14,
           "daysTracked": 7,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 51.23
         },
         {
@@ -16883,11 +16883,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
           "peak": 50.16,
-          "observations": 5,
+          "observations": 6,
           "daysTracked": 3,
           "peakDate": "2026-12-05",
           "firstObservedAt": "2026-12-06T01:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 50.16
         },
         {
@@ -16939,11 +16939,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/B_V4.jpg",
           "peak": 49.01,
-          "observations": 13,
+          "observations": 14,
           "daysTracked": 7,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 49.01
         },
         {
@@ -16953,11 +16953,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 49.01,
-          "observations": 11,
+          "observations": 12,
           "daysTracked": 5,
           "peakDate": "2026-12-03",
           "firstObservedAt": "2026-12-03T18:00:00.000Z",
-          "lastObservedAt": "2026-12-07T09:00:00.000Z",
+          "lastObservedAt": "2026-12-07T23:00:00.000Z",
           "average": 49.01
         },
         {
