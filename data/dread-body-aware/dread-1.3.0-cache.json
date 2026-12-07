@@ -435632,8 +435632,541 @@
           "vulnerability": 0
         }
       }
+    },
+    "b526433ea0b4f7e2f81a": {
+      "storyId": "b526433ea0b4f7e2f81a",
+      "url": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
+      "title": "Magnifica Humanitas by Pope Leo review – an urgent message on AI that everyone should hear",
+      "source": "The Guardian AI",
+      "published": "2026-12-07T07:00:18.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "44f1fa1511bc86df9cd3d278",
+      "bodyFingerprint": "fc54a976d3487d1390326939",
+      "bodyCharacterCount": 7798,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T09:53:11.969Z",
+      "assessment": {
+        "centralEvent": "Magnifica Humanitas by Pope Leo review – an urgent message on AI that everyone should hear",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The rush towards the dream of general AI can seem energetic and bold, but it’s also marked by a kind of passivity.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 86,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "7b91fe8499d6a9f8c6fb": {
+      "storyId": "7b91fe8499d6a9f8c6fb",
+      "url": "https://www.inc.com/daniel-robbins/she-worked-at-j-p-morgan-and-bought-designer-shoes-until-1-cheap-mistake-exposed-why-she-was-still-broke/91447434",
+      "title": "She Worked at J.P. Morgan and Bought Designer Shoes—Until 1 Cheap Mistake Exposed Why She Was Still Broke",
+      "source": "Inc. AI",
+      "published": "2026-12-07T09:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "3b2f6a4ef674673c46486a25",
+      "bodyFingerprint": "34a4062e7f9d3222c6b82b3b",
+      "bodyCharacterCount": 212,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-07T09:53:11.998Z",
+      "assessment": {
+        "centralEvent": "She Worked at J.P. Morgan and Bought Designer Shoes—Until 1 Cheap Mistake Exposed Why She Was Still Broke",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "title",
+            "excerpt": "Morgan and Bought Designer Shoes—Until 1 Cheap Mistake Exposed Why She Was Still Broke",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "title",
+            "excerpt": "Morgan and Bought Designer Shoes—Until 1 Cheap Mistake Exposed Why She Was Still Broke",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 46.2,
+        "rawScore": 46.2,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "77348eeb6a1a2b0350be": {
+      "storyId": "77348eeb6a1a2b0350be",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+      "title": "Stretching diamonds unlocks a hidden quantum power",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-07T09:43:30.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "89637baad505c0fa92fae520",
+      "bodyFingerprint": "b72443ca66c6e7759cb073ed",
+      "bodyCharacterCount": 9680,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T09:53:12.120Z",
+      "assessment": {
+        "centralEvent": "Stretching diamonds unlocks a hidden quantum power",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The discovery could lay the foundation for a new generation of quantum sensors capable of detecting pressure, temperature, and other physical changes with unprecedented precision.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "The researchers found that both the color and intensity of the emitted light shift in a gradual, predictable manner as the crystal is stretched or compressed.",
+            "matchedRule": "/\\b(?:investigation|researchers?|officials?|court|regulator)\\b.*\\b(?:found|concluded|reported|ruled)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "An international research team led by scientists from the Singapore University of Technology and Design (SUTD) and Yangzhou University in China set out to investigate what happens to these defects when the diamond's crystal structure is str",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "An Elegant Method for the Detection of Single Spins Using Photovoltage Apr.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 63,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.96,
+        "rawScore": 27.96,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.36,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8bdc611f5a25d9a9c5e4": {
+      "storyId": "8bdc611f5a25d9a9c5e4",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+      "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-07T09:28:44.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4a9322026a957929cdc68fbc",
+      "bodyFingerprint": "abe94f7db0e0fe70f23608c1",
+      "bodyCharacterCount": 10295,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T09:53:12.136Z",
+      "assessment": {
+        "centralEvent": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "A Southwest Research Institute scientist contributed to a new study detailing how Neptune’s deep atmosphere appears substantially richer in oxygen than Uranus’s, hinting that the materials that make up the two planets came from different re",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 64,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ba294c42b60e8ef19ea3": {
+      "storyId": "ba294c42b60e8ef19ea3",
+      "url": "https://www.inc.com/kevin-haynes/a-new-font-offers-a-clever-way-to-thwart-ai/91447786",
+      "title": "A New Font Offers a Clever Way to Thwart AI",
+      "source": "Inc. AI",
+      "published": "2026-12-07T01:40:17.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "eead420e086265f08869a47e",
+      "bodyFingerprint": "b5611952e035ae3b545afe71",
+      "bodyCharacterCount": 173,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-07T09:53:12.137Z",
+      "assessment": {
+        "centralEvent": "A New Font Offers a Clever Way to Thwart AI",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 5,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "aa63677491b8c20e4656": {
+      "storyId": "aa63677491b8c20e4656",
+      "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+      "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
+      "source": "The Guardian AI",
+      "published": "2026-12-07T06:00:17.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "625922c6fe4382627e487d89",
+      "bodyFingerprint": "ca6975e597f94390a094d40c",
+      "bodyCharacterCount": 5233,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T09:53:12.151Z",
+      "assessment": {
+        "centralEvent": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Well-known AI artists such as Sienna Rose and Enlly Blue did not have releases labelled as such on some platforms AI-generated music with millions of plays is being streamed unlabelled across major platforms, according to a leaked report fr",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Well-known AI artists such as Sienna Rose and Enlly Blue did not have releases labelled as such on some platforms AI-generated music with millions of plays is being streamed unlabelled across major platforms, according to a leaked report fr",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "He hoped for a national investigation into how widespread AI is on music streaming platforms. skip past newsletter promotion after newsletter promotion Anthropic sued over alleged theft of ‘tens of thousands’ of songs Read more AI music can",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Tidal has stopped paying out on fully AI music.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 40,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.08,
+        "rawScore": 47.08,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.28,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "3955e0a4230080c7e57a": {
+      "storyId": "3955e0a4230080c7e57a",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+      "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-06T22:57:23.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b68b65700f057ef11ac6d32a",
+      "bodyFingerprint": "48c35cbc9cf45899bdbf972d",
+      "bodyCharacterCount": 11523,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T09:53:12.192Z",
+      "assessment": {
+        "centralEvent": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "summary",
+            "excerpt": "Previously demonstrated with light, this extraordinary phenomenon could unlock powerful new ways to manipulate electrons.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 92,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4d0b31fe7bbc4587ce92": {
+      "storyId": "4d0b31fe7bbc4587ce92",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/07/french-out-ai-in-what-to-teach-kids-in-2026-podcast",
+      "title": "French out, AI in? What to teach kids in 2026 – podcast",
+      "source": "The Guardian AI",
+      "published": "2026-12-07T03:00:12.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b58bb4a7517e5d2441a6934a",
+      "bodyFingerprint": "e9f675554e85c3c035bf1972",
+      "bodyCharacterCount": 1378,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T09:53:12.429Z",
+      "assessment": {
+        "centralEvent": "French out, AI in? What to teach kids in 2026 – podcast",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "But does the new focus – including potential courses on AI, travel and tourism, and healthcare – risk undermining academic standards?",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "Education editor, Richard Adams, reports on the government’s proposed changes to the national curriculum in England Rarely can proposed changes to a school curriculum have prompted so much rage.",
+            "matchedRule": "/\\b(?:proposal|proposed|planned|considering|expects?|predicts?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "summary",
+            "excerpt": "Education editor, Richard Adams, reports on the government’s proposed changes to the national curriculum in England Rarely can proposed changes to a school curriculum have prompted so much rage.",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 3 supported factors; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 12,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.05,
+        "rawScore": 25.05,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.095,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 1,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-07T00:18:37.183Z"
+  "updatedAt": "2026-12-07T09:53:12.429Z"
 }
