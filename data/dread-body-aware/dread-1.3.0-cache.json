@@ -436165,8 +436165,2031 @@
           "vulnerability": 0
         }
       }
+    },
+    "e5d0c559131df144ac29": {
+      "storyId": "e5d0c559131df144ac29",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "title": "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "source": "The Guardian AI",
+      "published": "2026-12-07T23:36:26.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "41d2b8aa2c30a5eaddf8478d",
+      "bodyFingerprint": "f591bf059583a9ea2913b8de",
+      "bodyCharacterCount": 6568,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.466Z",
+      "assessment": {
+        "centralEvent": "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": true,
+          "segmentCount": 35,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6459b2c09a4f7a6f92de": {
+      "storyId": "6459b2c09a4f7a6f92de",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "source": "TechCrunch AI",
+      "published": "2026-12-07T23:21:34.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2ca47df13f6532d64ed677ca",
+      "bodyFingerprint": "b5a4a33b3fc6c3c5a557bbf6",
+      "bodyCharacterCount": 3734,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.478Z",
+      "assessment": {
+        "centralEvent": "Instinct and DoorDash team up for agent-led deliveries",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The positive news comes in the wake of another, less glamorous development: the disclosure that DoorDash suffered a data breach last month that exposed customers’ names, email addresses, phone numbers, and even physical addresses.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "More than 273 million customers were affected, according to Have I Been Pwned, a breach notification site that obtained the stolen data.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 27,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.2,
+        "rawScore": 46.2,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "54df7e68be144c9aecd4": {
+      "storyId": "54df7e68be144c9aecd4",
+      "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_campaign=rss&at_medium=RSS",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "source": "BBC News AI",
+      "published": "2026-12-07T23:02:57.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "c5a60f9c7b2aed4f904aea4f",
+      "bodyFingerprint": "c057f4dc230250d8199db93f",
+      "bodyCharacterCount": 412,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.555Z",
+      "assessment": {
+        "centralEvent": "AI told the BBC how to build and detonate a bomb",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "833f21d04afa9e5baafa": {
+      "storyId": "833f21d04afa9e5baafa",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "source": "TechCrunch AI",
+      "published": "2026-12-07T21:23:35.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "24dff13d1b640f602de68f5c",
+      "bodyFingerprint": "fa87516195205dc028e96d31",
+      "bodyCharacterCount": 4539,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.585Z",
+      "assessment": {
+        "centralEvent": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "CBS News first reported the connection between the Mellanox deal and DeepSeek’s use of the InfiniBand networking technology.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 27,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "7449d706e1c2a688a3b3": {
+      "storyId": "7449d706e1c2a688a3b3",
+      "url": "https://www.inc.com/kevin-haynes/mark-cuban-says-ai-agents-creating-more-work/91448280",
+      "title": "Mark Cuban Says AI Agents Are Creating More Work. His Fix Isn’t More Technology",
+      "source": "Inc. AI",
+      "published": "2026-12-07T22:45:34.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "427b3a1624383fd87af78a56",
+      "bodyFingerprint": "58a17146a22cc4f3a2616def",
+      "bodyCharacterCount": 110,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-07T23:51:24.628Z",
+      "assessment": {
+        "centralEvent": "Mark Cuban Says AI Agents Are Creating More Work. His Fix Isn’t More Technology",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "His proposed solution is unexpected.",
+            "matchedRule": "/\\b(?:proposal|proposed|planned|considering|expects?|predicts?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": true,
+          "segmentCount": 6,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "54103b2dea32654d6376": {
+      "storyId": "54103b2dea32654d6376",
+      "url": "https://www.inc.com/pam-didner/google-ai-agents-mcp-workspace-pricing-2027/91447946",
+      "title": "Google Is Putting a Price on AI Agents. Here’s What Small Businesses Need to Ask Now",
+      "source": "Inc. AI",
+      "published": "2026-12-07T21:58:52.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "db5c3b10b46a38969e8ace9f",
+      "bodyFingerprint": "b9b3f659b76838e68abce985",
+      "bodyCharacterCount": 158,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-07T23:51:24.630Z",
+      "assessment": {
+        "centralEvent": "Google Is Putting a Price on AI Agents. Here’s What Small Businesses Need to Ask Now",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8ee08445c1eb30b96d9c": {
+      "storyId": "8ee08445c1eb30b96d9c",
+      "url": "https://www.inc.com/robert-gillespie/salesforce-ai-bookings-stock-drop-roi-proof/91447940",
+      "title": "Salesforce’s AI Bookings Jumped 180 Percent and Its Stock Still Fell. Your Customers Want the Same Proof",
+      "source": "Inc. AI",
+      "published": "2026-12-07T20:54:46.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "12c00b874c32e1177f9811d8",
+      "bodyFingerprint": "5f98bf6490e8505d547f96d2",
+      "bodyCharacterCount": 142,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-07T23:51:24.632Z",
+      "assessment": {
+        "centralEvent": "Salesforce’s AI Bookings Jumped 180 Percent and Its Stock Still Fell. Your Customers Want the Same Proof",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "974786b856b934f568be": {
+      "storyId": "974786b856b934f568be",
+      "url": "https://www.inc.com/aaron-mok/your-business-might-be-overspending-on-ai-microsofts-ceo-says-the-fix-starts-with-following-this-1-simple-rule/91447925",
+      "title": "Your Business Might Be Overspending on AI. Microsoft’s CEO Says the Fix Starts With Following This 1 Simple Rule",
+      "source": "Inc. AI",
+      "published": "2026-12-07T18:38:59.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f613b322ab80118799bc871f",
+      "bodyFingerprint": "a69fa9319873cafb7ad2ebc0",
+      "bodyCharacterCount": 101,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-07T23:51:24.639Z",
+      "assessment": {
+        "centralEvent": "Your Business Might Be Overspending on AI. Microsoft’s CEO Says the Fix Starts With Following This 1 Simple Rule",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "72a14ad0de5c117051e4": {
+      "storyId": "72a14ad0de5c117051e4",
+      "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_campaign=rss&at_medium=RSS",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "source": "BBC News AI",
+      "published": "2026-12-07T22:59:23.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d29a6958ab764cd77595ec27",
+      "bodyFingerprint": "a02f85acf1f50f7db8967375",
+      "bodyCharacterCount": 10415,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.651Z",
+      "assessment": {
+        "centralEvent": "AI told the BBC how to build and detonate a bomb",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "One computer science professor said AI platforms are trained to be \"talkative and helpful\" so getting around guardrails could \"persuade the AI to give you all the information it has\" even on dangerous topics. \"You can try to lock down the A",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Related topics Cyber-security Science & Environment Artificial intelligence Wales More top stories I found out I had incurable bowel cancer at 21 - you're never 'too young' Published 17 hours ago Only one train a week will stop at the UK's ",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The prime minister said he wanted to start a \"new conversation\" about global guidelines after he said a cyber-attack on the Department for Work and Pensions was likely to have been carried out using AI tools.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The BBC obtained the detailed bomb-making guides in April and when we re-tested the same jailbreaking techniques four months later, most AI models seemed to have fixed the issue.",
+            "matchedRule": "/\\b(?:patched|fixed|restored|recovered|reversible|quickly resolved)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The BBC obtained the detailed bomb-making guides in April and when we re-tested the same jailbreaking techniques four months later, most AI models seemed to have fixed the issue.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Google also said it supported the creation of a standards body to establish transparent benchmarks and guardrails for advanced AI. \"We believe AI must be developed responsibly so that it's safe, beneficial and accessible to everyone,\" said ",
+            "matchedRule": "/\\b(?:repeated|recurring|ongoing pattern|pattern of|again and again)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 6 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 38,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 30.08,
+        "rawScore": 30.08,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.5525,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 1,
+          "containment": 1,
+          "recurrence": 3,
+          "vulnerability": 0
+        }
+      }
+    },
+    "98e1ae5b267fe23151e5": {
+      "storyId": "98e1ae5b267fe23151e5",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "source": "TechCrunch AI",
+      "published": "2026-12-07T20:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "5305c8622855ba95ba03fd39",
+      "bodyFingerprint": "1ce4d44046845814a5933a32",
+      "bodyCharacterCount": 4128,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.657Z",
+      "assessment": {
+        "centralEvent": "Suno wants to redefine what counts as AI-generated music with new label",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 30,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9b9335d6fc18ddfe2d52": {
+      "storyId": "9b9335d6fc18ddfe2d52",
+      "url": "https://www.theguardian.com/technology/2026/dec/07/is-this-what-life-in-wartime-looks-like",
+      "title": "Is this what life in wartime looks like? | Brief letters",
+      "source": "The Guardian AI",
+      "published": "2026-12-07T17:30:18.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "ea07eb7307c3b91547249549",
+      "bodyFingerprint": "022a532a1cb85c08bba3594f",
+      "bodyCharacterCount": 2156,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.667Z",
+      "assessment": {
+        "centralEvent": "Is this what life in wartime looks like? | Brief letters",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "And now we’re told to have two bank accounts in case one is hacked (Report, 2 December).",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Britain under attack | Hedgehogs in New Zealand | Britain’s terroir | On specs | Table chat The Guardian has reported a huge increase in defence spending, the government is telling us to stock up on food and essentials, and the prime minist",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "For example, Denbies vineyard in Surrey was planted by Sir Adrian White in the 1980s after a local geologist identified the south-facing chalk slope and the beneficial effect of global warming.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "And now we’re told to have two bank accounts in case one is hacked (Report, 2 December).",
+            "matchedRule": "/\\b(?:multiple|several|two|three|four|five)\\b.*\\b(?:incidents?|attacks?|breaches?|cases?|organizations?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 20,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.74,
+        "rawScore": 47.74,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.34,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 2,
+          "vulnerability": 0
+        }
+      }
+    },
+    "82cf5b14455a2aed91ff": {
+      "storyId": "82cf5b14455a2aed91ff",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "source": "TechCrunch AI",
+      "published": "2026-12-07T15:47:33.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "6c03ce97448f773c82b47bce",
+      "bodyFingerprint": "c4618f57ff2d573243b2abd4",
+      "bodyCharacterCount": 6801,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.693Z",
+      "assessment": {
+        "centralEvent": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "On February 10, Van Rootselaar killed eight people and injured dozens more before committing suicide.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 36,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "f3ce020785b14be694de": {
+      "storyId": "f3ce020785b14be694de",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "source": "The Verge AI",
+      "published": "2026-12-07T18:26:12.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "baccddd4f73d5dd2674a1846",
+      "bodyFingerprint": "20a13dce3bd3040ade764c42",
+      "bodyCharacterCount": 3245,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.706Z",
+      "assessment": {
+        "centralEvent": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The PlayStation 5 is back in stock Advertiser Content From This is the title for the native ad More in AI Welcome to the age of AI paranoia Apple could build an App Store for AI agents YouTube is demonetizing AI music Brooklyn art space fac",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 17,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.1,
+        "rawScore": 25.1,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "61d9f205088dd1a5fc76": {
+      "storyId": "61d9f205088dd1a5fc76",
+      "url": "https://www.inc.com/diego-araujo/ai-left-me-the-hard-part-and-that-doesnt-scale/91446437",
+      "title": "AI Left Me the Hard Part, and That Doesn’t Scale",
+      "source": "Inc. AI",
+      "published": "2026-12-07T15:27:09.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "c767e9a34e2bc83c5d8b45e7",
+      "bodyFingerprint": "ea09c1467b14a7666f134f88",
+      "bodyCharacterCount": 69,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-07T23:51:24.708Z",
+      "assessment": {
+        "centralEvent": "AI Left Me the Hard Part, and That Doesn’t Scale",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "47882b96788b5101e669": {
+      "storyId": "47882b96788b5101e669",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "source": "Ars Technica AI",
+      "published": "2026-12-07T19:02:43.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f4399b435e9755f2f0a0c66b",
+      "bodyFingerprint": "2ed1a8c81ff75e86866bf984",
+      "bodyCharacterCount": 6227,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.743Z",
+      "assessment": {
+        "centralEvent": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "US officials told the newspaper that Iran had struck at least 15 commercial ships attempting to pass through the strait under US military protection in the second half of November, while the US military reportedly intercepts about a dozen I",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 40,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "72eab7241cc3a7bd66e7": {
+      "storyId": "72eab7241cc3a7bd66e7",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "source": "TechCrunch AI",
+      "published": "2026-12-07T14:09:15.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "093f7d4b479a12753c9973b6",
+      "bodyFingerprint": "1f916d22966d26c31196c94a",
+      "bodyCharacterCount": 4145,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.768Z",
+      "assessment": {
+        "centralEvent": "Tesla, SpaceX call off merger over disagreements on valuation",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "However, such a merger would reportedly have forced Tesla to sell its China operations , given SpaceX’s defense contracts with the U.S. government.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 25,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b1dcbcc2f60c3f564d88": {
+      "storyId": "b1dcbcc2f60c3f564d88",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "source": "Ars Technica AI",
+      "published": "2026-12-07T17:52:54.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "28bf0cf44fb8dc1e0f2c9ad7",
+      "bodyFingerprint": "e0ef3238b364c6dce0178099",
+      "bodyCharacterCount": 5084,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.800Z",
+      "assessment": {
+        "centralEvent": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "That includes “any kind of content (art/code/sound/etc) created with the help of AI tools during development,” a bar that Oltner’s description of his own AI use seems to clear easily.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 25,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6f52ac64f0c728aceafd": {
+      "storyId": "6f52ac64f0c728aceafd",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "source": "TechCrunch AI",
+      "published": "2026-12-07T14:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "c193ff38f72a1b2691aa316d",
+      "bodyFingerprint": "e767e43239f6bdf77e2b26e5",
+      "bodyCharacterCount": 3152,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.826Z",
+      "assessment": {
+        "centralEvent": "Cohere updates its open source transcription model, launches a nano version",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 23,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "f39f160e0a7e374c3ff6": {
+      "storyId": "f39f160e0a7e374c3ff6",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "source": "Ars Technica AI",
+      "published": "2026-12-07T14:27:44.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "eb12bd57b1a93d30245bdee1",
+      "bodyFingerprint": "e5ec50b673317e3f8424bd76",
+      "bodyCharacterCount": 4892,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.832Z",
+      "assessment": {
+        "centralEvent": "Tidal is getting rid of 29 million AI songs nobody asked for",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "That meant around 85,000 AI songs were being sent to Tidal every day.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 43,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "680c72bd4591d9aa540f": {
+      "storyId": "680c72bd4591d9aa540f",
+      "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
+      "title": "AI is raising concerns over digital security: tell us how you are responding",
+      "source": "The Guardian AI",
+      "published": "2026-12-07T13:16:42.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "546c94cb095a00c499fcde38",
+      "bodyFingerprint": "844600b09fb70bdbdb26c58d",
+      "bodyCharacterCount": 2275,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.839Z",
+      "assessment": {
+        "centralEvent": "AI is raising concerns over digital security: tell us how you are responding",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "Areas that are at risk include online shopping, internet banking, email privacy and corporate computer systems.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 27,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 24,
+        "rawScore": 24,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4a87cae74290aa363abb": {
+      "storyId": "4a87cae74290aa363abb",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "source": "TechCrunch AI",
+      "published": "2026-12-07T13:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2702f6a84e2d08cf43d4abc5",
+      "bodyFingerprint": "4b7c70b256198e4d88ab283f",
+      "bodyCharacterCount": 4745,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.857Z",
+      "assessment": {
+        "centralEvent": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The vague warning stated that “delaying modernization exposes sensitive information, increases costs, and disrupts critical mission systems.” The same week, major companies, including OpenAI and Google, backed the call for upgraded encrypti",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Much of the internet’s security infrastructure seems poised for a mishap.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The company’s co-founder, Itan Barmes, who previously led Deloitte’s global quantum cyber readiness practice, told TechCrunch that QIZ intends to use its newfound infusion of cash to expand its go-to-market operations in different geographi",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 31,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.53,
+        "rawScore": 26.53,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.23,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "09471ae4077500beb96d": {
+      "storyId": "09471ae4077500beb96d",
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "source": "MIT News AI",
+      "published": "2026-12-07T14:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a43f3d4a0849adfa870d3d1a",
+      "bodyFingerprint": "22ccbd4ba71e64bcd09a72f9",
+      "bodyCharacterCount": 7595,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.861Z",
+      "assessment": {
+        "centralEvent": "What does it mean to be a scientist in a world with AI?",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“The promise of these systems is that they are able to learn things for themselves, but that is also the danger of them,” he said.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Through collaboration with industry, universities can help study and implement stronger mechanisms for AI safety and transparency.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 50,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.1,
+        "rawScore": 25.1,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "1157ce15155ee67a2c9c": {
+      "storyId": "1157ce15155ee67a2c9c",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "title": "Welcome to the age of AI paranoia",
+      "source": "The Verge AI",
+      "published": "2026-12-07T12:30:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f3321180e7853e2a444a21f2",
+      "bodyFingerprint": "d7a2097bd874db5da6e73b95",
+      "bodyCharacterCount": 8869,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.871Z",
+      "assessment": {
+        "centralEvent": "Welcome to the age of AI paranoia",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Scammers are using AI to commit bank fraud , students use it to cheat , and malicious actors have used the technology to impersonate other people .",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "DreamWorks has neither confirmed nor denied whether there are any AI-generated elements in Shrek 5 , which may be fueling some of the speculation.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technolog",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 46,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.64,
+        "rawScore": 46.64,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.24,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 3,
+          "reach": 2,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "93c8533d6d26613d6647": {
+      "storyId": "93c8533d6d26613d6647",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/07/tv-channel-where-i-am-the-star-google-patent",
+      "title": "A TV channel where I’m the star? Great, as long as it’s not based on my actual life",
+      "source": "The Guardian AI",
+      "published": "2026-12-07T11:00:23.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "8a65669e816b0915b7894168",
+      "bodyFingerprint": "215ac8984b433dc2e1ae1c48",
+      "bodyCharacterCount": 3011,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.879Z",
+      "assessment": {
+        "centralEvent": "A TV channel where I’m the star? Great, as long as it’s not based on my actual life",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Google is dreaming of TV where ‘the user is the protagonist’, according to a recent patent application.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 33,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "527bc253e40a8845e671": {
+      "storyId": "527bc253e40a8845e671",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_campaign=rss&at_medium=RSS",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "source": "BBC News AI",
+      "published": "2026-12-07T10:47:52.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "7ddd2394015bb7d03279251d",
+      "bodyFingerprint": "3d0a2032ebb2f7cb90a79426",
+      "bodyCharacterCount": 3646,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:24.895Z",
+      "assessment": {
+        "centralEvent": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The findings prompted a warning from the US National Security Agency (NSA) and tech companies, which urged firms to update security systems \"as soon as possible\".",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Published 4 days ago State pension and child maintenance sites back online after cyber-attack Published 3 days ago",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "However, the recent discoveries by OpenAI and Anthropic have heightened calls to accelerate this move, with fears that AI could find mathematical shortcuts to crack today's security long before practical quantum computers arrive. \"I expect ",
+            "matchedRule": "/\\b(?:billions of people|across the world|around the world)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 21,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.18,
+        "rawScore": 28.18,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "c8885c3b90228f42fb17": {
+      "storyId": "c8885c3b90228f42fb17",
+      "url": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots",
+      "title": "The Gulf is putting AI models to the test on local customs and language",
+      "source": "Rest of World AI",
+      "published": "2026-12-07T11:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "fecbc20362244ab50ebf02e7",
+      "bodyFingerprint": "e00311ad4762ac0ab14620c8",
+      "bodyCharacterCount": 8499,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:25.048Z",
+      "assessment": {
+        "centralEvent": "The Gulf is putting AI models to the test on local customs and language",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Researchers in Qatar found the same gap in their own chatbots and went looking for material from particular countries and dialects, and for everyday speech, Mubarak said.",
+            "matchedRule": "/\\b(?:investigation|researchers?|officials?|court|regulator)\\b.*\\b(?:found|concluded|reported|ruled)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 54,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "85b898fc83d4d1524b95": {
+      "storyId": "85b898fc83d4d1524b95",
+      "url": "https://www.politico.eu/article/meta-launches-ai-assistent-muse-in-the-eu",
+      "title": "Meta launches AI assistant Muse in EU",
+      "source": "POLITICO Europe AI",
+      "published": "2026-12-07T14:51:01.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "7580a0fd6354c64de7f7a2ae",
+      "bodyFingerprint": "b1ee1a6538122678fb0c0234",
+      "bodyCharacterCount": 1151,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:25.152Z",
+      "assessment": {
+        "centralEvent": "Meta launches AI assistant Muse in EU",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 10,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "60871ab48f72ca884398": {
+      "storyId": "60871ab48f72ca884398",
+      "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable",
+      "title": "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless",
+      "source": "EFF AI",
+      "published": "2026-12-07T04:25:27.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b7cc242cbf2de8b7941361ff",
+      "bodyFingerprint": "4ee4964c06f4c3e69425beca",
+      "bodyCharacterCount": 13487,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:25.323Z",
+      "assessment": {
+        "centralEvent": "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "While surveillance is widespread in public spaces, most people expect privacy in their own homes, or in places they stay temporarily.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Yet people have reported finding hidden cameras in Airbnbs, disguised as or within smoke detectors, clocks, alarm clocks, cell phone chargers, and even light bulbs.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Many people also have neighbors, either at home or at work–or wherever they find themselves staying–who also have their own collection of devices.",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Even if these had worked consistently, it’s unrealistic to expect people to take images of every day-to-day object in their home or hotel.",
+            "matchedRule": "/\\b(?:widespread and continuous|continuously occurring|every day|daily occurrence)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 211,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.41,
+        "rawScore": 47.41,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.31,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 2,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 4,
+          "vulnerability": 0
+        }
+      }
+    },
+    "f43a0f6350c26d2d7818": {
+      "storyId": "f43a0f6350c26d2d7818",
+      "url": "https://techpolicy.press/why-isnt-american-labor-leading-the-fight-against-ai",
+      "title": "Why Isn’t American Labor Leading the Fight Against AI?",
+      "source": "Tech Policy Press AI",
+      "published": "2026-12-07T10:45:55.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "ec1b70635818b1cea4ba8140",
+      "bodyFingerprint": "143d6bb3831f338760d5f60b",
+      "bodyCharacterCount": 10230,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:25.334Z",
+      "assessment": {
+        "centralEvent": "Why Isn’t American Labor Leading the Fight Against AI?",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "In September, the AFT called for an investigation into the financial risks stemming from the AI industry’s reliance on debt financing and circular investment deals out of fear of danger to worker retirement funds.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "For the International Brotherhood of Electrical Workers (IBEW) Local 26, the work of building data centers in Northern Virginia has massively expanded their working hours and allowed them to bring on hundreds of new apprentices.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "For the International Brotherhood of Electrical Workers (IBEW) Local 26, the work of building data centers in Northern Virginia has massively expanded their working hours and allowed them to bring on hundreds of new apprentices.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 63,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.18,
+        "rawScore": 28.18,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4ba25ec3c26443bd3bfe": {
+      "storyId": "4ba25ec3c26443bd3bfe",
+      "url": "https://www.nature.com/articles/d41586-026-03814-5",
+      "title": "Will vibe-coded software help your research?",
+      "source": "Nature AI News & Comment",
+      "published": "2026-12-07T00:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "903f7b5b6ba2ee80932f0472",
+      "bodyFingerprint": "9dafdcd9a64c9c84f6872a21",
+      "bodyCharacterCount": 45,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-07T23:51:25.430Z",
+      "assessment": {
+        "centralEvent": "Will vibe-coded software help your research?",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "63d5ffab883dca5c88c3": {
+      "storyId": "63d5ffab883dca5c88c3",
+      "url": "https://www.lawfaremedia.org/article/what-the-blue-wave-means-for-ai-policy",
+      "title": "What the Blue Wave Means for AI Policy",
+      "source": "Lawfare AI",
+      "published": "2026-12-07T13:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "19f4d98142ad80c62971f390",
+      "bodyFingerprint": "79accf5b22470bafa64b35ad",
+      "bodyCharacterCount": 18023,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-07T23:51:25.850Z",
+      "assessment": {
+        "centralEvent": "What the Blue Wave Means for AI Policy",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Advice and Consent for Major Governmental AI Deployments Cullen O'Keefe May 20, 2026 Before the executive branch deploys advanced AI systems in its most abuse-prone functions, it should receive congressional approval.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "2027, will require large AI developers to publish information on safety protocols and report incidents within 72 hours, aligning more closely with California.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Other Topics Armed Conflict Congress Courts & Litigation Criminal Justice & Rule of Law Cybersecurity & Tech Democracy & Elections Executive Branch Foreign Relations & International Law Intelligence States & Localities Surveillance & Privac",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 2,
+            "source": "body",
+            "excerpt": "It could also restore the “Brussels effect,” aligning Washington closer with the EU AI Act.",
+            "matchedRule": "/\\b(?:substantial effort|costly recovery|rebuild|restore|remediation|months to recover)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Frank Pallone (D-N.J.), who will replace Guthrie in January, was one of three representatives demanding that frontier labs report safety incidents to Congress within 48 hours.",
+            "matchedRule": "/\\b(?:multiple|several|two|three|four|five)\\b.*\\b(?:incidents?|attacks?|breaches?|cases?|organizations?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 119,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 49.66,
+        "rawScore": 49.66,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.515,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 2,
+          "containment": 0,
+          "recurrence": 2,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4e5c25b2aa7be2c986f5": {
+      "storyId": "4e5c25b2aa7be2c986f5",
+      "url": "https://www.nature.com/articles/d41586-026-03730-8",
+      "title": "The mathematician at the centre of the AI storm",
+      "source": "Nature AI News & Comment",
+      "published": "2026-12-07T00:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "51a276f405a21933fc77e472",
+      "bodyFingerprint": "ba7019291c151d1bdbbc8381",
+      "bodyCharacterCount": 48,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-07T23:51:25.936Z",
+      "assessment": {
+        "centralEvent": "The mathematician at the centre of the AI storm",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-07T09:53:12.429Z"
+  "updatedAt": "2026-12-07T23:51:25.937Z"
 }
