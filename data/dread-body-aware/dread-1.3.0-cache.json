@@ -438188,8 +438188,472 @@
           "vulnerability": 0
         }
       }
+    },
+    "4a400f076c7ca9ca1669": {
+      "storyId": "4a400f076c7ca9ca1669",
+      "url": "https://www.inc.com/joe-procopio/this-is-the-definitive-end-of-ai-fomo/91448397",
+      "title": "This Is the Definitive End of AI FOMO",
+      "source": "Inc. AI",
+      "published": "2026-12-08T09:30:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "5e197ccd20f4e32f8af98822",
+      "bodyFingerprint": "2c19f9c9b63e2e3f8341255d",
+      "bodyCharacterCount": 121,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-08T10:58:40.738Z",
+      "assessment": {
+        "centralEvent": "This Is the Definitive End of AI FOMO",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "c82667bcc54d0621fa34": {
+      "storyId": "c82667bcc54d0621fa34",
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "source": "WIRED AI",
+      "published": "2026-12-08T08:53:06.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "c1b5e6d0d7cf55fb9e11c5c6",
+      "bodyFingerprint": "a17919507763003085cfa4e0",
+      "bodyCharacterCount": 5512,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-08T10:58:40.809Z",
+      "assessment": {
+        "centralEvent": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "More dramatically, there’s the threat of agents going fully rogue, like the swarm of OpenAI agents that hacked Hugging Face in July.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Now, their company White Circle is valued at $500 million after securing $60 million in Series A funding from a round led by venture capital firm DST Global, the firm tells WIRED, with other investors including SV Angel and Hummingbird Vent",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 32,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 45.98,
+        "rawScore": 45.98,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.18,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 0,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8dea225cfec6bcadeeb3": {
+      "storyId": "8dea225cfec6bcadeeb3",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+      "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+      "source": "The Guardian AI",
+      "published": "2026-12-08T07:00:53.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a09c2982542aaffb74710bc8",
+      "bodyFingerprint": "78fa2d8684aa4dcb549636eb",
+      "bodyCharacterCount": 4911,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-08T10:58:40.968Z",
+      "assessment": {
+        "centralEvent": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "The planned National Police Service will oversee counter-terrorism policing and the use of AI to identify suspects A planned national police body with sweeping powers over counter-terrorism and policing algorithms may be shielded from freed",
+            "matchedRule": "/\\b(?:proposal|proposed|planned|considering|expects?|predicts?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 23,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "2fd3e4519903d76fc6b3": {
+      "storyId": "2fd3e4519903d76fc6b3",
+      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+      "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+      "source": "The Guardian AI",
+      "published": "2026-12-08T06:53:47.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "cad9e23a5b704b3f88897691",
+      "bodyFingerprint": "00e589e70cdfdfbd5d8da152",
+      "bodyCharacterCount": 2507,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-08T10:58:41.137Z",
+      "assessment": {
+        "centralEvent": "New York Times sues Elon Musk’s AI company for copyright infringement",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The Times’ complaint appears to be the first from a US news outlet against ⁠SpaceXSI over its AI training.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 17,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "21eb97cac24c25821273": {
+      "storyId": "21eb97cac24c25821273",
+      "url": "https://techpolicy.press/if-ai-reads-your-medical-record-it-should-show-its-work",
+      "title": "If AI Reads Your Medical Record, It Should Show Its Work",
+      "source": "Tech Policy Press AI",
+      "published": "2026-12-08T07:24:19.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "31252109fc52599854061776",
+      "bodyFingerprint": "2918f9e678f57b70e7d764be",
+      "bodyCharacterCount": 7003,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-08T10:58:41.234Z",
+      "assessment": {
+        "centralEvent": "If AI Reads Your Medical Record, It Should Show Its Work",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "It did not use behavioral-health records; other records may be missing.” While it cannot reveal undocumented care or repair fragmented care, a coverage statement can stop tools from passing uncertainty off as completeness.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "According to a legal complaint he filed the next year, the LLM called a new tenderness “not something dangerous” and told him, “God did not design your body to endlessly fail.” In the complaint, his attorneys — who are affiliated with Tech ",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 1,
+            "source": "body",
+            "excerpt": "For example: “This answer used medication and lab records from one health system, January 2024–August 2026.",
+            "matchedRule": "/\\b(?:one|single|individual|local)\\b.*\\b(?:person|organization|company|system|community|incident)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 53,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.59,
+        "rawScore": 25.59,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.145,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b2962567ff57593b1270": {
+      "storyId": "b2962567ff57593b1270",
+      "url": "https://techpolicy.press/government-influence-on-ai-chatbots-is-a-black-box-that-must-change",
+      "title": "Government Influence on AI Chatbots is a Black Box. That Must Change",
+      "source": "Tech Policy Press AI",
+      "published": "2026-12-08T10:32:37.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d6650484f1055c3e81af5f10",
+      "bodyFingerprint": "413540279fa1917ed99c709f",
+      "bodyCharacterCount": 12492,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-08T10:58:41.468Z",
+      "assessment": {
+        "centralEvent": "Government Influence on AI Chatbots is a Black Box. That Must Change",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "But there is very little transparency from either companies or governments into how authorities pressure AI companies for information about user prompts or to alter AI chatbot outputs.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "India’s Election Commission cited exemptions relating to commercial confidence, trade secrets and intellectual property, and confirmed its refusal when the Board appealed.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Why this matters for human rights International human rights law guarantees people the right to hold opinions without interference, and to seek and receive information.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 82,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.63,
+        "rawScore": 27.63,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.33,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8127a4e2cf037c958e84": {
+      "storyId": "8127a4e2cf037c958e84",
+      "url": "https://techpolicy.press/under-the-eu-ai-act-ai-companies-still-decide-what-fair-means",
+      "title": "Under the EU AI Act, AI Companies Still Decide What “Fair” Means",
+      "source": "Tech Policy Press AI",
+      "published": "2026-12-08T08:08:54.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "e59164ae0a0b16604a7d3248",
+      "bodyFingerprint": "64316ccee3c170a89b9cfd14",
+      "bodyCharacterCount": 10578,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-08T10:58:41.536Z",
+      "assessment": {
+        "centralEvent": "Under the EU AI Act, AI Companies Still Decide What “Fair” Means",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Across Europe, algorithms used for fraud detection , employment services , policing and other decisions affecting people’s access to opportunities and public services have all displayed bias and discriminatory behavior.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Red-shoe candidates have historically faced discrimination, so they appear less often among successful hires in the past data that the tool uses to learn from.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Both decisions followed a Global Witness investigation that revealed a striking gender gap in who was shown job ads on the platform.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Yet automated systems screen CVs every day, and someone might be rejected because of a threshold that was poorly chosen with no one investigating or challenging the decisions.",
+            "matchedRule": "/\\b(?:widespread and continuous|continuously occurring|every day|daily occurrence)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 87,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.85,
+        "rawScore": 47.85,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.35,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 4,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-07T23:51:25.937Z"
+  "updatedAt": "2026-12-08T10:58:41.536Z"
 }
