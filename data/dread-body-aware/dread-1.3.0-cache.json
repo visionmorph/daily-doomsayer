@@ -442714,8 +442714,1167 @@
           "vulnerability": 0
         }
       }
+    },
+    "2463de7ffa7b89f2464f": {
+      "storyId": "2463de7ffa7b89f2464f",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
+      "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
+      "source": "The Guardian AI",
+      "published": "2026-12-09T05:00:04.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f5675181cf5a2ebd633bfbf1",
+      "bodyFingerprint": "a4a49841ddba77158f7efc87",
+      "bodyCharacterCount": 3984,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.158Z",
+      "assessment": {
+        "centralEvent": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "title",
+            "excerpt": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 23,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ad82be7bc78f3876c0bf": {
+      "storyId": "ad82be7bc78f3876c0bf",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_campaign=rss&at_medium=RSS",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "source": "BBC News AI",
+      "published": "2026-12-09T06:45:37.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "924a584ed630ded895b8250d",
+      "bodyFingerprint": "a10f252761fb348ffc4bf4aa",
+      "bodyCharacterCount": 9963,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.171Z",
+      "assessment": {
+        "centralEvent": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "title",
+            "excerpt": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "More than 7,000 miles away, Mathias Habib from Lebanon documented his life on social media - but his family couldn't understand why their creative son chose to kill himself in April 2026.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The Habib and Nelson families are both pushing for international co-operation on safe AI. \"They've clearly shown that they're not going to regulate themselves.\" Leila said. \"Anything that's going to offer health or medical advice needs to b",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "title",
+            "excerpt": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 42,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 29.28,
+        "rawScore": 29.28,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.48,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "dd36ee15edb5f2089a33": {
+      "storyId": "dd36ee15edb5f2089a33",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_campaign=rss&at_medium=RSS",
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "source": "BBC News AI",
+      "published": "2026-12-09T06:36:58.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "fc2df9717ab829b2e11e8604",
+      "bodyFingerprint": "e619259ff9c3a31f3d303f97",
+      "bodyCharacterCount": 4579,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.179Z",
+      "assessment": {
+        "centralEvent": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image source, Bloomberg via Getty Images Image caption, Anthropic boss Dario Amodei By Osmond Chia Business reporter Published 9 December 2026, 01:28 GMT Updated 1 hour ago Artificial intelligence (AI) giant Anthropic on Tuesday announced s",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 24,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9dc8b6aace935cc7b867": {
+      "storyId": "9dc8b6aace935cc7b867",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+      "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+      "source": "The Guardian AI",
+      "published": "2026-12-09T06:00:05.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "651a6d68a300acbdb13f2577",
+      "bodyFingerprint": "c87a943600476d451436f1f3",
+      "bodyCharacterCount": 7019,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.189Z",
+      "assessment": {
+        "centralEvent": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "We routinely publish impartial economic commentary and research, and this report follows this principle.” Explore more on these topics Datacentres - UK Scotland AI (artificial intelligence) Computing Economics Work & careers Share Reuse thi",
+            "matchedRule": "/\\b(?:material harm|meaningful harm|significant disruption|financial loss|pollution)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "title",
+            "excerpt": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "summary",
+            "excerpt": "Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040 Just one direct full-time job will be created for every £13m of investment in hyperscale datacentres by 2040, newly uneart",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "“Datacentres need a great deal of capital for each permanent job, and where governments have paid to attract them, each job has been very expensive,” she said, adding there were additional concerns about the cost to the taxpayer not in this",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 35,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.23,
+        "rawScore": 48.23,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.385,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 3,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "666323cba61f113a08d2": {
+      "storyId": "666323cba61f113a08d2",
+      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "title": "Designing deep-learning models that require less memory and power when deployed",
+      "source": "MIT News AI",
+      "published": "2026-12-09T05:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "dc80c9a152c2aaef6600bfdb",
+      "bodyFingerprint": "0ec547997764cdefee3cc849",
+      "bodyCharacterCount": 10246,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.210Z",
+      "assessment": {
+        "centralEvent": "Designing deep-learning models that require less memory and power when deployed",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Interestingly, the researchers found this guide architecture doesn’t even need to be trained for the new model’s task to impart performance benefits.",
+            "matchedRule": "/\\b(?:investigation|researchers?|officials?|court|regulator)\\b.*\\b(?:found|concluded|reported|ruled)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 59,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "512cd3ec2d78d7446f45": {
+      "storyId": "512cd3ec2d78d7446f45",
+      "url": "https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_campaign=rss&at_medium=RSS",
+      "title": "AI revision adverts aimed at students banned after making misleading claims",
+      "source": "BBC News AI",
+      "published": "2026-12-09T01:11:36.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "ca9a4ad04f08272f0feb1cb6",
+      "bodyFingerprint": "cfbfe71bf57847b0f14b69b2",
+      "bodyCharacterCount": 5119,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.222Z",
+      "assessment": {
+        "centralEvent": "AI revision adverts aimed at students banned after making misleading claims",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "But the watchdog added that it is important that students can recognise when influencers are promoting products, and that misleading claims risk giving students unrealistic expectations.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image source, Getty Image caption, The Advertising Standards Authority says influencers made misleading claims about exam results By Hayley Clarke , Education reporter and Marthe de Ferrer , Education reporter Published 6 hours ago A series",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 27,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.2,
+        "rawScore": 26.2,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ead87afcd08ba49a81cd": {
+      "storyId": "ead87afcd08ba49a81cd",
+      "url": "https://mashable.com/tech/school-shooter-conversations-chatgpt-released",
+      "title": "Excerpts of school shooters conversations with ChatGPT released",
+      "source": "Mashable AI",
+      "published": "2026-12-09T01:37:20.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "ef8d6bd6912161f3a2e83901",
+      "bodyFingerprint": "2f7fd4f765dec35911c2fd2f",
+      "bodyCharacterCount": 6118,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.257Z",
+      "assessment": {
+        "centralEvent": "Excerpts of school shooters conversations with ChatGPT released",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Credit: Paige Taylor White / AFP via Getty Images Warning: This story contains descriptions of violence and self-harm.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Rootselaar, 18, killed eight people — including her mother, brother, five students, and an educational aide — in Tumbler Ridge, British Columbia, before taking her own life on Feb.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Here is a list of international resources .",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "SEE ALSO: Lawsuit says ChatGPT persuaded person to stop taking epilepsy meds, leading to her death The chatbot also allegedly told Rootselaar that therapy \"turns into a trap.\" It did offer to help find the teen support, but with the caveat ",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 45,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 29.83,
+        "rawScore": 29.83,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.53,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "415450d0837e7781eece": {
+      "storyId": "415450d0837e7781eece",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+      "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+      "source": "The Guardian AI",
+      "published": "2026-12-09T00:37:21.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "85b1bd9dcf2eb31da27692b6",
+      "bodyFingerprint": "050d94dd1121f9ed8ac3f419",
+      "bodyCharacterCount": 5024,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.270Z",
+      "assessment": {
+        "centralEvent": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Jesse Van Rootselaar, 18, killed her mother and 11-year-old brother in Tumbler Ridge, in northern British Columbia, in February before attacking a nearby secondary school.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 30,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "13551516aa45b71faf74": {
+      "storyId": "13551516aa45b71faf74",
+      "url": "https://www.inc.com/jason-aten/anthropic-just-banned-claude-from-being-too-good-at-math/91449087",
+      "title": "Anthropic Just Banned Claude From Being Too Good at Math",
+      "source": "Inc. AI",
+      "published": "2026-12-09T01:07:27.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d694621b06b29840036c52e9",
+      "bodyFingerprint": "483e648c22165c398d21ff50",
+      "bodyCharacterCount": 110,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-09T07:42:29.280Z",
+      "assessment": {
+        "centralEvent": "Anthropic Just Banned Claude From Being Too Good at Math",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": true,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "c6287c7bb6546c5826a3": {
+      "storyId": "c6287c7bb6546c5826a3",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T23:06:51.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "fc1fbfa195fce93b5623f9e6",
+      "bodyFingerprint": "8528540182dbcb26d3da00f0",
+      "bodyCharacterCount": 4807,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.343Z",
+      "assessment": {
+        "centralEvent": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Sign up for our waitlist Register Now Most Popular The Commodore Callback is the coolest and most functional flip phone Amanda Silberling Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ Sarah Perez Nvidia’s",
+            "matchedRule": "/\\b(?:major|widespread|severe)\\b.*\\b(?:outage|breach|disruption|harm|pollution|damage)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Both Nadella and Anthropic CEO Dario Amodei say they hope for better international collaboration on AI.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.",
+            "matchedRule": "/\\b(?:out of control|uncontrollable|control (?:was|has been) lost|escaped containment)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 33,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.96,
+        "rawScore": 67.96,
+        "band": "ALARMING",
+        "requestedBand": "DIRE",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.36,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "Dire requires strongly confirmed severe harm and at least two aggravating conditions."
+        ],
+        "factors": {
+          "harm": 3,
+          "certainty": 0,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 4,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "a6d090f141b07b5c0f11": {
+      "storyId": "a6d090f141b07b5c0f11",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T23:54:44.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "423b324903a9bc7cd491385c",
+      "bodyFingerprint": "0742677d68c273e9792f4888",
+      "bodyCharacterCount": 7927,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.348Z",
+      "assessment": {
+        "centralEvent": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Sign up for our waitlist Register Now Most Popular The Commodore Callback is the coolest and most functional flip phone Amanda Silberling Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ Sarah Perez Nvidia’s",
+            "matchedRule": "/\\b(?:major|widespread|severe)\\b.*\\b(?:outage|breach|disruption|harm|pollution|damage)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "SpaceX’s board reportedly wouldn’t get talked into ponying up an even higher premium for its sister firm when some of upside was already baked into the surging price.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Formerly, he was a senior reporter at Quartz, the global business news site, for more than a decade, and began his career as a political reporter in Washington, D.C.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 53,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.53,
+        "rawScore": 66.53,
+        "band": "ALARMING",
+        "requestedBand": "DIRE",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.23,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "Dire requires strongly confirmed severe harm and at least two aggravating conditions."
+        ],
+        "factors": {
+          "harm": 3,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "c1cdd0f0b9bbe8ce46d5": {
+      "storyId": "c1cdd0f0b9bbe8ce46d5",
+      "url": "https://www.inc.com/michael-tasner/microsoft-brad-smith-ai-warning-candid-marketing-trust/91448956",
+      "title": "Microsoft Is All-In on AI. Its Own President Just Said ‘Be Careful,’ and That’s a Trust Masterclass",
+      "source": "Inc. AI",
+      "published": "2026-12-08T23:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "5eb111ba1207a44a0852b95b",
+      "bodyFingerprint": "569cec38d55428cc5bd995aa",
+      "bodyCharacterCount": 144,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-09T07:42:29.361Z",
+      "assessment": {
+        "centralEvent": "Microsoft Is All-In on AI. Its Own President Just Said ‘Be Careful,’ and That’s a Trust Masterclass",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "64de3adae31dbddd6510": {
+      "storyId": "64de3adae31dbddd6510",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-09T02:50:20.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d00e687b2e8784a97a50ba6b",
+      "bodyFingerprint": "de9292a07511253e0507e6e9",
+      "bodyCharacterCount": 15082,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.373Z",
+      "assessment": {
+        "centralEvent": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "At these extraordinarily low temperatures, thermal motion becomes negligible, and the movement of the atoms is governed by quantum uncertainty.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "If the atoms could be transformed into a BEC, their radioactive half-life could potentially shrink from 86 days to just one minute.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "The one thing about neutrinos that never surprises physicists is that they never fail to surprise.\" Ketterle shares Formaggio's enthusiasm for exploring unconventional scientific ideas, even when those ideas ultimately prove unsuccessful. \"",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "At such extreme temperatures, the atoms would form a Bose-Einstein condensate, a state of matter in which they behave collectively as a single quantum system.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 101,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.02,
+        "rawScore": 28.02,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.365,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "86108dc0508ab8de06ed": {
+      "storyId": "86108dc0508ab8de06ed",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+      "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-09T03:53:33.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "54fb07cae2a921d6154a5125",
+      "bodyFingerprint": "e57ee7efcca6383684380541",
+      "bodyCharacterCount": 12527,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.379Z",
+      "assessment": {
+        "centralEvent": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "In the fast mode, the pressure generated by the plasma's heat and the pressure exerted by its magnetic field act together.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Alfv&eacute;n waves then take over, providing additional heat and acceleration until the solar wind can break free from the Sun's magnetic grip and surge into space. \"Sound waves may act like first-stage booster rockets, dumping their energ",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "That opportunity enabled them to follow a single stream of plasma over 51 million miles, beginning in the Sun's corona and extending to the orbit of Venus.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 87,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.53,
+        "rawScore": 26.53,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.23,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "e82c8c3a486dfa1037ab": {
+      "storyId": "e82c8c3a486dfa1037ab",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+      "source": "The Guardian AI",
+      "published": "2026-12-08T22:37:46.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4d7c08f3410b716668b67bfc",
+      "bodyFingerprint": "d0c39c50650dc1e5f31c0dab",
+      "bodyCharacterCount": 3489,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.383Z",
+      "assessment": {
+        "centralEvent": "Anthropic bans using Claude chatbot to crack encryption systems",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders.” Anthropic has also disclosed a discovery of a vulnerability in a more common type of cryptography known as elliptic",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "“Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders.” Anthropic has also disclosed a discovery of a vulnerability in a more common type of cryptography known as elliptic",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 1,
+            "source": "body",
+            "excerpt": "They have not recovered.",
+            "matchedRule": "/\\b(?:patched|fixed|restored|recovered|reversible|quickly resolved)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 25,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.49,
+        "rawScore": 27.49,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.3175,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 1,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "fcd51508793677ab4235": {
+      "storyId": "fcd51508793677ab4235",
+      "url": "https://mashable.com/tech/dec-8-askanymodel-ai-pro-plan-lifetime-subscription",
+      "title": "This extended Cyber Monday deal brings over 50 AI models together for $40",
+      "source": "Mashable AI",
+      "published": "2026-12-08T23:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "83eee293b16db8312d785a5f",
+      "bodyFingerprint": "cea3de457da5277a0ed2376b",
+      "bodyCharacterCount": 2890,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.388Z",
+      "assessment": {
+        "centralEvent": "This extended Cyber Monday deal brings over 50 AI models together for $40",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Up to 2 messages/day.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 34,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4d7c21bbc37c91747d69": {
+      "storyId": "4d7c21bbc37c91747d69",
+      "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_campaign=rss&at_medium=RSS",
+      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+      "source": "BBC News AI",
+      "published": "2026-12-08T22:09:55.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d2e46349b6c67655d227ba56",
+      "bodyFingerprint": "3b1a2084619c0a6a4b8a07ce",
+      "bodyCharacterCount": 949,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-09T07:42:29.391Z",
+      "assessment": {
+        "centralEvent": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Subsection BBC Verify Published 9 hours ago Share close panel Share page Copy link About sharing Related topics Donald Trump Follow Donald Trump Washington DC Follow Washington DC US politics Follow US politics Architecture Follow Architect",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 11,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-08T22:26:48.965Z"
+  "updatedAt": "2026-12-09T07:42:29.391Z"
 }
