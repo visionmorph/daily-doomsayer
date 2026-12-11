@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "updatedAt": "2026-12-10T14:00:00.000Z",
+  "updatedAt": "2026-12-11T07:00:00.000Z",
   "stories": {
     "ff8ba60af3e634676f78": {
       "storyId": "ff8ba60af3e634676f78",
@@ -528,7 +528,7 @@
       "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
       "published": "2026-07-09T12:00:00.000Z",
       "firstSeen": "2026-08-05T18:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "985f27455e446170b0bc": {
       "storyId": "985f27455e446170b0bc",
@@ -984,7 +984,7 @@
       "image": "https://mrkp-static-production.themarkup.org/uploads/2026/06/060826-AI-Recordings-RL-CM.jpg",
       "published": "2026-06-16T12:00:00.000Z",
       "firstSeen": "2026-08-05T18:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "310ca79bd482dfe75ce8": {
       "storyId": "310ca79bd482dfe75ce8",
@@ -1188,7 +1188,7 @@
       "image": "https://mrkp-static-production.themarkup.org/uploads/2026/03/CC-CHATBOT_AH_MU_01.png",
       "published": "2026-03-07T13:00:00.000Z",
       "firstSeen": "2026-08-05T18:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "c5158f5b4317cae01725": {
       "storyId": "c5158f5b4317cae01725",
@@ -1872,7 +1872,7 @@
       "image": "",
       "published": "2025-03-18T15:51:47.000Z",
       "firstSeen": "2026-08-05T21:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "e503e27fdc0e7a42664c": {
       "storyId": "e503e27fdc0e7a42664c",
@@ -1884,7 +1884,7 @@
       "image": "",
       "published": "2024-04-17T15:57:55.000Z",
       "firstSeen": "2026-08-05T21:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "7a03ba7576453bc07020": {
       "storyId": "7a03ba7576453bc07020",
@@ -1896,7 +1896,7 @@
       "image": "",
       "published": "2024-04-18T16:02:15.000Z",
       "firstSeen": "2026-08-05T21:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "ea62191d3bde9ca864cf": {
       "storyId": "ea62191d3bde9ca864cf",
@@ -1908,7 +1908,7 @@
       "image": "",
       "published": "2024-05-07T16:29:33.000Z",
       "firstSeen": "2026-08-05T21:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "fcc742f29296a52fb633": {
       "storyId": "fcc742f29296a52fb633",
@@ -1920,7 +1920,7 @@
       "image": "",
       "published": "2024-04-18T16:29:34.000Z",
       "firstSeen": "2026-08-05T21:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "09969b184f2a4a22f6d5": {
       "storyId": "09969b184f2a4a22f6d5",
@@ -1932,7 +1932,7 @@
       "image": "",
       "published": "2024-04-18T16:02:55.000Z",
       "firstSeen": "2026-08-05T21:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "1e23abb8e9f6cdd9c0f3": {
       "storyId": "1e23abb8e9f6cdd9c0f3",
@@ -1944,7 +1944,7 @@
       "image": "",
       "published": "2024-04-16T15:50:02.000Z",
       "firstSeen": "2026-08-05T21:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "58c38a52cc6bef6bd1a2": {
       "storyId": "58c38a52cc6bef6bd1a2",
@@ -1956,7 +1956,7 @@
       "image": "",
       "published": "2024-04-16T15:50:57.000Z",
       "firstSeen": "2026-08-05T21:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "9c3315d30ba6385c87f1": {
       "storyId": "9c3315d30ba6385c87f1",
@@ -1968,7 +1968,7 @@
       "image": "",
       "published": "2024-04-17T15:55:35.000Z",
       "firstSeen": "2026-08-05T21:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "7292944e61ba5b05b253": {
       "storyId": "7292944e61ba5b05b253",
@@ -46788,7 +46788,7 @@
       "image": "https://mrkp-static-production.themarkup.org/uploads/2026/10/060226_Sac-Ballot-Count_FG_MU_09.jpg",
       "published": "2026-10-10T12:00:00.000Z",
       "firstSeen": "2026-10-10T18:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "91cec50203301e0a58b2": {
       "storyId": "91cec50203301e0a58b2",
@@ -57024,7 +57024,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1f6/live/c49501d0-cdf4-11f1-a64c-550be9e3c66b.jpg",
       "published": "2026-10-28T01:01:02.000Z",
       "firstSeen": "2026-10-28T09:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "8128c7853b28b7676e19": {
       "storyId": "8128c7853b28b7676e19",
@@ -64296,7 +64296,7 @@
       "image": "https://fastly.restofworld.org/uploads/2026/10/Chinese-Silicon-Valley.jpg?width=380&dpr=2&crop=16:9",
       "published": "2026-11-09T08:30:00.000Z",
       "firstSeen": "2026-11-10T01:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "4b75bf6703b71c1bad63": {
       "storyId": "4b75bf6703b71c1bad63",
@@ -64980,7 +64980,7 @@
       "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/CleanShot-2026-11-10-at-6.20.18-AM@2x.png",
       "published": "2026-11-10T14:21:37.000Z",
       "firstSeen": "2026-11-10T23:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "1d8889c9661cfe547bb2": {
       "storyId": "1d8889c9661cfe547bb2",
@@ -66360,7 +66360,7 @@
       "image": "https://fastly.restofworld.org/uploads/2026/11/illo_ai_democracy_sketch.jpg?width=380&dpr=2&crop=16:9",
       "published": "2026-11-12T11:00:00.000Z",
       "firstSeen": "2026-11-12T19:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "d652bf4e1f2db5615f13": {
       "storyId": "d652bf4e1f2db5615f13",
@@ -66648,7 +66648,7 @@
       "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/Photo-Oct-29-2026--8-44-14-PM--4--1.jpg",
       "published": "2026-11-12T16:25:29.000Z",
       "firstSeen": "2026-11-13T01:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "ce1eab2bbb5c79a9e4f6": {
       "storyId": "ce1eab2bbb5c79a9e4f6",
@@ -67416,7 +67416,7 @@
       "image": "https://fastly.restofworld.org/uploads/2026/11/GettyImages-2299248530.jpg?width=380&dpr=2&crop=16:9",
       "published": "2026-11-13T16:24:10.000Z",
       "firstSeen": "2026-11-13T22:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "b790ef257fc3d1721f2b": {
       "storyId": "b790ef257fc3d1721f2b",
@@ -67992,7 +67992,7 @@
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwlpj.jpg",
       "published": "2026-11-14T01:00:00.000Z",
       "firstSeen": "2026-11-14T11:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "96048276e5de0ccf8cbe": {
       "storyId": "96048276e5de0ccf8cbe",
@@ -68640,7 +68640,7 @@
       "image": "https://fastly.restofworld.org/uploads/2026/11/20261105_Mino-AI-Lab-29-scaled.jpg?width=380&dpr=2&crop=16:9",
       "published": "2026-11-16T11:00:23.000Z",
       "firstSeen": "2026-11-16T22:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "f6f110911c6baac10e04": {
       "storyId": "f6f110911c6baac10e04",
@@ -69636,7 +69636,7 @@
       "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/CleanShot-2026-11-17-at-7.11.44-AM@2x.png",
       "published": "2026-11-17T15:14:27.000Z",
       "firstSeen": "2026-11-18T04:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "844cc2bc7cc5cf8af281": {
       "storyId": "844cc2bc7cc5cf8af281",
@@ -69768,7 +69768,7 @@
       "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/CleanShot-2026-11-17-at-7.15.49-AM@2x.png",
       "published": "2026-11-17T19:41:33.000Z",
       "firstSeen": "2026-11-18T04:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "bb59199150f2453b2fe4": {
       "storyId": "bb59199150f2453b2fe4",
@@ -70236,7 +70236,7 @@
       "image": "https://images.unsplash.com/photo-1610484826967-09c5720778c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDJ8fHRlZW4lMjBvbiUyMGNvbXB1dGVyfGVufDB8fHx8MTc5NDk3MzM2OHww&ixlib=rb-4.1.0&q=80&w=2000",
       "published": "2026-11-18T05:01:00.000Z",
       "firstSeen": "2026-11-18T21:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "b9b3936785bef30064f9": {
       "storyId": "b9b3936785bef30064f9",
@@ -70956,7 +70956,7 @@
       "image": "https://fastly.restofworld.org/uploads/2026/11/GettyImages-2279457745.jpg?width=380&dpr=2&crop=16:9",
       "published": "2026-11-19T11:00:00.000Z",
       "firstSeen": "2026-11-19T21:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "aab5ba178748ab485337": {
       "storyId": "aab5ba178748ab485337",
@@ -71808,7 +71808,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5352/live/663fec10-d765-11f1-93e1-3b657b665bcf.jpg",
       "published": "2026-11-20T07:32:19.000Z",
       "firstSeen": "2026-11-20T21:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "5870da13a5cc79b08abc": {
       "storyId": "5870da13a5cc79b08abc",
@@ -73128,7 +73128,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06d6/live/b3d40440-e712-11f1-a094-5fdc692f3e33.jpg",
       "published": "2026-11-23T00:08:00.000Z",
       "firstSeen": "2026-11-23T12:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "7d27fffa3906bd9ac7f9": {
       "storyId": "7d27fffa3906bd9ac7f9",
@@ -73560,7 +73560,7 @@
       "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/Hacker_26322642210237.jpg",
       "published": "2026-11-23T14:16:47.000Z",
       "firstSeen": "2026-11-24T10:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "a62a31ba5f1d2afb9bba": {
       "storyId": "a62a31ba5f1d2afb9bba",
@@ -73692,7 +73692,7 @@
       "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/CleanShot-2026-11-22-at-11.00.26-PM@2x.png",
       "published": "2026-11-23T18:17:22.000Z",
       "firstSeen": "2026-11-24T10:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "dfa0b937d567023b2982": {
       "storyId": "dfa0b937d567023b2982",
@@ -74328,7 +74328,7 @@
       "image": "https://www.eff.org/files/banner_library/encryption-poc-chelsea-saunders.png",
       "published": "2026-11-24T19:43:49.000Z",
       "firstSeen": "2026-11-25T04:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "89caeed2bfdb0c541c85": {
       "storyId": "89caeed2bfdb0c541c85",
@@ -74340,7 +74340,7 @@
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppq4sx.jpg",
       "published": "2026-11-24T21:00:00.000Z",
       "firstSeen": "2026-11-25T04:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "5588e3cdd2979a858089": {
       "storyId": "5588e3cdd2979a858089",
@@ -74580,7 +74580,7 @@
       "image": "https://www.eff.org/files/banner_library/age_verification-cell_phone-access_denied.png",
       "published": "2026-11-24T22:35:05.000Z",
       "firstSeen": "2026-11-25T15:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "1a52d039f027f843a023": {
       "storyId": "1a52d039f027f843a023",
@@ -74772,7 +74772,7 @@
       "image": "https://fastly.restofworld.org/uploads/2026/11/Africa-AI-Companions-2.jpg?width=380&dpr=2&crop=16:9",
       "published": "2026-11-25T11:00:00.000Z",
       "firstSeen": "2026-11-26T00:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "d7f8df890f989b59e608": {
       "storyId": "d7f8df890f989b59e608",
@@ -75528,7 +75528,7 @@
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg",
       "published": "2026-11-26T21:00:00.000Z",
       "firstSeen": "2026-11-27T02:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "4ba3d6965f092d812df2": {
       "storyId": "4ba3d6965f092d812df2",
@@ -75804,7 +75804,7 @@
       "image": "https://www.eff.org/files/banner_library/stim-sticker-banner-flat.jpg",
       "published": "2026-11-27T08:00:01.000Z",
       "firstSeen": "2026-11-27T21:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "f44f0edb4298fd487140": {
       "storyId": "f44f0edb4298fd487140",
@@ -76668,7 +76668,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b257/live/e9c9a470-ece8-11f1-a094-5fdc692f3e33.jpg",
       "published": "2026-11-30T18:15:59.000Z",
       "firstSeen": "2026-12-01T19:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "31b76658de041f9b7a4b": {
       "storyId": "31b76658de041f9b7a4b",
@@ -76956,7 +76956,7 @@
       "image": "https://www.eff.org/files/banner_library/pd-podcast-banner.png",
       "published": "2026-12-01T16:00:36.000Z",
       "firstSeen": "2026-12-02T16:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "5f15c942bc73432a5b21": {
       "storyId": "5f15c942bc73432a5b21",
@@ -77100,7 +77100,7 @@
       "image": "",
       "published": "2026-12-01T06:32:27.000Z",
       "firstSeen": "2026-12-02T16:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "7510f5571aa6b2a04502": {
       "storyId": "7510f5571aa6b2a04502",
@@ -77208,7 +77208,7 @@
       "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:bak7f4b3jsiqlpyo6o4ejaji/bafkreicenl2oatagqznjmxq67ee2zq6jqfj7qhcxyqcu36qmcjnnk3xcza",
       "published": "2026-12-01T10:41:50.000Z",
       "firstSeen": "2026-12-02T16:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "f7f7114427d71c61e89a": {
       "storyId": "f7f7114427d71c61e89a",
@@ -77220,7 +77220,7 @@
       "image": "https://www.eff.org/files/banner_library/power-up-banner.png",
       "published": "2026-12-01T08:07:05.000Z",
       "firstSeen": "2026-12-02T16:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "2e634adc0b7f1f678031": {
       "storyId": "2e634adc0b7f1f678031",
@@ -77268,7 +77268,7 @@
       "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:bak7f4b3jsiqlpyo6o4ejaji/bafkreigi5sp6vzlprqj77q2mvv2mnvm2uxm7xbgopgtxwoptzuuxwuo7tq",
       "published": "2026-12-02T15:03:09.000Z",
       "firstSeen": "2026-12-03T18:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "24018b73c744f5dfe129": {
       "storyId": "24018b73c744f5dfe129",
@@ -77628,7 +77628,7 @@
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqvc9f.jpg",
       "published": "2026-12-01T20:30:00.000Z",
       "firstSeen": "2026-12-03T18:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "c0a64374af43772db6a9": {
       "storyId": "c0a64374af43772db6a9",
@@ -78120,7 +78120,7 @@
       "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:bak7f4b3jsiqlpyo6o4ejaji/bafkreiewohaff435rr3iqnqf2hhu6dcls7sk2zm7q4qzt6pu32wsiv6e4e",
       "published": "2026-12-03T08:50:51.000Z",
       "firstSeen": "2026-12-04T09:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "7010877e45eaaa2892d4": {
       "storyId": "7010877e45eaaa2892d4",
@@ -78288,7 +78288,7 @@
       "image": "https://www.eff.org/files/banner_library/encryption-OG.png",
       "published": "2026-12-03T20:38:31.000Z",
       "firstSeen": "2026-12-04T19:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "6fad443b9da0d4f87c0b": {
       "storyId": "6fad443b9da0d4f87c0b",
@@ -78324,7 +78324,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-jameel-clinic-pregnancy.jpg?itok=em8t5xOp",
       "published": "2026-12-03T22:00:00.000Z",
       "firstSeen": "2026-12-04T19:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "dfee889bce3fe3f5b010": {
       "storyId": "dfee889bce3fe3f5b010",
@@ -78336,7 +78336,7 @@
       "image": "https://www.politico.eu/wp-content/uploads/2026/12/03/GettyImages-2271798883-1024x683.jpg",
       "published": "2026-12-03T21:16:10.000Z",
       "firstSeen": "2026-12-04T19:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "cd3cca152b314f77a6fa": {
       "storyId": "cd3cca152b314f77a6fa",
@@ -78432,7 +78432,7 @@
       "image": "https://static.politico.com/f6/d3/6a2c12fb409dbab0d7945fc4c659/https-delivery-gettyimages.com/downloads/2285415831",
       "published": "2026-12-04T08:01:00.000Z",
       "firstSeen": "2026-12-04T19:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "0fe5c81da22d2359201b": {
       "storyId": "0fe5c81da22d2359201b",
@@ -78468,7 +78468,7 @@
       "image": "",
       "published": "2026-12-04T14:51:43.000Z",
       "firstSeen": "2026-12-05T01:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "a0f9ca94209f39beecda": {
       "storyId": "a0f9ca94209f39beecda",
@@ -78480,7 +78480,7 @@
       "image": "",
       "published": "2026-12-04T12:35:03.000Z",
       "firstSeen": "2026-12-05T01:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "1e2c07dd0796bdcf2529": {
       "storyId": "1e2c07dd0796bdcf2529",
@@ -78648,7 +78648,7 @@
       "image": "https://www.eff.org/files/styles/kittens_types_wysiwyg_small/public/2026/12/04/img_3745.jpg?itok=dDWfQuDy",
       "published": "2026-12-04T13:00:31.000Z",
       "firstSeen": "2026-12-05T01:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "82f8fde5f5f1bca83aad": {
       "storyId": "82f8fde5f5f1bca83aad",
@@ -78660,7 +78660,7 @@
       "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:bak7f4b3jsiqlpyo6o4ejaji/bafkreih3c2ub2kdhycpe6gwqdce53sj2gcczgb3af2izxgesvlwdciwidi",
       "published": "2026-12-04T13:08:50.000Z",
       "firstSeen": "2026-12-05T01:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "61c49a4e67ae5044737b": {
       "storyId": "61c49a4e67ae5044737b",
@@ -78696,7 +78696,7 @@
       "image": "https://fastly.restofworld.org/uploads/2026/12/iStock-899221772-ai-modified-0254ea59-5038-49fb-be78-152c8b8e73ed-2-scaled.jpg?width=380&dpr=2&crop=16:9",
       "published": "2026-12-04T11:00:00.000Z",
       "firstSeen": "2026-12-05T01:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "4504dd6866c20f1e07e0": {
       "storyId": "4504dd6866c20f1e07e0",
@@ -78720,7 +78720,7 @@
       "image": "https://e3.365dm.com/26/11/1920x1080/skynews-money-hsbc_7415090.jpg?20261124094154",
       "published": "2026-12-04T09:59:00.000Z",
       "firstSeen": "2026-12-05T01:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "91f7b01e8563b0088ca1": {
       "storyId": "91f7b01e8563b0088ca1",
@@ -78732,7 +78732,7 @@
       "image": "",
       "published": "2026-12-04T00:00:00.000Z",
       "firstSeen": "2026-12-05T01:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "32470bc4f1834764a39f": {
       "storyId": "32470bc4f1834764a39f",
@@ -78900,7 +78900,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
       "published": "2026-12-08T14:30:39.000Z",
       "firstSeen": "2026-12-05T10:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "729c2d59b94fc367ad55": {
       "storyId": "729c2d59b94fc367ad55",
@@ -79152,7 +79152,7 @@
       "image": "",
       "published": "2026-12-05T00:00:00.000Z",
       "firstSeen": "2026-12-06T01:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "2060fa1cfd5b7cd24246": {
       "storyId": "2060fa1cfd5b7cd24246",
@@ -79176,7 +79176,7 @@
       "image": "https://e3.365dm.com/26/09/1920x1080/skynews-anthropic-ai-openai_7349937.jpg?20260913083842",
       "published": "2026-10-25T08:44:00.000Z",
       "firstSeen": "2026-12-06T01:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "5eba77a44ffc04eb19c8": {
       "storyId": "5eba77a44ffc04eb19c8",
@@ -79584,7 +79584,7 @@
       "image": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg",
       "published": "2026-12-07T04:25:27.000Z",
       "firstSeen": "2026-12-08T10:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "1157ce15155ee67a2c9c": {
       "storyId": "1157ce15155ee67a2c9c",
@@ -79644,7 +79644,7 @@
       "image": "",
       "published": "2026-12-07T10:45:55.000Z",
       "firstSeen": "2026-12-08T10:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "4a87cae74290aa363abb": {
       "storyId": "4a87cae74290aa363abb",
@@ -79668,7 +79668,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hassabis-Kornbluth-01-press.jpg?itok=voa8b4st",
       "published": "2026-12-07T14:00:00.000Z",
       "firstSeen": "2026-12-08T10:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "f3ce020785b14be694de": {
       "storyId": "f3ce020785b14be694de",
@@ -79704,7 +79704,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg",
       "published": "2026-12-07T19:02:43.000Z",
       "firstSeen": "2026-12-08T10:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "82cf5b14455a2aed91ff": {
       "storyId": "82cf5b14455a2aed91ff",
@@ -79740,7 +79740,7 @@
       "image": "https://fastly.restofworld.org/uploads/2026/10/AI-Arabic-Lnaguage.jpg?width=380&dpr=2&crop=16:9",
       "published": "2026-12-07T11:00:00.000Z",
       "firstSeen": "2026-12-08T10:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "833f21d04afa9e5baafa": {
       "storyId": "833f21d04afa9e5baafa",
@@ -79824,7 +79824,7 @@
       "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:bak7f4b3jsiqlpyo6o4ejaji/bafkreif2jffabtnr2jlspl5fy7jybg54nrrrxfce6dacnioltiyrh57lcm",
       "published": "2026-12-07T14:51:01.000Z",
       "firstSeen": "2026-12-08T10:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "8ee08445c1eb30b96d9c": {
       "storyId": "8ee08445c1eb30b96d9c",
@@ -79872,7 +79872,7 @@
       "image": "",
       "published": "2026-12-07T00:00:00.000Z",
       "firstSeen": "2026-12-08T10:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "974786b856b934f568be": {
       "storyId": "974786b856b934f568be",
@@ -79920,7 +79920,7 @@
       "image": "",
       "published": "2026-12-07T00:00:00.000Z",
       "firstSeen": "2026-12-08T10:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "61d9f205088dd1a5fc76": {
       "storyId": "61d9f205088dd1a5fc76",
@@ -79944,7 +79944,7 @@
       "image": "",
       "published": "2026-12-08T08:08:54.000Z",
       "firstSeen": "2026-12-08T22:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "c82667bcc54d0621fa34": {
       "storyId": "c82667bcc54d0621fa34",
@@ -79968,7 +79968,7 @@
       "image": "",
       "published": "2026-12-08T10:32:37.000Z",
       "firstSeen": "2026-12-08T22:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "21eb97cac24c25821273": {
       "storyId": "21eb97cac24c25821273",
@@ -79980,7 +79980,7 @@
       "image": "",
       "published": "2026-12-08T07:24:19.000Z",
       "firstSeen": "2026-12-08T22:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "2fd3e4519903d76fc6b3": {
       "storyId": "2fd3e4519903d76fc6b3",
@@ -80004,7 +80004,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
       "published": "2026-12-09T19:20:00.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "4adb64342a587c8fe378": {
       "storyId": "4adb64342a587c8fe378",
@@ -80016,7 +80016,7 @@
       "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
       "published": "2026-12-08T20:00:32.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "751a5888228d3229f033": {
       "storyId": "751a5888228d3229f033",
@@ -80064,7 +80064,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
       "published": "2026-12-08T19:44:47.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "1fe9f17f84b2db69e020": {
       "storyId": "1fe9f17f84b2db69e020",
@@ -80088,7 +80088,7 @@
       "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/photo-1750096319146-6310519b5af2.jpeg",
       "published": "2026-12-08T13:31:38.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "e9f1577ae2110f054c81": {
       "storyId": "e9f1577ae2110f054c81",
@@ -80148,7 +80148,7 @@
       "image": "",
       "published": "2026-12-08T00:00:00.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "e89b111f3fbeb8c6676d": {
       "storyId": "e89b111f3fbeb8c6676d",
@@ -80160,7 +80160,7 @@
       "image": "",
       "published": "2026-12-08T03:20:21.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "296dadc4441f2f79351e": {
       "storyId": "296dadc4441f2f79351e",
@@ -80184,7 +80184,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
       "published": "2026-12-08T19:22:29.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "553dca2b4ebe111e8932": {
       "storyId": "553dca2b4ebe111e8932",
@@ -80196,7 +80196,7 @@
       "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:bak7f4b3jsiqlpyo6o4ejaji/bafkreiawkbhtyfxym2aiuprsxbofdm2ohczpfpfvkr3snlxsuyo3ko6jf4",
       "published": "2026-12-08T14:17:01.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "c1892ef1eaabffa514c4": {
       "storyId": "c1892ef1eaabffa514c4",
@@ -80256,7 +80256,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
       "published": "2026-12-08T19:53:50.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "0b54ef26a739d21f838f": {
       "storyId": "0b54ef26a739d21f838f",
@@ -80280,7 +80280,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
       "published": "2026-12-08T17:14:00.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "4361fb655c38d6d49bb3": {
       "storyId": "4361fb655c38d6d49bb3",
@@ -80292,7 +80292,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
       "published": "2026-12-08T17:53:05.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "81f2818add1b4440c566": {
       "storyId": "81f2818add1b4440c566",
@@ -80340,7 +80340,7 @@
       "image": "",
       "published": "2026-12-08T13:42:23.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "f5bd89f375d06e8ed6e1": {
       "storyId": "f5bd89f375d06e8ed6e1",
@@ -80364,7 +80364,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da7e/live/62d521b0-f30f-11f1-99a1-253766e7ad8b.jpg",
       "published": "2026-12-08T14:13:05.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "d52ecee2b6c8055ac266": {
       "storyId": "d52ecee2b6c8055ac266",
@@ -80412,7 +80412,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-ctp-Leinweber-fellows.jpg?itok=p-zgKTWl",
       "published": "2026-12-08T21:50:00.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "3b95191896c41259dc10": {
       "storyId": "3b95191896c41259dc10",
@@ -80424,7 +80424,7 @@
       "image": "",
       "published": "2026-12-08T15:18:00.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "242eb57e7c724af17856": {
       "storyId": "242eb57e7c724af17856",
@@ -80436,7 +80436,7 @@
       "image": "https://static.politico.com/b7/43/fcfa355744eeb9edb2e0e30fca5f/47a9907.jpg",
       "published": "2026-12-08T12:00:00.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "aa74a54ff51ab7fc84ea": {
       "storyId": "aa74a54ff51ab7fc84ea",
@@ -80568,7 +80568,7 @@
       "image": "https://e3.365dm.com/26/12/1920x1080/skynews-brad-smith-microsoft_7427901.jpg?20261208134758",
       "published": "2026-12-08T13:48:00.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "8b9eff3b6af043ebfdb9": {
       "storyId": "8b9eff3b6af043ebfdb9",
@@ -80580,7 +80580,7 @@
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ps64ts.jpg",
       "published": "2026-12-08T21:00:00.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "920b7f42356a0321bad1": {
       "storyId": "920b7f42356a0321bad1",
@@ -80628,7 +80628,7 @@
       "image": "",
       "published": "2026-12-08T00:00:00.000Z",
       "firstSeen": "2026-12-09T07:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "25a08b00b432bd726047": {
       "storyId": "25a08b00b432bd726047",
@@ -80676,7 +80676,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg",
       "published": "2026-12-09T13:09:45.000Z",
       "firstSeen": "2026-12-09T23:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "64de3adae31dbddd6510": {
       "storyId": "64de3adae31dbddd6510",
@@ -80688,7 +80688,7 @@
       "image": "",
       "published": "2026-12-09T02:50:20.000Z",
       "firstSeen": "2026-12-09T23:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "86108dc0508ab8de06ed": {
       "storyId": "86108dc0508ab8de06ed",
@@ -80712,7 +80712,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13ea/live/f3c9bc30-f300-11f1-b77b-4144a083dc41.jpg",
       "published": "2026-12-09T01:11:36.000Z",
       "firstSeen": "2026-12-09T23:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "666323cba61f113a08d2": {
       "storyId": "666323cba61f113a08d2",
@@ -80724,7 +80724,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-TheseusNetwork-01-press.jpg?itok=nN4Q4a_9",
       "published": "2026-12-09T05:00:00.000Z",
       "firstSeen": "2026-12-09T23:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "4d7c21bbc37c91747d69": {
       "storyId": "4d7c21bbc37c91747d69",
@@ -80748,7 +80748,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
       "published": "2026-12-09T13:08:04.000Z",
       "firstSeen": "2026-12-09T23:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "fcd51508793677ab4235": {
       "storyId": "fcd51508793677ab4235",
@@ -80784,7 +80784,7 @@
       "image": "https://helios-i.mashable.com/imagery/articles/05T65KkeaB5rU4b08pUDUnP/hero-image.png",
       "published": "2026-12-09T20:10:18.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "1dd6fe70473097874f73": {
       "storyId": "1dd6fe70473097874f73",
@@ -80796,7 +80796,7 @@
       "image": "https://media.wired.com/photos/6b18b5d2e4cdec1f3aeb752f/master/pass/The%20Malware%20Iran%20Used%20to%20Hack%20US%20Water%20Utilities%20Was%20Disruptive,%20Simple,%20and%20Likely%20AI-Coded_v2.jpg",
       "published": "2026-12-09T13:00:00.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "f19690e9cc765b44bb08": {
       "storyId": "f19690e9cc765b44bb08",
@@ -80808,7 +80808,7 @@
       "image": "",
       "published": "2026-12-09T14:52:19.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "7be779001435b971437d": {
       "storyId": "7be779001435b971437d",
@@ -80820,7 +80820,7 @@
       "image": "",
       "published": "2026-12-09T00:00:00.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "3216db47d4e571fe01c2": {
       "storyId": "3216db47d4e571fe01c2",
@@ -80832,7 +80832,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-SpectralPrediction-01-press.jpg?itok=G3vrQYX6",
       "published": "2026-12-09T10:00:00.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "2eb3239f92fac6db7265": {
       "storyId": "2eb3239f92fac6db7265",
@@ -80844,7 +80844,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg",
       "published": "2026-12-09T21:15:28.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "30f88ba2883c0dd409bd": {
       "storyId": "30f88ba2883c0dd409bd",
@@ -80892,7 +80892,7 @@
       "image": "https://i.guim.co.uk/img/media/dadc0404a012f1337ee5302923a7bcae58f0cfcf/1120_0_5600_4480/master/5600.jpg?width=800&dpr=2&s=none&crop=none",
       "published": "2026-12-09T19:30:06.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "98e9787837f4dbf724b2": {
       "storyId": "98e9787837f4dbf724b2",
@@ -80940,7 +80940,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-CSAIL-sleep-01-press.jpg?itok=LxKU_p4_",
       "published": "2026-12-09T16:25:00.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "d20655e32f2d49c9bc33": {
       "storyId": "d20655e32f2d49c9bc33",
@@ -80952,7 +80952,7 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&strip=all&crop=0,0,100,100",
       "published": "2026-12-09T18:20:18.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "4016d3819469a581b07d": {
       "storyId": "4016d3819469a581b07d",
@@ -80964,7 +80964,7 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
       "published": "2026-12-09T14:30:00.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "761661c668495cea7687": {
       "storyId": "761661c668495cea7687",
@@ -80976,7 +80976,7 @@
       "image": "https://media.wired.com/photos/6b183ffc8e1b198b706e2a12/master/pass/NVIDIA-10Q-Business-2307458941.jpg",
       "published": "2026-12-09T22:45:59.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "869f9c67e540062319de": {
       "storyId": "869f9c67e540062319de",
@@ -80988,7 +80988,7 @@
       "image": "https://media.wired.com/photos/6b18168cfb467321a63eb98b/master/pass/120826-OpenAI%20Water%20Usage.jpg",
       "published": "2026-12-09T21:00:00.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "ba7328edf3c9f1f6c67c": {
       "storyId": "ba7328edf3c9f1f6c67c",
@@ -81000,7 +81000,7 @@
       "image": "",
       "published": "2026-12-09T12:04:16.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "13f1f537890e367a196c": {
       "storyId": "13f1f537890e367a196c",
@@ -81012,7 +81012,7 @@
       "image": "",
       "published": "2026-12-09T11:01:58.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "06acd1353d83b3a40671": {
       "storyId": "06acd1353d83b3a40671",
@@ -81024,7 +81024,7 @@
       "image": "https://media.wired.com/photos/6b1858f068fd8019a330952e/master/pass/AI-Lab-AI-Dream-of-Better-Internet-Business.jpg",
       "published": "2026-12-09T19:45:00.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "37719358c5a49ce5e79b": {
       "storyId": "37719358c5a49ce5e79b",
@@ -81036,7 +81036,7 @@
       "image": "https://i.guim.co.uk/img/media/a8ac0c628c0ea994b50764c2243764ad5f67d160/2196_0_2924_2339/master/2924.jpg?width=800&dpr=2&s=none&crop=none",
       "published": "2026-12-09T22:39:12.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "bb12f834999737dca602": {
       "storyId": "bb12f834999737dca602",
@@ -81060,7 +81060,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-SES-phd-program-group.jpg?itok=IF47octE",
       "published": "2026-12-09T22:15:00.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "b6015995eff44016778e": {
       "storyId": "b6015995eff44016778e",
@@ -81108,7 +81108,7 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0,0,100,100",
       "published": "2026-12-09T23:19:04.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "4f544dc055fb11ad757e": {
       "storyId": "4f544dc055fb11ad757e",
@@ -81120,7 +81120,7 @@
       "image": "https://www.eff.org/files/banner_library/police-surveillance-hat.jpg",
       "published": "2026-12-09T16:36:19.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "3feca6c9463e982886ce": {
       "storyId": "3feca6c9463e982886ce",
@@ -81144,7 +81144,7 @@
       "image": "https://i.guim.co.uk/img/media/d0c3d72aac881ce577ede27afb527c851f0e2f70/370_0_3684_2949/master/3684.jpg?width=800&dpr=2&s=none&crop=none",
       "published": "2026-12-09T21:20:38.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "a774cecb645da07fe843": {
       "storyId": "a774cecb645da07fe843",
@@ -81156,7 +81156,7 @@
       "image": "https://helios-i.mashable.com/imagery/articles/00Nwxx7LA6KiXwePuG982lz/hero-image.jpg",
       "published": "2026-12-09T18:33:16.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "0258b8176010c1c1e2d3": {
       "storyId": "0258b8176010c1c1e2d3",
@@ -81180,7 +81180,7 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299198/STK453_Privacy_A_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
       "published": "2026-12-09T17:34:17.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "c80f212862a1ca94210c": {
       "storyId": "c80f212862a1ca94210c",
@@ -81204,7 +81204,7 @@
       "image": "https://helios-i.mashable.com/imagery/articles/04FZSrLYk06o4NoAdpryD8g/hero-image.jpg",
       "published": "2026-12-09T18:12:56.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "ba9d893a0c2666491c07": {
       "storyId": "ba9d893a0c2666491c07",
@@ -81228,7 +81228,7 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/QSL-View-from-Innovation-Corridor.jpg?itok=oPguZUn9",
       "published": "2026-12-09T11:30:00.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "1beab547967dfe85570d": {
       "storyId": "1beab547967dfe85570d",
@@ -81240,7 +81240,7 @@
       "image": "https://static.politico.com/c9/2a/b6ce8da4484785808ad06a869b91/u-s-congress-7-368.jpg",
       "published": "2026-12-09T20:01:31.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "661557691b8c3f142bbc": {
       "storyId": "661557691b8c3f142bbc",
@@ -81264,7 +81264,7 @@
       "image": "https://e3.365dm.com/26/12/1920x1080/skynews-australia-bank_7428641.jpg?20261209111834",
       "published": "2026-12-09T11:06:00.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "1e564694fc4e30e6f084": {
       "storyId": "1e564694fc4e30e6f084",
@@ -81288,7 +81288,7 @@
       "image": "https://static.politico.com/7a/b8/4d7087b94219a7a6dc7d72c29bb8/u-s-congress-82965.jpg",
       "published": "2026-12-09T11:56:00.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "287d19e908de6c16f7f0": {
       "storyId": "287d19e908de6c16f7f0",
@@ -81324,7 +81324,7 @@
       "image": "",
       "published": "2026-12-09T00:00:00.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
-      "lastSeen": "2026-12-10T14:00:00.000Z"
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     },
     "017935a01aa7dd47950b": {
       "storyId": "017935a01aa7dd47950b",
@@ -81349,6 +81349,306 @@
       "published": "2026-12-09T20:04:30.000Z",
       "firstSeen": "2026-12-10T14:00:00.000Z",
       "lastSeen": "2026-12-10T14:00:00.000Z"
+    },
+    "9e655c04bfdaf78b97c3": {
+      "storyId": "9e655c04bfdaf78b97c3",
+      "currentTitle": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "originalTitle": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "canonicalUrl": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
+      "source": "TechCrunch AI",
+      "image": "",
+      "published": "2026-12-10T02:00:00.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "deb2db0c6c74a348644f": {
+      "storyId": "deb2db0c6c74a348644f",
+      "currentTitle": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+      "originalTitle": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+      "source": "ScienceDaily Technology",
+      "image": "",
+      "published": "2026-12-10T13:30:51.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "7503038be347e6c68f8d": {
+      "storyId": "7503038be347e6c68f8d",
+      "currentTitle": "The hotel that wasn’t there: how a terrifying travel nightmare could ruin your holiday",
+      "originalTitle": "The hotel that wasn’t there: how a terrifying travel nightmare could ruin your holiday",
+      "url": "https://www.theguardian.com/travel/2026/dec/10/hoax-hotel-travel-scam-holiday-travel-scam",
+      "canonicalUrl": "https://www.theguardian.com/travel/2026/dec/10/hoax-hotel-travel-scam-holiday-travel-scam",
+      "source": "The Guardian AI",
+      "image": "https://i.guim.co.uk/img/media/c55c2a7f3d01e5a0adde74bc48e16022a9ff4666/0_1_2706_2165/master/2706.jpg?width=800&dpr=2&s=none&crop=none",
+      "published": "2026-12-10T05:00:19.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "d25ad06abd0cd42b6955": {
+      "storyId": "d25ad06abd0cd42b6955",
+      "currentTitle": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
+      "originalTitle": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
+      "canonicalUrl": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
+      "source": "The Guardian AI",
+      "image": "https://i.guim.co.uk/img/media/01c4bf4fc5c458eb08c6291906da4b82979be8d7/0_0_5000_4000/master/5000.jpg?width=800&dpr=2&s=none&crop=none",
+      "published": "2026-12-10T13:00:28.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "338c4c1d8c84edade84d": {
+      "storyId": "338c4c1d8c84edade84d",
+      "currentTitle": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "originalTitle": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "canonicalUrl": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
+      "source": "TechCrunch AI",
+      "image": "",
+      "published": "2026-12-10T13:00:00.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "25770a92abe6820f7462": {
+      "storyId": "25770a92abe6820f7462",
+      "currentTitle": "AI attacks targeted at least 17 US states’ unemployment systems",
+      "originalTitle": "AI attacks targeted at least 17 US states’ unemployment systems",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+      "canonicalUrl": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+      "source": "The Guardian AI",
+      "image": "https://i.guim.co.uk/img/media/697287ad65a94b018a7a6cbe5c3b567531f1426a/26_0_6405_5125/master/6405.jpg?width=800&dpr=2&s=none&crop=none",
+      "published": "2026-12-10T02:11:31.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "7801b01a5af0c26ee9a3": {
+      "storyId": "7801b01a5af0c26ee9a3",
+      "currentTitle": "AI companies arent prepared for the worst case scenario, according to experts",
+      "originalTitle": "AI companies arent prepared for the worst case scenario, according to experts",
+      "url": "https://mashable.com/tech/ai-safety-report-claude-chatgpt-grok",
+      "canonicalUrl": "https://mashable.com/tech/ai-safety-report-claude-chatgpt-grok",
+      "source": "Mashable AI",
+      "image": "https://helios-i.mashable.com/imagery/articles/04CQag9Q4OS3i2FMlTvlaop/hero-image.jpg",
+      "published": "2026-12-10T11:00:00.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "379504d28728f7d79f13": {
+      "storyId": "379504d28728f7d79f13",
+      "currentTitle": "ChatGPT spots man is having stroke in chat about tech support",
+      "originalTitle": "ChatGPT spots man is having stroke in chat about tech support",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_campaign=rss&at_medium=RSS",
+      "source": "BBC News AI",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42b9/live/4c941d10-f48c-11f1-8195-9b194497d3ab.jpg",
+      "published": "2026-12-10T16:09:02.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "54074009d07fd1ccd760": {
+      "storyId": "54074009d07fd1ccd760",
+      "currentTitle": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+      "originalTitle": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+      "source": "ScienceDaily Technology",
+      "image": "",
+      "published": "2026-12-10T01:15:44.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "68e169364fed64d1d81b": {
+      "storyId": "68e169364fed64d1d81b",
+      "currentTitle": "I wore Google’s trendy new AI glasses for a week",
+      "originalTitle": "I wore Google’s trendy new AI glasses for a week",
+      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "canonicalUrl": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "source": "The Verge AI",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published": "2026-12-10T14:00:00.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "51411ca97042c69cd28e": {
+      "storyId": "51411ca97042c69cd28e",
+      "currentTitle": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work?",
+      "originalTitle": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work?",
+      "url": "https://techpolicy.press/the-frontier-model-forum-is-writing-ais-safety-rules-who-checks-its-work",
+      "canonicalUrl": "https://techpolicy.press/the-frontier-model-forum-is-writing-ais-safety-rules-who-checks-its-work",
+      "source": "Tech Policy Press AI",
+      "image": "",
+      "published": "2026-12-10T14:04:36.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "2e18daf440123a75e1d6": {
+      "storyId": "2e18daf440123a75e1d6",
+      "currentTitle": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+      "originalTitle": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+      "source": "ScienceDaily Technology",
+      "image": "",
+      "published": "2026-12-10T12:01:33.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "ccf8c844d370046a4db1": {
+      "storyId": "ccf8c844d370046a4db1",
+      "currentTitle": "Astronomers discover the first known “disappearing planet”",
+      "originalTitle": "Astronomers discover the first known “disappearing planet”",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+      "source": "ScienceDaily Technology",
+      "image": "",
+      "published": "2026-12-10T12:52:44.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "6aa18185a8cd8d90b9ee": {
+      "storyId": "6aa18185a8cd8d90b9ee",
+      "currentTitle": "The next big weight-loss drug is already raising unexpected safety questions",
+      "originalTitle": "The next big weight-loss drug is already raising unexpected safety questions",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+      "source": "ScienceDaily Technology",
+      "image": "",
+      "published": "2026-12-10T04:49:17.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "f37cde5c9b1813cc8f67": {
+      "storyId": "f37cde5c9b1813cc8f67",
+      "currentTitle": "Is ChatGPT down? What OpenAI has confirmed",
+      "originalTitle": "Is ChatGPT down? What OpenAI has confirmed",
+      "url": "https://mashable.com/tech/chatgpt-down-openai-confirms-issues",
+      "canonicalUrl": "https://mashable.com/tech/chatgpt-down-openai-confirms-issues",
+      "source": "Mashable AI",
+      "image": "https://helios-i.mashable.com/imagery/articles/04bzV2g5CNFjB6Hmbrm5Oaw/hero-image.jpg",
+      "published": "2026-12-10T09:49:19.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "9e4ed7470ebc741330a0": {
+      "storyId": "9e4ed7470ebc741330a0",
+      "currentTitle": "Macron calls for massive AI military investments to prepare for ‘new age of war’",
+      "originalTitle": "Macron calls for massive AI military investments to prepare for ‘new age of war’",
+      "url": "https://www.politico.eu/article/france-emmanuel-macron-calls-for-massive-ai-military-investments-to-prepare-for-new-age-of-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "canonicalUrl": "https://www.politico.eu/article/france-emmanuel-macron-calls-for-massive-ai-military-investments-to-prepare-for-new-age-of-war",
+      "source": "POLITICO Europe AI",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:bak7f4b3jsiqlpyo6o4ejaji/bafkreigbtaw6iqga5k3efjx4idjir3psmofcv3cswvmhwv7vflwyej5dj4",
+      "published": "2026-12-10T13:15:28.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "fc1290c87b37f21e449e": {
+      "storyId": "fc1290c87b37f21e449e",
+      "currentTitle": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "originalTitle": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+      "canonicalUrl": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+      "source": "MIT News AI",
+      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AlgoPilot-01-press.jpg?itok=1ZQNmnB0",
+      "published": "2026-12-10T05:00:00.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "edcf7f32ff42b0e40d9b": {
+      "storyId": "edcf7f32ff42b0e40d9b",
+      "currentTitle": "The case against a zero-sum AI race",
+      "originalTitle": "The case against a zero-sum AI race",
+      "url": "https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "canonicalUrl": "https://restofworld.org/2026/us-china-ai-race-safety",
+      "source": "Rest of World AI",
+      "image": "https://fastly.restofworld.org/uploads/2026/12/illo_ai_stifle_sketch.jpg?width=380&dpr=2&crop=16:9",
+      "published": "2026-12-10T11:00:00.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "994ab631e58e7115b02b": {
+      "storyId": "994ab631e58e7115b02b",
+      "currentTitle": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "originalTitle": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "canonicalUrl": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics",
+      "source": "WIRED AI",
+      "image": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
+      "published": "2026-12-10T08:00:00.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "aac5fa3ef41a1f1ba3dc": {
+      "storyId": "aac5fa3ef41a1f1ba3dc",
+      "currentTitle": "Mormon apostle tells followers, AI cannot create God’",
+      "originalTitle": "Mormon apostle tells followers, AI cannot create God’",
+      "url": "https://mashable.com/tech/mormon-apostle-ai-cannot-create-god",
+      "canonicalUrl": "https://mashable.com/tech/mormon-apostle-ai-cannot-create-god",
+      "source": "Mashable AI",
+      "image": "https://helios-i.mashable.com/imagery/articles/030n91rVtjtDXsZze7UyETD/hero-image.jpg",
+      "published": "2026-12-10T00:47:19.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "821ced943472acae2a77": {
+      "storyId": "821ced943472acae2a77",
+      "currentTitle": "Google unveils Nano Banana 3, its latest AI image generation model",
+      "originalTitle": "Google unveils Nano Banana 3, its latest AI image generation model",
+      "url": "https://mashable.com/tech/google-nano-banana-3-launch-ai-image-generator",
+      "canonicalUrl": "https://mashable.com/tech/google-nano-banana-3-launch-ai-image-generator",
+      "source": "Mashable AI",
+      "image": "https://helios-i.mashable.com/imagery/articles/01W1oIAFLfAsbWkKHLAmInk/hero-image.png",
+      "published": "2026-12-10T02:23:24.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "7ddb593d52c22e688af6": {
+      "storyId": "7ddb593d52c22e688af6",
+      "currentTitle": "Ads turn chatbot transcripts with kids into alarming videos",
+      "originalTitle": "Ads turn chatbot transcripts with kids into alarming videos",
+      "url": "https://mashable.com/tech/ai-chatbot-child-safety-video",
+      "canonicalUrl": "https://mashable.com/tech/ai-chatbot-child-safety-video",
+      "source": "Mashable AI",
+      "image": "https://helios-i.mashable.com/imagery/videos/05CGm7MqzbUrYufnSWCat0d/hero-image.png",
+      "published": "2026-12-10T14:00:00.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "05cc5248a1205be26cd9": {
+      "storyId": "05cc5248a1205be26cd9",
+      "currentTitle": "‘Too much money on the line’: Inside Nvidia and Microsoft’s fight against open-weight AI rules",
+      "originalTitle": "‘Too much money on the line’: Inside Nvidia and Microsoft’s fight against open-weight AI rules",
+      "url": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
+      "canonicalUrl": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
+      "source": "POLITICO AI",
+      "image": "https://static.politico.com/42/9e/69ee49f945039b4f712cfd898006/https-delivery-gettyimages.com/downloads/2307308912",
+      "published": "2026-12-10T12:01:00.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "62eadcbed8c67aa080e5": {
+      "storyId": "62eadcbed8c67aa080e5",
+      "currentTitle": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "originalTitle": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "canonicalUrl": "https://www.wired.com/story/flora-ai-ivy-agent",
+      "source": "WIRED AI",
+      "image": "https://media.wired.com/photos/6b1a612927400ffbfdb2a675/master/pass/Home%20Screen%20-%20SOURCE%20Reece%20Rogers.png",
+      "published": "2026-12-10T14:00:00.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
+    },
+    "3898bd08b44d5b842470": {
+      "storyId": "3898bd08b44d5b842470",
+      "currentTitle": "1 AI Ring to Rule Them All",
+      "originalTitle": "1 AI Ring to Rule Them All",
+      "url": "https://www.inc.com/joe-procopio/1-ai-ring-to-rule-them-all/91449585",
+      "canonicalUrl": "https://www.inc.com/joe-procopio/1-ai-ring-to-rule-them-all/91449585",
+      "source": "Inc. AI",
+      "image": "https://img-cdn.inc.com/image/upload/f_webp,q_auto,c_fit/vip/2026/12/6d66d7b7-08cd-448b-90c0-f0752c5e4bdc.jpg",
+      "published": "2026-12-10T11:00:00.000Z",
+      "firstSeen": "2026-12-11T07:00:00.000Z",
+      "lastSeen": "2026-12-11T07:00:00.000Z"
     }
   },
   "formulas": {
@@ -81457,7 +81757,7 @@
       "kind": "body-aware-consequence-severity-v1.3.0",
       "status": "public",
       "firstObservedAt": "2026-08-30T18:00:00.000Z",
-      "lastObservedAt": "2026-12-10T14:00:00.000Z"
+      "lastObservedAt": "2026-12-11T07:00:00.000Z"
     }
   }
 }
