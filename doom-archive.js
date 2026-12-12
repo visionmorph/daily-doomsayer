@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-11T07:00:00.000Z",
+  "generatedAt": "2026-12-12T01:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-11",
@@ -17,11 +17,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-11",
           "firstObservedAt": "2026-12-11T07:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 51.23
         },
         {
@@ -31,11 +31,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-11",
           "firstObservedAt": "2026-12-11T07:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 49.66
         },
         {
@@ -59,11 +59,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-11",
           "firstObservedAt": "2026-12-11T07:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 49.17
         },
         {
@@ -73,11 +73,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.12,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-11",
           "firstObservedAt": "2026-12-11T07:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 49.12
         },
         {
@@ -87,11 +87,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Mashable AI",
           "image": "https://helios-i.mashable.com/imagery/articles/05T65KkeaB5rU4b08pUDUnP/hero-image.png",
           "peak": 49.01,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-11",
           "firstObservedAt": "2026-12-11T07:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 49.01
         },
         {
@@ -101,11 +101,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b18b5d2e4cdec1f3aeb752f/master/pass/The%20Malware%20Iran%20Used%20to%20Hack%20US%20Water%20Utilities%20Was%20Disruptive,%20Simple,%20and%20Likely%20AI-Coded_v2.jpg",
           "peak": 48.84,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-11",
           "firstObservedAt": "2026-12-11T07:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 48.84
         },
         {
@@ -115,11 +115,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 48.78,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-11",
           "firstObservedAt": "2026-12-11T07:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 48.78
         },
         {
@@ -15099,11 +15099,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 8,
+          "observations": 9,
           "daysTracked": 5,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 51.23
         },
         {
@@ -15127,11 +15127,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 4,
+          "observations": 5,
           "daysTracked": 3,
           "peakDate": "2026-12-09",
           "firstObservedAt": "2026-12-09T07:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 49.66
         },
         {
@@ -15169,11 +15169,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 4,
+          "observations": 5,
           "daysTracked": 3,
           "peakDate": "2026-12-09",
           "firstObservedAt": "2026-12-09T07:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 49.17
         },
         {
@@ -15183,11 +15183,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.12,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-11",
           "firstObservedAt": "2026-12-11T07:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 49.12
         },
         {
@@ -15225,11 +15225,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Mashable AI",
           "image": "https://helios-i.mashable.com/imagery/articles/05T65KkeaB5rU4b08pUDUnP/hero-image.png",
           "peak": 49.01,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 2,
           "peakDate": "2026-12-10",
           "firstObservedAt": "2026-12-10T14:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 49.01
         }
       ]
@@ -17449,11 +17449,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 20,
+          "observations": 21,
           "daysTracked": 11,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 51.23
         },
         {
@@ -17491,11 +17491,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 4,
+          "observations": 5,
           "daysTracked": 3,
           "peakDate": "2026-12-09",
           "firstObservedAt": "2026-12-09T07:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 49.66
         },
         {
@@ -17547,11 +17547,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 4,
+          "observations": 5,
           "daysTracked": 3,
           "peakDate": "2026-12-09",
           "firstObservedAt": "2026-12-09T07:00:00.000Z",
-          "lastObservedAt": "2026-12-11T07:00:00.000Z",
+          "lastObservedAt": "2026-12-12T01:00:00.000Z",
           "average": 49.17
         }
       ]
