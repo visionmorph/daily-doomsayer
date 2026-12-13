@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-13T06:00:00.000Z",
+  "generatedAt": "2026-12-13T22:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-13",
@@ -17,11 +17,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-13",
           "firstObservedAt": "2026-12-13T06:00:00.000Z",
-          "lastObservedAt": "2026-12-13T06:00:00.000Z",
+          "lastObservedAt": "2026-12-13T22:00:00.000Z",
           "average": 51.23
         },
         {
@@ -31,11 +31,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 50.33,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-13",
           "firstObservedAt": "2026-12-13T06:00:00.000Z",
-          "lastObservedAt": "2026-12-13T06:00:00.000Z",
+          "lastObservedAt": "2026-12-13T22:00:00.000Z",
           "average": 50.33
         },
         {
@@ -45,11 +45,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-13",
           "firstObservedAt": "2026-12-13T06:00:00.000Z",
-          "lastObservedAt": "2026-12-13T06:00:00.000Z",
+          "lastObservedAt": "2026-12-13T22:00:00.000Z",
           "average": 49.66
         },
         {
@@ -87,11 +87,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-13",
           "firstObservedAt": "2026-12-13T06:00:00.000Z",
-          "lastObservedAt": "2026-12-13T06:00:00.000Z",
+          "lastObservedAt": "2026-12-13T22:00:00.000Z",
           "average": 49.17
         },
         {
@@ -115,11 +115,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.12,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-13",
           "firstObservedAt": "2026-12-13T06:00:00.000Z",
-          "lastObservedAt": "2026-12-13T06:00:00.000Z",
+          "lastObservedAt": "2026-12-13T22:00:00.000Z",
           "average": 49.12
         },
         {
@@ -129,25 +129,25 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
           "peak": 49.01,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-13",
           "firstObservedAt": "2026-12-13T06:00:00.000Z",
-          "lastObservedAt": "2026-12-13T06:00:00.000Z",
+          "lastObservedAt": "2026-12-13T22:00:00.000Z",
           "average": 49.01
         },
         {
-          "storyId": "f5b08ac9846ee6d4ecad",
-          "title": "AI risks need checking before tech is deployed, not after | Letters",
-          "url": "https://www.theguardian.com/technology/2026/dec/11/ai-risks-need-checking-before-tech-is-deployed-not-after",
+          "storyId": "2c9b9f379fe36a68f49e",
+          "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
           "source": "The Guardian AI",
-          "image": "https://i.guim.co.uk/img/media/9f09bb3480eb04a259cf7a5aae63f3003ac0c515/690_0_4485_3588/master/4485.jpg?width=800&dpr=2&s=none&crop=none",
+          "image": "https://i.guim.co.uk/img/media/9f3c8916439dab776da1fa9b46d95e6591956c47/346_0_2886_2309/master/2886.jpg?width=800&dpr=2&s=none&crop=none",
           "peak": 48.84,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-13",
           "firstObservedAt": "2026-12-13T06:00:00.000Z",
-          "lastObservedAt": "2026-12-13T06:00:00.000Z",
+          "lastObservedAt": "2026-12-13T22:00:00.000Z",
           "average": 48.84
         }
       ]
@@ -15389,11 +15389,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 11,
+          "observations": 12,
           "daysTracked": 7,
           "peakDate": "2026-12-07",
           "firstObservedAt": "2026-12-07T09:00:00.000Z",
-          "lastObservedAt": "2026-12-13T06:00:00.000Z",
+          "lastObservedAt": "2026-12-13T22:00:00.000Z",
           "average": 51.23
         },
         {
@@ -15403,11 +15403,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 50.33,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-13",
           "firstObservedAt": "2026-12-13T06:00:00.000Z",
-          "lastObservedAt": "2026-12-13T06:00:00.000Z",
+          "lastObservedAt": "2026-12-13T22:00:00.000Z",
           "average": 50.33
         },
         {
@@ -15431,11 +15431,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 7,
+          "observations": 8,
           "daysTracked": 5,
           "peakDate": "2026-12-09",
           "firstObservedAt": "2026-12-09T07:00:00.000Z",
-          "lastObservedAt": "2026-12-13T06:00:00.000Z",
+          "lastObservedAt": "2026-12-13T22:00:00.000Z",
           "average": 49.66
         },
         {
@@ -15501,11 +15501,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 7,
+          "observations": 8,
           "daysTracked": 5,
           "peakDate": "2026-12-09",
           "firstObservedAt": "2026-12-09T07:00:00.000Z",
-          "lastObservedAt": "2026-12-13T06:00:00.000Z",
+          "lastObservedAt": "2026-12-13T22:00:00.000Z",
           "average": 49.17
         },
         {
@@ -17739,11 +17739,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 23,
+          "observations": 24,
           "daysTracked": 13,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-13T06:00:00.000Z",
+          "lastObservedAt": "2026-12-13T22:00:00.000Z",
           "average": 51.23
         },
         {
@@ -17753,11 +17753,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 50.33,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-13",
           "firstObservedAt": "2026-12-13T06:00:00.000Z",
-          "lastObservedAt": "2026-12-13T06:00:00.000Z",
+          "lastObservedAt": "2026-12-13T22:00:00.000Z",
           "average": 50.33
         },
         {
@@ -17795,11 +17795,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 7,
+          "observations": 8,
           "daysTracked": 5,
           "peakDate": "2026-12-09",
           "firstObservedAt": "2026-12-09T07:00:00.000Z",
-          "lastObservedAt": "2026-12-13T06:00:00.000Z",
+          "lastObservedAt": "2026-12-13T22:00:00.000Z",
           "average": 49.66
         },
         {
