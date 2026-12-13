@@ -456353,8 +456353,961 @@
           "vulnerability": 0
         }
       }
+    },
+    "19160af9e800082fcf8d": {
+      "storyId": "19160af9e800082fcf8d",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "source": "TechCrunch AI",
+      "published": "2026-12-13T21:51:05.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "92a8416e938c2342ac76ad34",
+      "bodyFingerprint": "08e483a5c8536498605772c2",
+      "bodyCharacterCount": 2341,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-13T22:54:05.131Z",
+      "assessment": {
+        "centralEvent": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Sign up for our waitlist Register Now Newsletters See More Subscribe for the industry’s biggest tech news Related AI Claude users’ biggest request is AI safety Anthony Ha 3 hours ago AI Google may have paused its work with data labeling sta",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 10,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "caef79540627ec14a874": {
+      "storyId": "caef79540627ec14a874",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "title": "Claude users’ biggest request is AI safety",
+      "source": "TechCrunch AI",
+      "published": "2026-12-13T19:33:17.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "085ff6b4a199dd0f347a85e4",
+      "bodyFingerprint": "7d237fb51739a42e918fbda5",
+      "bodyCharacterCount": 5881,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-13T22:54:05.138Z",
+      "assessment": {
+        "centralEvent": "Claude users’ biggest request is AI safety",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Sign up for our waitlist Register Now Most Popular AI agent Instinct rolls out its own app ahead of WhatsApp removal Ivan Mehta Nvidia has reduced CEO Jensen Huang’s salary to $1 Russell Brandom Google launches Gemini minis, cute assistants",
+            "matchedRule": "/\\b(?:major|widespread|severe)\\b.*\\b(?:outage|breach|disruption|harm|pollution|damage)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Among things people do want AI to change, respondents highlighted education and learning (29%), work and the economy (29%), and government and politics (27%). (Issues like education and work scored highly for both “change” and “don’t change",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 23,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.19,
+        "rawScore": 67.19,
+        "band": "ALARMING",
+        "requestedBand": "DIRE",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.29,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "Dire requires strongly confirmed severe harm and at least two aggravating conditions."
+        ],
+        "factors": {
+          "harm": 3,
+          "certainty": 4,
+          "reach": 2,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "40c34f997f8086740d97": {
+      "storyId": "40c34f997f8086740d97",
+      "url": "https://www.inc.com/kevin-haynes/corporate-giants-are-spending-more-than-ever-buying-startups-whats-driving-the-boom/91450903",
+      "title": "Corporate Giants Are Spending More Than Ever Buying Startups. What’s Driving the Boom?",
+      "source": "Inc. AI",
+      "published": "2026-12-13T18:57:02.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "e1a1d2e260c6c5fdeb22c1bc",
+      "bodyFingerprint": "81a8aba5035c247194fea888",
+      "bodyCharacterCount": 145,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-13T22:54:05.169Z",
+      "assessment": {
+        "centralEvent": "Corporate Giants Are Spending More Than Ever Buying Startups. What’s Driving the Boom?",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "be0d035cc46cc8586382": {
+      "storyId": "be0d035cc46cc8586382",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "source": "TechCrunch AI",
+      "published": "2026-12-13T16:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "fe97001d49b0567f85c0c9e7",
+      "bodyFingerprint": "f448df0837c559b6d9347701",
+      "bodyCharacterCount": 7895,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-13T22:54:05.201Z",
+      "assessment": {
+        "centralEvent": "There’s more to the AI viking slop that’s circulating the internet",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "It’s misinformation masquerading as educational content, making viewers feel as though they’ve learned something when the video they’re watching has little basis in fact. (Similar instincts seem to animate Elon Musk’s efforts to use his cha",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 43,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "558baadd3fc61405a80c": {
+      "storyId": "558baadd3fc61405a80c",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/13/jason-white-irresistible-lure-ai-cartoon",
+      "title": "Jason White on the irresistible lure of AI – cartoon",
+      "source": "The Guardian AI",
+      "published": "2026-12-13T18:20:47.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "8711056aa35dd005c9288bd3",
+      "bodyFingerprint": "25efd3e6cb3283c38062bebc",
+      "bodyCharacterCount": 333,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-13T22:54:05.215Z",
+      "assessment": {
+        "centralEvent": "Jason White on the irresistible lure of AI – cartoon",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 2,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "eec15313a4e933407f0a": {
+      "storyId": "eec15313a4e933407f0a",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/13/how-to-mitigate-the-impact-of-datacentres",
+      "title": "How to mitigate the impact of datacentres | Letters",
+      "source": "The Guardian AI",
+      "published": "2026-12-13T17:56:30.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "84f9581fc6ec509405a44b18",
+      "bodyFingerprint": "e402b5d844aa2c72fb8bb633",
+      "bodyCharacterCount": 2468,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-13T22:54:05.219Z",
+      "assessment": {
+        "centralEvent": "How to mitigate the impact of datacentres | Letters",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 24,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4042b0301899823b6755": {
+      "storyId": "4042b0301899823b6755",
+      "url": "https://www.inc.com/ryan-vanni/ai-holiday-shopping-dtc-brands-win-holiday-season/91449539",
+      "title": "AI Is Changing How Shoppers Search—Not Where They Buy. Here’s How DTC Brands Win This Holiday Season",
+      "source": "Inc. AI",
+      "published": "2026-12-13T14:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "e9458b91995cce4731717a8b",
+      "bodyFingerprint": "c722f96b734306aeaf70604b",
+      "bodyCharacterCount": 190,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-13T22:54:05.234Z",
+      "assessment": {
+        "centralEvent": "AI Is Changing How Shoppers Search—Not Where They Buy. Here’s How DTC Brands Win This Holiday Season",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "3651c963154d2b1618d8": {
+      "storyId": "3651c963154d2b1618d8",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "source": "TechCrunch AI",
+      "published": "2026-12-13T15:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "10e120e99f58a7a4b34760dc",
+      "bodyFingerprint": "872713868167b02089fdb6dc",
+      "bodyCharacterCount": 2114,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-13T22:54:05.250Z",
+      "assessment": {
+        "centralEvent": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Sign up for our waitlist Register Now Newsletters See More Subscribe for the industry’s biggest tech news Related AI Claude users’ biggest request is AI safety Anthony Ha 3 hours ago AI Google may have paused its work with data labeling sta",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 10,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "c2ffa42effd0bbe44146": {
+      "storyId": "c2ffa42effd0bbe44146",
+      "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+      "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+      "source": "The Guardian AI",
+      "published": "2026-12-13T15:00:07.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "8b6d9a06b68781197485b1e9",
+      "bodyFingerprint": "cdef51aa2cf2f302c1e4b762",
+      "bodyCharacterCount": 5210,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-13T22:54:05.256Z",
+      "assessment": {
+        "centralEvent": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned 8-hr hike stretched into a two-day saga without adequate food or water.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 32,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "e6a4abfab62740a5c2e6": {
+      "storyId": "e6a4abfab62740a5c2e6",
+      "url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
+      "title": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
+      "source": "The Guardian AI",
+      "published": "2026-12-13T13:00:06.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "1287db319b39e424f2df6b5e",
+      "bodyFingerprint": "5bac8f790021b422c2713e83",
+      "bodyCharacterCount": 9451,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-13T22:54:05.271Z",
+      "assessment": {
+        "centralEvent": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“This might seem small, but I do think that is one of these underlying currents that feeds into the most harmful assumptions and interpretations about the Vikings.” This is not an eye-rollingly woke concern.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Racking up millions of views, the schmaltzy One Day, Little Viking recreates Norse stereotypes in order to celebrate a ‘hypermasculine’ white identity Susan Sontag once wrote that “real art has the capacity to make us nervous.” By that defi",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 65,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.2,
+        "rawScore": 26.2,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "639e2c43a01dace37917": {
+      "storyId": "639e2c43a01dace37917",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+      "title": "Time itself may have a tiny flaw that no clock can escape",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-13T13:13:20.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "da1ab4ed2cd13fa55b90ffa3",
+      "bodyFingerprint": "1ea26871c33a4f9696bb44b9",
+      "bodyCharacterCount": 13284,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-13T22:54:05.468Z",
+      "assessment": {
+        "centralEvent": "Time itself may have a tiny flaw that no clock can escape",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "title",
+            "excerpt": "Time itself may have a tiny flaw that no clock can escape",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "When a quantum system is measured, its multiple possible states give way to a single observed outcome.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Credit: Shutterstock Time itself may contain a tiny but fundamental uncertainty, according to an international team of physicists investigating one of the deepest mysteries of quantum mechanics.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 2,
+            "source": "body",
+            "excerpt": "They touch on one of the biggest unresolved challenges in modern physics: reconciling quantum mechanics with gravity.",
+            "matchedRule": "/\\b(?:partially contained|still developing|unresolved|ongoing investigation|remains active)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "A particle, for example, can occupy a superposition of different locations rather than having a single, definite position.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 86,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.95,
+        "rawScore": 28.95,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.45,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 2,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "a2aa58c24f58995463a1": {
+      "storyId": "a2aa58c24f58995463a1",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+      "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-13T12:28:40.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2d075e5aa2341282f9d4e5d7",
+      "bodyFingerprint": "a4dd9e5e775e3d23c30718ce",
+      "bodyCharacterCount": 12881,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-13T22:54:05.474Z",
+      "assessment": {
+        "centralEvent": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "12, 2026  NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black ...",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 73,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ee1693b31c6da12df840": {
+      "storyId": "ee1693b31c6da12df840",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "source": "WIRED AI",
+      "published": "2026-12-13T11:30:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "96418fc01121ef225d5d3422",
+      "bodyFingerprint": "17b962f7739cf167ac88dc9a",
+      "bodyCharacterCount": 7588,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-13T22:54:05.492Z",
+      "assessment": {
+        "centralEvent": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Easy Edit My experiments with Nano Banana 3 were more lighthearted than the day-to-day tasks a corporate creative may encounter.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 63,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "0f8216277ac6c895dc7e": {
+      "storyId": "0f8216277ac6c895dc7e",
+      "url": "https://mashable.com/tech/dec-13-chatplayground-ai-unlimited-plan-lifetime-subscriptions",
+      "title": "Get ChatGPT, Claude, and Gemini for life in one place for just $60 — today only",
+      "source": "Mashable AI",
+      "published": "2026-12-13T09:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "ee6aeadbed6fb011d7dbc575",
+      "bodyFingerprint": "9c64a17302cafdf390ca5990",
+      "bodyCharacterCount": 2595,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-13T22:54:05.582Z",
+      "assessment": {
+        "centralEvent": "Get ChatGPT, Claude, and Gemini for life in one place for just $60 — today only",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Up to 2 messages/day.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 33,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9354f858c772fa20e90f": {
+      "storyId": "9354f858c772fa20e90f",
+      "url": "https://techpolicy.press/turf-wars-await-senate-democrats-proposed-joint-committee-on-ai",
+      "title": "Turf Wars Await Senate Democrats' Proposed Joint Committee on AI",
+      "source": "Tech Policy Press AI",
+      "published": "2026-12-13T16:46:41.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "c07e5a3364cf08a9cb057907",
+      "bodyFingerprint": "0f2a5e54db93f994911ec7fb",
+      "bodyCharacterCount": 13408,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-13T22:54:05.659Z",
+      "assessment": {
+        "centralEvent": "Turf Wars Await Senate Democrats' Proposed Joint Committee on AI",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Researchers probe propaganda and government pressure on chatbots Leading chatbots’ answers align with Kremlin narratives “less than 10% of the time,” find Princeton’s Kevin T.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "After the International Court of Justice found that Myanmar committed genocide against the Rohingya, Alia Al Ghussain of Amnesty International writes that the ruling strengthens the case for Meta to provide reparations .",
+            "matchedRule": "/\\b(?:investigation|researchers?|officials?|court|regulator)\\b.*\\b(?:found|concluded|reported|ruled)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "On this side of the pond, contributors focused on the last machinations of the 119th Congress, including reactions to the Nvidia hearings and the ongoing fight over FISA: Nvidia’s Jensen Huang is a regular at the White House and has met Chi",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "“The now-rote nature of the tactic, however, makes it easier to call out before its next use,” he writes, urging editors to keep the focus on the deaths tied to USAID’s shutdown.",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Gastón Wahnish of Derechos Digitales writes that the deal raises unresolved privacy, transparency and neutrality concerns, and calls for “full transparency” and independent oversight.",
+            "matchedRule": "/\\b(?:partially contained|still developing|unresolved|ongoing investigation|remains active)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 75,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 30.27,
+        "rawScore": 30.27,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.57,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 2,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-13T06:52:44.623Z"
+  "updatedAt": "2026-12-13T22:54:05.659Z"
 }
