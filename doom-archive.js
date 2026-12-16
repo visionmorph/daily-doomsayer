@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-15T08:00:00.000Z",
+  "generatedAt": "2026-12-16T04:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-15",
@@ -17,11 +17,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-15",
           "firstObservedAt": "2026-12-15T08:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 51.23
         },
         {
@@ -31,11 +31,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 50.33,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-15",
           "firstObservedAt": "2026-12-15T08:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 50.33
         },
         {
@@ -45,12 +45,26 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-15",
           "firstObservedAt": "2026-12-15T08:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 49.66
+        },
+        {
+          "storyId": "3f89736b13e4ef1101fb",
+          "title": "Diamonds aren’t forever at eight times the speed of sound",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+          "source": "ScienceDaily Technology",
+          "image": "",
+          "peak": 49.45,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-15",
+          "firstObservedAt": "2026-12-16T04:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
+          "average": 49.45
         },
         {
           "storyId": "4adb64342a587c8fe378",
@@ -59,11 +73,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-15",
           "firstObservedAt": "2026-12-15T08:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 49.17
         },
         {
@@ -73,12 +87,26 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
           "peak": 49.01,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-15",
           "firstObservedAt": "2026-12-15T08:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 49.01
+        },
+        {
+          "storyId": "a5d2413de4f4855e5ac7",
+          "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+          "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+          "source": "Ars Technica AI",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
+          "peak": 48.9,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-15",
+          "firstObservedAt": "2026-12-16T04:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
+          "average": 48.9
         },
         {
           "storyId": "f19690e9cc765b44bb08",
@@ -87,11 +115,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 48.78,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-15",
           "firstObservedAt": "2026-12-15T08:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 48.78
         },
         {
@@ -121,34 +149,6 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "firstObservedAt": "2026-12-15T08:00:00.000Z",
           "lastObservedAt": "2026-12-15T08:00:00.000Z",
           "average": 48.51
-        },
-        {
-          "storyId": "a8d6cfaec298d66393e8",
-          "title": "The Department of Justice Is Using AI Detector Pangram Against Defense Attorneys",
-          "url": "https://www.404media.co/the-department-of-justice-is-using-ai-detector-pangram-against-defense-attorneys/",
-          "source": "404 Media AI",
-          "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/CleanShot-2026-11-17-at-7.11.44-AM@2x.png",
-          "peak": 48.29,
-          "observations": 1,
-          "daysTracked": 1,
-          "peakDate": "2026-12-15",
-          "firstObservedAt": "2026-12-15T08:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
-          "average": 48.29
-        },
-        {
-          "storyId": "7f3cf867d5ac4edca650",
-          "title": "How foreign AI romance apps are reshaping youth intimacy in Africa",
-          "url": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-          "source": "Rest of World AI",
-          "image": "https://fastly.restofworld.org/uploads/2026/11/Africa-AI-Companions-2.jpg?width=380&dpr=2&crop=16:9",
-          "peak": 48.18,
-          "observations": 1,
-          "daysTracked": 1,
-          "peakDate": "2026-12-15",
-          "firstObservedAt": "2026-12-15T08:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
-          "average": 48.18
         }
       ]
     },
@@ -15679,11 +15679,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 2,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 51.23
         },
         {
@@ -15693,11 +15693,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 50.33,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 2,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 50.33
         },
         {
@@ -15707,12 +15707,26 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 2,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 49.66
+        },
+        {
+          "storyId": "3f89736b13e4ef1101fb",
+          "title": "Diamonds aren’t forever at eight times the speed of sound",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+          "source": "ScienceDaily Technology",
+          "image": "",
+          "peak": 49.45,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-15",
+          "firstObservedAt": "2026-12-16T04:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
+          "average": 49.45
         },
         {
           "storyId": "4adb64342a587c8fe378",
@@ -15721,11 +15735,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 2,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 49.17
         },
         {
@@ -15749,12 +15763,26 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
           "peak": 49.01,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 2,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 49.01
+        },
+        {
+          "storyId": "a5d2413de4f4855e5ac7",
+          "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+          "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+          "source": "Ars Technica AI",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
+          "peak": 48.9,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-15",
+          "firstObservedAt": "2026-12-16T04:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
+          "average": 48.9
         },
         {
           "storyId": "f79f67223aa6c7ab80a9",
@@ -15777,40 +15805,12 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 48.78,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 2,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 48.78
-        },
-        {
-          "storyId": "7be779001435b971437d",
-          "title": "‘There’s a lot of fear’: inside the AI shake-up of computer-science education",
-          "url": "https://www.nature.com/articles/d41586-026-03956-6",
-          "source": "Nature AI News & Comment",
-          "image": "",
-          "peak": 48.51,
-          "observations": 2,
-          "daysTracked": 2,
-          "peakDate": "2026-12-14",
-          "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
-          "average": 48.51
-        },
-        {
-          "storyId": "145f5dd3b2f3ae577dae",
-          "title": "OpenAI’s new water and power numbers are missing the big picture",
-          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-          "source": "The Verge AI",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "peak": 48.51,
-          "observations": 2,
-          "daysTracked": 2,
-          "peakDate": "2026-12-14",
-          "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
-          "average": 48.51
         }
       ]
     },
@@ -18174,11 +18174,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 26,
+          "observations": 27,
           "daysTracked": 15,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 51.23
         },
         {
@@ -18188,11 +18188,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 50.33,
-          "observations": 4,
+          "observations": 5,
           "daysTracked": 3,
           "peakDate": "2026-12-13",
           "firstObservedAt": "2026-12-13T06:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 50.33
         },
         {
@@ -18230,11 +18230,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 10,
+          "observations": 11,
           "daysTracked": 7,
           "peakDate": "2026-12-09",
           "firstObservedAt": "2026-12-09T07:00:00.000Z",
-          "lastObservedAt": "2026-12-15T08:00:00.000Z",
+          "lastObservedAt": "2026-12-16T04:00:00.000Z",
           "average": 49.66
         },
         {
