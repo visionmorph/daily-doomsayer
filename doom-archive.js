@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-17T10:00:00.000Z",
+  "generatedAt": "2026-12-17T16:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-17",
@@ -17,11 +17,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 51.23
         },
         {
@@ -31,11 +31,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "TechCrunch AI",
           "image": "",
           "peak": 51.15,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 51.15
         },
         {
@@ -59,11 +59,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 49.66
         },
         {
@@ -73,11 +73,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.45,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 49.45
         },
         {
@@ -87,11 +87,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 49.17
         },
         {
@@ -101,11 +101,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Ars Technica AI",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
           "peak": 48.9,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 48.9
         },
         {
@@ -129,11 +129,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "TechCrunch AI",
           "image": "",
           "peak": 48.51,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 48.51
         },
         {
@@ -15969,11 +15969,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 7,
+          "observations": 8,
           "daysTracked": 4,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 51.23
         },
         {
@@ -15983,11 +15983,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "TechCrunch AI",
           "image": "",
           "peak": 51.15,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 2,
           "peakDate": "2026-12-16",
           "firstObservedAt": "2026-12-17T03:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 51.15
         },
         {
@@ -16011,11 +16011,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 7,
+          "observations": 8,
           "daysTracked": 4,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 49.66
         },
         {
@@ -16025,11 +16025,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.45,
-          "observations": 5,
+          "observations": 6,
           "daysTracked": 3,
           "peakDate": "2026-12-15",
           "firstObservedAt": "2026-12-16T04:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 49.45
         },
         {
@@ -16039,11 +16039,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 7,
+          "observations": 8,
           "daysTracked": 4,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 49.17
         },
         {
@@ -16081,11 +16081,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Ars Technica AI",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
           "peak": 48.9,
-          "observations": 5,
+          "observations": 6,
           "daysTracked": 3,
           "peakDate": "2026-12-15",
           "firstObservedAt": "2026-12-16T04:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 48.9
         },
         {
@@ -18464,11 +18464,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 31,
+          "observations": 32,
           "daysTracked": 17,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 51.23
         },
         {
@@ -18478,11 +18478,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "TechCrunch AI",
           "image": "",
           "peak": 51.15,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 2,
           "peakDate": "2026-12-16",
           "firstObservedAt": "2026-12-17T03:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 51.15
         },
         {
@@ -18534,11 +18534,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 15,
+          "observations": 16,
           "daysTracked": 9,
           "peakDate": "2026-12-09",
           "firstObservedAt": "2026-12-09T07:00:00.000Z",
-          "lastObservedAt": "2026-12-17T10:00:00.000Z",
+          "lastObservedAt": "2026-12-17T16:00:00.000Z",
           "average": 49.66
         },
         {
