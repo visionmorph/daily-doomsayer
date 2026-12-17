@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-16T23:00:00.000Z",
+  "generatedAt": "2026-12-17T03:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-16",
@@ -17,12 +17,26 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-16",
           "firstObservedAt": "2026-12-16T16:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 51.23
+        },
+        {
+          "storyId": "b6735b37ee230163dcf3",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "source": "TechCrunch AI",
+          "image": "",
+          "peak": 51.15,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-16",
+          "firstObservedAt": "2026-12-17T03:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
+          "average": 51.15
         },
         {
           "storyId": "49fcb1c0adb88d4087f1",
@@ -31,11 +45,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 50.33,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-16",
           "firstObservedAt": "2026-12-16T16:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 50.33
         },
         {
@@ -45,11 +59,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-16",
           "firstObservedAt": "2026-12-16T16:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 49.66
         },
         {
@@ -59,11 +73,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.45,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-16",
           "firstObservedAt": "2026-12-16T16:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 49.45
         },
         {
@@ -73,11 +87,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-16",
           "firstObservedAt": "2026-12-16T16:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 49.17
         },
         {
@@ -87,11 +101,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
           "peak": 49.01,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-16",
           "firstObservedAt": "2026-12-16T16:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 49.01
         },
         {
@@ -101,11 +115,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Ars Technica AI",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
           "peak": 48.9,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-16",
           "firstObservedAt": "2026-12-16T16:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 48.9
         },
         {
@@ -129,26 +143,12 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 48.78,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-16",
           "firstObservedAt": "2026-12-16T16:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 48.78
-        },
-        {
-          "storyId": "a80b8e1eeaae98ce4d99",
-          "title": "Should Governments Use AI to Listen More and Engage People Less?",
-          "url": "https://techpolicy.press/should-governments-use-ai-to-listen-more-and-engage-people-less",
-          "source": "Tech Policy Press AI",
-          "image": "",
-          "peak": 48.45,
-          "observations": 2,
-          "daysTracked": 1,
-          "peakDate": "2026-12-16",
-          "firstObservedAt": "2026-12-16T16:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
-          "average": 48.45
         }
       ]
     },
@@ -15824,12 +15824,26 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 5,
+          "observations": 6,
           "daysTracked": 3,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 51.23
+        },
+        {
+          "storyId": "b6735b37ee230163dcf3",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "source": "TechCrunch AI",
+          "image": "",
+          "peak": 51.15,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-16",
+          "firstObservedAt": "2026-12-17T03:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
+          "average": 51.15
         },
         {
           "storyId": "49fcb1c0adb88d4087f1",
@@ -15838,11 +15852,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 50.33,
-          "observations": 5,
+          "observations": 6,
           "daysTracked": 3,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 50.33
         },
         {
@@ -15852,11 +15866,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 5,
+          "observations": 6,
           "daysTracked": 3,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 49.66
         },
         {
@@ -15866,11 +15880,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.45,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 2,
           "peakDate": "2026-12-15",
           "firstObservedAt": "2026-12-16T04:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 49.45
         },
         {
@@ -15880,11 +15894,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 5,
+          "observations": 6,
           "daysTracked": 3,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 49.17
         },
         {
@@ -15908,11 +15922,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
           "peak": 49.01,
-          "observations": 5,
+          "observations": 6,
           "daysTracked": 3,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 49.01
         },
         {
@@ -15922,11 +15936,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Ars Technica AI",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
           "peak": 48.9,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 2,
           "peakDate": "2026-12-15",
           "firstObservedAt": "2026-12-16T04:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 48.9
         },
         {
@@ -15941,20 +15955,6 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
           "lastObservedAt": "2026-12-14T10:00:00.000Z",
-          "average": 48.84
-        },
-        {
-          "storyId": "30311b347e62b076f39f",
-          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-          "source": "TechCrunch AI",
-          "image": "",
-          "peak": 48.84,
-          "observations": 1,
-          "daysTracked": 1,
-          "peakDate": "2026-12-16",
-          "firstObservedAt": "2026-12-16T16:00:00.000Z",
-          "lastObservedAt": "2026-12-16T16:00:00.000Z",
           "average": 48.84
         }
       ]
@@ -18319,12 +18319,26 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 29,
+          "observations": 30,
           "daysTracked": 16,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 51.23
+        },
+        {
+          "storyId": "b6735b37ee230163dcf3",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "source": "TechCrunch AI",
+          "image": "",
+          "peak": 51.15,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-16",
+          "firstObservedAt": "2026-12-17T03:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
+          "average": 51.15
         },
         {
           "storyId": "49fcb1c0adb88d4087f1",
@@ -18333,11 +18347,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 50.33,
-          "observations": 7,
+          "observations": 8,
           "daysTracked": 4,
           "peakDate": "2026-12-13",
           "firstObservedAt": "2026-12-13T06:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 50.33
         },
         {
@@ -18375,11 +18389,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 13,
+          "observations": 14,
           "daysTracked": 8,
           "peakDate": "2026-12-09",
           "firstObservedAt": "2026-12-09T07:00:00.000Z",
-          "lastObservedAt": "2026-12-16T23:00:00.000Z",
+          "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 49.66
         },
         {
@@ -18409,20 +18423,6 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "firstObservedAt": "2026-12-12T16:00:00.000Z",
           "lastObservedAt": "2026-12-13T06:00:00.000Z",
           "average": 49.61
-        },
-        {
-          "storyId": "9469fee28cf0eda7c7a9",
-          "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
-          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
-          "source": "The Guardian AI",
-          "image": "https://i.guim.co.uk/img/media/766a38635d87607e2422280cd629ca23150f1752/4_327_1871_1496/master/1871.jpg?width=800&dpr=2&s=none&crop=none",
-          "peak": 49.5,
-          "observations": 4,
-          "daysTracked": 2,
-          "peakDate": "2026-12-05",
-          "firstObservedAt": "2026-12-06T01:00:00.000Z",
-          "lastObservedAt": "2026-12-07T00:00:00.000Z",
-          "average": 49.5
         }
       ]
     },
