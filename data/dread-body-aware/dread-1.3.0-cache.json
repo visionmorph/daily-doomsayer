@@ -470191,8 +470191,202 @@
           "vulnerability": 0
         }
       }
+    },
+    "c414574a156a19413572": {
+      "storyId": "c414574a156a19413572",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T01:09:22.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "62f239690affd6c5ff8ade02",
+      "bodyFingerprint": "51c6cda1aa74bfa8e0d58d8a",
+      "bodyCharacterCount": 3785,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-17T03:17:37.179Z",
+      "assessment": {
+        "centralEvent": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "As you might expect, Meta’s models allow users to create videos and pictures via prompt from inside their Muse app.",
+            "matchedRule": "/\\b(?:proposal|proposed|planned|considering|expects?|predicts?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 26,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8518ed88916f0a01ca12": {
+      "storyId": "8518ed88916f0a01ca12",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T00:21:58.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "86e3dabab46d1dfe1aa68851",
+      "bodyFingerprint": "abc9cb36994aa8d9426e5e77",
+      "bodyCharacterCount": 10606,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-17T03:17:37.195Z",
+      "assessment": {
+        "centralEvent": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "According to Mrinank Sharma, a former Anthropic researcher who left earlier this year, Anthropic revised its safety policy a little more than a week before the launch of Opus 4, removing sophisticated insiders, including those compromised b",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "The statements were filed Wednesday as part of a lawsuit from four state attorneys general who are suing AI firms to halt the development of frontier AI until the safety of their models can be independently verified by safety experts.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Anthropic allegedly decided to launch despite unresolved questions about the model’s safeguards.",
+            "matchedRule": "/\\b(?:partially contained|still developing|unresolved|ongoing investigation|remains active)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 2,
+            "source": "body",
+            "excerpt": "OpenAI announced agreements with four independent safety evaluation organizations in November.",
+            "matchedRule": "/\\b(?:multiple|several|two|three|four|five)\\b.*\\b(?:incidents?|attacks?|breaches?|cases?|organizations?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 57,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.3,
+        "rawScore": 47.3,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.3,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 2,
+          "recurrence": 2,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b57b2ca71fddff5e7115": {
+      "storyId": "b57b2ca71fddff5e7115",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_campaign=rss&at_medium=RSS",
+      "title": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+      "source": "BBC News AI",
+      "published": "2026-12-17T02:58:08.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "0e75dc6cc3a271a831df6c88",
+      "bodyFingerprint": "35c3730ef776d37a85543278",
+      "bodyCharacterCount": 2028,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-17T03:17:37.205Z",
+      "assessment": {
+        "centralEvent": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 11,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-16T23:05:45.476Z"
+  "updatedAt": "2026-12-17T03:17:37.205Z"
 }
