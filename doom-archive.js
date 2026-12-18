@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-17T21:00:00.000Z",
+  "generatedAt": "2026-12-18T00:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-17",
@@ -17,11 +17,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
           "peak": 51.65,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T21:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
           "average": 51.65
         },
         {
@@ -31,11 +31,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
           "average": 51.23
         },
         {
@@ -73,11 +73,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
           "average": 49.66
         },
         {
@@ -87,12 +87,26 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.45,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
           "average": 49.45
+        },
+        {
+          "storyId": "ae6aba076ca20e530a14",
+          "title": "AI Company Audits Under Illinois Law Could Raise the Bar for the Industry",
+          "url": "https://www.lawfaremedia.org/article/ai-company-audits-under-illinois-law-could-raise-the-bar-for-the-industry",
+          "source": "Lawfare AI",
+          "image": "",
+          "peak": 49.34,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-17",
+          "firstObservedAt": "2026-12-18T00:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
+          "average": 49.34
         },
         {
           "storyId": "4adb64342a587c8fe378",
@@ -101,11 +115,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
           "average": 49.17
         },
         {
@@ -115,11 +129,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Ars Technica AI",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
           "peak": 48.9,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
           "average": 48.9
         },
         {
@@ -135,20 +149,6 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "firstObservedAt": "2026-12-17T10:00:00.000Z",
           "lastObservedAt": "2026-12-17T10:00:00.000Z",
           "average": 48.78
-        },
-        {
-          "storyId": "c64ced234a59e0dc8234",
-          "title": "State AGs say they don’t need new laws to rein in frontier AI",
-          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-          "source": "TechCrunch AI",
-          "image": "",
-          "peak": 48.51,
-          "observations": 2,
-          "daysTracked": 1,
-          "peakDate": "2026-12-17",
-          "firstObservedAt": "2026-12-17T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T16:00:00.000Z",
-          "average": 48.51
         }
       ]
     },
@@ -15969,11 +15969,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
           "peak": 51.65,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T21:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
           "average": 51.65
         },
         {
@@ -15983,11 +15983,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 9,
+          "observations": 10,
           "daysTracked": 4,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
           "average": 51.23
         },
         {
@@ -16025,11 +16025,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 9,
+          "observations": 10,
           "daysTracked": 4,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
           "average": 49.66
         },
         {
@@ -16039,12 +16039,26 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.45,
-          "observations": 7,
+          "observations": 8,
           "daysTracked": 3,
           "peakDate": "2026-12-15",
           "firstObservedAt": "2026-12-16T04:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
           "average": 49.45
+        },
+        {
+          "storyId": "ae6aba076ca20e530a14",
+          "title": "AI Company Audits Under Illinois Law Could Raise the Bar for the Industry",
+          "url": "https://www.lawfaremedia.org/article/ai-company-audits-under-illinois-law-could-raise-the-bar-for-the-industry",
+          "source": "Lawfare AI",
+          "image": "",
+          "peak": 49.34,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-17",
+          "firstObservedAt": "2026-12-18T00:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
+          "average": 49.34
         },
         {
           "storyId": "4adb64342a587c8fe378",
@@ -16053,11 +16067,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 9,
+          "observations": 10,
           "daysTracked": 4,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
           "average": 49.17
         },
         {
@@ -16087,20 +16101,6 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
           "lastObservedAt": "2026-12-17T03:00:00.000Z",
           "average": 49.01
-        },
-        {
-          "storyId": "a5d2413de4f4855e5ac7",
-          "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-          "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-          "source": "Ars Technica AI",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
-          "peak": 48.9,
-          "observations": 7,
-          "daysTracked": 3,
-          "peakDate": "2026-12-15",
-          "firstObservedAt": "2026-12-16T04:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
-          "average": 48.9
         }
       ]
     },
@@ -18464,11 +18464,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
           "peak": 51.65,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T21:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
           "average": 51.65
         },
         {
@@ -18478,11 +18478,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 33,
+          "observations": 34,
           "daysTracked": 17,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
           "average": 51.23
         },
         {
@@ -18548,11 +18548,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 17,
+          "observations": 18,
           "daysTracked": 9,
           "peakDate": "2026-12-09",
           "firstObservedAt": "2026-12-09T07:00:00.000Z",
-          "lastObservedAt": "2026-12-17T21:00:00.000Z",
+          "lastObservedAt": "2026-12-18T00:00:00.000Z",
           "average": 49.66
         },
         {
