@@ -476054,8 +476054,905 @@
           "vulnerability": 0
         }
       }
+    },
+    "e5289e3843955dea2389": {
+      "storyId": "e5289e3843955dea2389",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "source": "Ars Technica AI",
+      "published": "2026-12-18T17:59:32.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4623a2185a7e8f525709dc75",
+      "bodyFingerprint": "dd1373a7c0a8835cf0dc8025",
+      "bodyCharacterCount": 6832,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T18:58:26.698Z",
+      "assessment": {
+        "centralEvent": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The Greyshark autonomous underwater vehicle , designed for stealthy surveillance missions, was developed by Euroatlas, a Bremen-based defense technology company in Germany, in partnership with the Berlin-based company EvoLogics .",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The covert communications technology relies on a sweep-spread carrier modulation technique that “mimics the physics of dolphin communication to ensure stable communications in challenging conditions,” according to EvoLogics, the technology’",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Sea mines and geopolitical competition Euroatlas built the mine countermeasure capabilities into Greyshark because potential customers were watching the global economic impacts unfold from Iran’s mining of the Strait of Hormuz shipping lane",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 43,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.08,
+        "rawScore": 47.08,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.28,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ea3d44c4ae769158d388": {
+      "storyId": "ea3d44c4ae769158d388",
+      "url": "https://www.inc.com/aaron-mok/should-you-treat-your-chatbot-like-a-friendly-dog-dario-amodei-thinks-so/91457807",
+      "title": "Should You Treat Your Chatbot Like a ‘Friendly Dog’? Dario Amodei Thinks So",
+      "source": "Inc. AI",
+      "published": "2026-12-18T18:32:04.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "c17968ab065a6af89aec88d9",
+      "bodyFingerprint": "b80e32376427e62f33185a06",
+      "bodyCharacterCount": 87,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-18T18:58:26.704Z",
+      "assessment": {
+        "centralEvent": "Should You Treat Your Chatbot Like a ‘Friendly Dog’? Dario Amodei Thinks So",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "90732c7d18e0c6a65a97": {
+      "storyId": "90732c7d18e0c6a65a97",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "source": "Ars Technica AI",
+      "published": "2026-12-18T17:00:22.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "23e31fe3b8514eadd2927d9a",
+      "bodyFingerprint": "6c965f5221d3129868e300bc",
+      "bodyCharacterCount": 7754,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T18:58:26.711Z",
+      "assessment": {
+        "centralEvent": "Anthropic wants to solve biology. It needs scientists’ help.",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The recent deluge of AI-generated math claims has incited a mix of awe and backlash from the field and plunged mathematicians into an existential crisis.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "The conjectures need to be confirmed by actual lab experiments, though, and Anthropic is offering grants to researchers with relevant research to design and conduct them.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 56,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.65,
+        "rawScore": 25.65,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6dbaaf2820c5bc2b81d7": {
+      "storyId": "6dbaaf2820c5bc2b81d7",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "source": "Ars Technica AI",
+      "published": "2026-12-18T16:33:45.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "fc0eeb030f290efe7a50dfb4",
+      "bodyFingerprint": "25de73a0fd109a1c294dc308",
+      "bodyCharacterCount": 4079,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T18:58:26.734Z",
+      "assessment": {
+        "centralEvent": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "According to Google, Gemini Helium scores 55 in the Artificial Analysis Intelligence Index, a five-point jump from Hydrogen.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 38,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "a82f6adcdfcab1a9b9b4": {
+      "storyId": "a82f6adcdfcab1a9b9b4",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/christmas-never-as-starry-as-advertised",
+      "title": "Christmas: never as starry as advertised | Brief letters",
+      "source": "The Guardian AI",
+      "published": "2026-12-18T17:34:25.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f4fd60803606d7a9616832a1",
+      "bodyFingerprint": "acb4bc954ad21b0ca737d313",
+      "bodyCharacterCount": 1873,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T18:58:26.750Z",
+      "assessment": {
+        "centralEvent": "Christmas: never as starry as advertised | Brief letters",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "Seasonal advertising | Labour and growth | Towns and bands | A good education Christmas attractions that don’t match their billing may seem modern (‘Best part was leaving’: AI-hyped Christmas winter wonderland leaves families cold, 16 Decem",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 17,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "74bd76d907156f1c5245": {
+      "storyId": "74bd76d907156f1c5245",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "source": "MIT News AI",
+      "published": "2026-12-18T16:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "73206bdb5481d8466944867e",
+      "bodyFingerprint": "41abfdc544abd59d34d5f41f",
+      "bodyCharacterCount": 9936,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T18:58:26.773Z",
+      "assessment": {
+        "centralEvent": "Concerto Biosciences is tapping into the power of microbial communities",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Credits : Credit: Courtesy of Concerto Biosciences Previous image Next image To study the function of microbes, scientists often isolate them in a lab and see how they behave under different conditions.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 58,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "cf874ccf2c43757515fe": {
+      "storyId": "cf874ccf2c43757515fe",
+      "url": "https://www.inc.com/ray-fernandez/employees-ai-agents-it-department-security-risk/91457561",
+      "title": "Your Employees Can Launch Powerful Agents Without IT Knowing. That’s a Bigger Risk Than You Think",
+      "source": "Inc. AI",
+      "published": "2026-12-18T15:56:51.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "0fe451d8d277fd5fcca3b5df",
+      "bodyFingerprint": "8b7ec779c98235731ce65fa6",
+      "bodyCharacterCount": 62,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-18T18:58:26.809Z",
+      "assessment": {
+        "centralEvent": "Your Employees Can Launch Powerful Agents Without IT Knowing. That’s a Bigger Risk Than You Think",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "title",
+            "excerpt": "That’s a Bigger Risk Than You Think",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 24,
+        "rawScore": 24,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6e12ba497a8fa94853c6": {
+      "storyId": "6e12ba497a8fa94853c6",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "source": "WIRED AI",
+      "published": "2026-12-18T16:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b5dcd6da2c0fbe60de8b6c92",
+      "bodyFingerprint": "49e3967e7ae43cf1457e599e",
+      "bodyCharacterCount": 6874,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T18:58:26.836Z",
+      "assessment": {
+        "centralEvent": "A Kill Switch for AI Chips Is a Security Nightmare",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "It even threatened to stop sharing intelligence with nations that kept using the Chinese company’s equipment. (The efforts helped wipe out nearly a third of Huawei’s annual revenue in 2021.) And yet now, the Trump administration wants to fo",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Christopher Soghoian, an independent security and privacy researcher who spent the past decade working as a staffer for Senator Ron Wyden, points to the recent wave of confirmed and suspected cyberattacks against European supermarkets and U",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "During Donald Trump’s first term, the White House pressured its allies around the world to blacklist Huawei over concerns that Beijing could exploit backdoors in the company’s products to conduct espionage.",
+            "matchedRule": "/\\b(?:billions of people|across the world|around the world)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "No Spyware.” Reber wrote that while some policymakers are proponents of built-in controls that can remotely disable GPUs, “NVIDIA GPUs do not and should not have kill switches and backdoors.” He argued that single-point controls, instead of",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 46,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.96,
+        "rawScore": 47.96,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.36,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 3,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "536ab1248283decb8eb5": {
+      "storyId": "536ab1248283decb8eb5",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T16:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "89e53f357e7da25aafc922d2",
+      "bodyFingerprint": "c1d00586f1600ff0e1f855c9",
+      "bodyCharacterCount": 2487,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T18:58:26.841Z",
+      "assessment": {
+        "centralEvent": "OpenAI adds live video chat to ChatGPT",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Sign up for our waitlist Register Now Newsletters See More Subscribe for the industry’s biggest tech news Related AI Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive Rebecca Bellan 2 days ago AI Go",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 16,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "2a218f76b022ac97a435": {
+      "storyId": "2a218f76b022ac97a435",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
+      "title": "AI pillow talk: goodnight data, goodnight supply chains | Jess Harwood",
+      "source": "The Guardian AI",
+      "published": "2026-12-18T14:00:11.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "08a73c0645949b11b506b153",
+      "bodyFingerprint": "1ea24dac7a70a6a39145dae9",
+      "bodyCharacterCount": 491,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T18:58:26.847Z",
+      "assessment": {
+        "centralEvent": "AI pillow talk: goodnight data, goodnight supply chains | Jess Harwood",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 5,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b68c5b319490f2fc4ee7": {
+      "storyId": "b68c5b319490f2fc4ee7",
+      "url": "https://www.inc.com/kamya-marwah/sophie-rain-onlyfans-ai-impact-creator-economy/91457668",
+      "title": "AI Is Squeezing the Creator Economy. This OnlyFans Star’s Earnings Drop Shows Who’s Actually Exposed",
+      "source": "Inc. AI",
+      "published": "2026-12-18T15:12:27.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "3a41c8ddde942af10cc852ff",
+      "bodyFingerprint": "e7aa11c80e33ec4de7528945",
+      "bodyCharacterCount": 143,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-18T18:58:26.860Z",
+      "assessment": {
+        "centralEvent": "AI Is Squeezing the Creator Economy. This OnlyFans Star’s Earnings Drop Shows Who’s Actually Exposed",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "title",
+            "excerpt": "This OnlyFans Star’s Earnings Drop Shows Who’s Actually Exposed",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Sophie Rain’s reported 35 percent drop in monthly earnings raises a bigger question about what makes a creator business difficult to replicate.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 45.1,
+        "rawScore": 45.1,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "7d4d9ecdf3e686847ec4": {
+      "storyId": "7d4d9ecdf3e686847ec4",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "source": "The Verge AI",
+      "published": "2026-12-18T13:00:03.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "de314fe2e22e9beb6b21c5b4",
+      "bodyFingerprint": "effe45d774dbe8b56b5683b5",
+      "bodyCharacterCount": 7356,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T18:58:26.877Z",
+      "assessment": {
+        "centralEvent": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Robert Hart AI Anthropic News Science Most Popular Most Popular People are going viral turning GPT-6.3 Astra into a surveillance machine Tesla spent 2026 quietly quitting the car business The Snap Specs are a disaster TP-Link changed its na",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "It says it already has preliminary evidence to support four conjectures, including a DNA-cutting enzyme in corals and what it claims could be “the first described ‘self-splicing’ proteins in animals.” Related Claude Fable is too scared to t",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 30,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 45.65,
+        "rawScore": 45.65,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "99603376e2294976a36c": {
+      "storyId": "99603376e2294976a36c",
+      "url": "https://www.nature.com/articles/d41586-026-04172-y",
+      "title": "Briefing Chat: What's in store for AI in 2027?",
+      "source": "Nature AI News & Comment",
+      "published": "2026-12-18T00:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "cd3bf9c3fefb4adeb3e6ed08",
+      "bodyFingerprint": "d5933e6808c4bb6aa854c454",
+      "bodyCharacterCount": 47,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-18T18:58:27.366Z",
+      "assessment": {
+        "centralEvent": "Briefing Chat: What's in store for AI in 2027?",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ed1b56dbdb206c6ed389": {
+      "storyId": "ed1b56dbdb206c6ed389",
+      "url": "https://www.lawfaremedia.org/article/there-is-no-such-thing-as--china--in-the-ai-race",
+      "title": "There Is No Such Thing as ‘China’ in the AI Race",
+      "source": "Lawfare AI",
+      "published": "2026-12-18T17:00:04.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "90031acc68083ec673db5249",
+      "bodyFingerprint": "5d694da697e65b74dfba0dee",
+      "bodyCharacterCount": 18023,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T18:58:27.522Z",
+      "assessment": {
+        "centralEvent": "There Is No Such Thing as ‘China’ in the AI Race",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "According to a leaked meeting transcript held in May, DeepSeek founder Liang Wenfeng said a frontier training run would require around 200,000 of Huawei’s newest accelerators.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "In September, Zhang Wenxian, a prominent figure at the China Law Society, confirmed that formal drafting of a national AI Law is underway , led by the National Development and Reform Commission.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Li Zuxuan, head of global operations at Zhipu AI, said that the company employs a “systematic evaluation suite” for assessing model safety and incorporates “refusal mechanisms” for sensitive content.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "If every Chinese lab acts as an arm of the state, shared safety standards appear as a strategic gift to Beijing’s military, echoed in the select committee’s description of DeepSeek as a communist “weapon.” Both objections rest on the same p",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 124,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.96,
+        "rawScore": 47.96,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.36,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 3,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-18T13:57:31.996Z"
+  "updatedAt": "2026-12-18T18:58:27.522Z"
 }
