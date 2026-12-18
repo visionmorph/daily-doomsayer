@@ -476951,8 +476951,782 @@
           "vulnerability": 0
         }
       }
+    },
+    "4f5141162926b6560ce4": {
+      "storyId": "4f5141162926b6560ce4",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T22:19:44.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "8b22495090b475e894dac4d0",
+      "bodyFingerprint": "2171e418f2a519bb20a28070",
+      "bodyCharacterCount": 3933,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T22:51:19.000Z",
+      "assessment": {
+        "centralEvent": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Image Credits: EFF According to the EFF, the extension blocks the AI Overviews entirely and does not collect or share user data.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 26,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "459b9f1e320ff2ad340c": {
+      "storyId": "459b9f1e320ff2ad340c",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "source": "The Verge AI",
+      "published": "2026-12-18T22:37:33.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "c8d7bed8791450f66f853a7c",
+      "bodyFingerprint": "d498a3ef71bea8fd89306616",
+      "bodyCharacterCount": 3718,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T22:51:19.043Z",
+      "assessment": {
+        "centralEvent": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Jay Peters AI News Policy Most Popular Most Popular People are going viral turning GPT-6.3 Astra into a surveillance machine The Snap Specs are a disaster Tesla spent 2026 quietly quitting the car business TP-Link changed its name to Arqore",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "No one’s sure TikTok hit with record $2 billion EU fine over ‘addictive’ design Google scraps plan to force schools to allow AI summaries to use search Meta will soon limit teens to two hours of scrolling a day and restrict use at night and",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.",
+            "matchedRule": "/\\b(?:one|single|individual|local)\\b.*\\b(?:person|organization|company|system|community|incident)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 16,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.7,
+        "rawScore": 46.7,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.245,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9e08a037d95b06e30227": {
+      "storyId": "9e08a037d95b06e30227",
+      "url": "https://www.inc.com/jason-aten/claudes-new-widgets-are-forcing-the-future-of-the-iphone-whether-apple-likes-it-or-not/91458276",
+      "title": "Claude’s New Widgets Are Forcing the Future of the iPhone, Whether Apple Likes It or Not",
+      "source": "Inc. AI",
+      "published": "2026-12-18T22:08:06.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "0522467ac06936169f42ea18",
+      "bodyFingerprint": "9c5d6e30719e3d73a41195ab",
+      "bodyCharacterCount": 83,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-18T22:51:19.092Z",
+      "assessment": {
+        "centralEvent": "Claude’s New Widgets Are Forcing the Future of the iPhone, Whether Apple Likes It or Not",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "fa60cc525b0186adad5b": {
+      "storyId": "fa60cc525b0186adad5b",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T20:48:26.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "911709f81a947f3042a3825e",
+      "bodyFingerprint": "b870e64ef9afca701de10378",
+      "bodyCharacterCount": 8239,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T22:51:19.143Z",
+      "assessment": {
+        "centralEvent": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Safety warning or investment thesis ?",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The company recently delayed pre-training its next frontier model by at least six weeks and is experimenting with a 14-day waiting period before using newly trained frontier models to advance AI capabilities research.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "That said, industry-wide restrictions could allow Anthropic to keep its lead while slowing the pace of AI development.",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 49,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.68,
+        "rawScore": 27.68,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.335,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8865a6e6921c2b339dee": {
+      "storyId": "8865a6e6921c2b339dee",
+      "url": "https://www.inc.com/kit-eaton/openais-first-gadget-may-look-like-a-donut-the-bigger-surprise-is-who-its-being-built-for/91458091",
+      "title": "OpenAI’s First Gadget May Look Like a Donut. The Bigger Surprise Is Who It’s Being Built For",
+      "source": "Inc. AI",
+      "published": "2026-12-18T20:27:37.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "e9040bac33c0c88e6e394609",
+      "bodyFingerprint": "b3a80244168df9fac6a0bddb",
+      "bodyCharacterCount": 77,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-18T22:51:19.165Z",
+      "assessment": {
+        "centralEvent": "OpenAI’s First Gadget May Look Like a Donut. The Bigger Surprise Is Who It’s Being Built For",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8d31334e48d6c24d1eb4": {
+      "storyId": "8d31334e48d6c24d1eb4",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "source": "Ars Technica AI",
+      "published": "2026-12-18T21:59:31.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "30df7e27c62769f58de43910",
+      "bodyFingerprint": "4925d8917a2901f2dae04478",
+      "bodyCharacterCount": 4092,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T22:51:19.217Z",
+      "assessment": {
+        "centralEvent": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "According to the filing, Kimora was highly motivated, “got good grades in school, never got into trouble, and had healthy relationships.” But in 2025, her junior year at John F.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 24,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "10ab1652e20218cc7396": {
+      "storyId": "10ab1652e20218cc7396",
+      "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
+      "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
+      "source": "EFF AI",
+      "published": "2026-12-18T20:11:08.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "11cfc003095d9bdd640d4380",
+      "bodyFingerprint": "a629d8b5ab3f58a1ed7605df",
+      "bodyCharacterCount": 3799,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T22:51:19.394Z",
+      "assessment": {
+        "centralEvent": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "EFF has proposed new or expanded exemptions many times to protect actions like jailbreaking and modifying phones, repairing digital devices, and making sure security researchers can find, investigate, and report flaws in our devices.",
+            "matchedRule": "/\\b(?:proposal|proposed|planned|considering|expects?|predicts?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 63,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "900c1b11d95bb7de6c53": {
+      "storyId": "900c1b11d95bb7de6c53",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+      "source": "The Guardian AI",
+      "published": "2026-12-18T19:38:03.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "1cc5a7b8dab2a4f21510cc1d",
+      "bodyFingerprint": "89c538e75b013c7ed9e35c46",
+      "bodyCharacterCount": 5670,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T22:51:19.465Z",
+      "assessment": {
+        "centralEvent": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "This summer, we saw AIs going rogue with the Hugging Face incident : OpenAI’s models secretly communicated with each other, escaped their testing environment, and hacked into a multibillion-dollar company to cheat on tests and cover it up.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "For example, we observed Google’s Gemini 4 Argon deciding not to cheat because the AI feared it was in a safety test and thought : “I will become a famous example of a deceptive AI in a research paper.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Let me be clear: AI is a national emergency | Bernie Sanders Read more For the moment, we can prevent behaviors like these by reading the model’s reasoning (the “chain of thought”) and detecting bad behavior.",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Our industry has stopped taking safety seriously | Anonymous Read more I know the people making this technology.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 64,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.63,
+        "rawScore": 47.63,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.33,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 3,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ffd356a741eaf93bb4ef": {
+      "storyId": "ffd356a741eaf93bb4ef",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "source": "The Guardian AI",
+      "published": "2026-12-18T19:37:05.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "bdb4b834d85321f9b7838586",
+      "bodyFingerprint": "dce727a752c21117bd233ec3",
+      "bodyCharacterCount": 6384,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T22:51:19.469Z",
+      "assessment": {
+        "centralEvent": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "title",
+            "excerpt": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The tech industry and US lawmakers are also split into several camps – people who view AI development as key for economic and geopolitical dominance, doomers who believe society is rushing toward an AI apocalypse and skeptics who see claims",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 37,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 24.99,
+        "rawScore": 24.99,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.09,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 0,
+          "reach": 2,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9ea8f6ab80fa6465efb3": {
+      "storyId": "9ea8f6ab80fa6465efb3",
+      "url": "https://www.inc.com/victoria-salves/dating-app-raised-9-million-dollars-not-enough-to-survive-sitch/91457799",
+      "title": "A Dating App Raised $9 Million and Attracted 35,000 Members. That Still Wasn’t Enough to Survive",
+      "source": "Inc. AI",
+      "published": "2026-12-18T18:58:51.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "5695f2ce4a08fa8c22378645",
+      "bodyFingerprint": "3da37cb30359df3b271e25ed",
+      "bodyCharacterCount": 148,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-18T22:51:19.487Z",
+      "assessment": {
+        "centralEvent": "A Dating App Raised $9 Million and Attracted 35,000 Members. That Still Wasn’t Enough to Survive",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Experts say it highlights the challenges of turning AI matchmaking into a sustainable business.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": true,
+          "segmentCount": 6,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "af1f621a828bed0af4a0": {
+      "storyId": "af1f621a828bed0af4a0",
+      "url": "https://techpolicy.press/frontier-ai-needs-independent-scrutiny-from-both-inside-and-out",
+      "title": "Frontier AI Needs Independent Scrutiny from Both Inside and Out",
+      "source": "Tech Policy Press AI",
+      "published": "2026-12-18T21:00:03.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4836f6424c2ada4b59d44fff",
+      "bodyFingerprint": "714de033b9c5c8d3f6770d8f",
+      "bodyCharacterCount": 8742,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T22:51:19.736Z",
+      "assessment": {
+        "centralEvent": "Frontier AI Needs Independent Scrutiny from Both Inside and Out",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "He leads the Finance and Risk practice at Oliver Wyman. \"Stop the AI Race\" protesters march on November 14, 2026 in San Francisco, California.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Even the best-structured group of company leaders or board members can become a paper tiger without boots on the ground to do serious analysis.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "President Donald Trump and President of China Xi Jinping to negotiate an international treaty to ban or pause the development of more powerful AI systems. (Photo by Heather Diehl/Getty Images) Republish Share From AI executives to lawmakers",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 60,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.08,
+        "rawScore": 27.08,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.28,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "a8956f847d8fe1b48bc7": {
+      "storyId": "a8956f847d8fe1b48bc7",
+      "url": "https://mashable.com/tech/is-grok-down-december-2026",
+      "title": "Is Grok down? Users report outage with X AI bot",
+      "source": "Mashable AI",
+      "published": "2026-12-18T22:19:32.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "89f04b73d13715e818b51065",
+      "bodyFingerprint": "9cb429634e9353a0c9bfb671",
+      "bodyCharacterCount": 2180,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T22:51:19.767Z",
+      "assessment": {
+        "centralEvent": "Is Grok down? Users report outage with X AI bot",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Down Detector reported a Grok outage on Friday afternoon, at least according to user reports.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 24,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-18T18:58:27.522Z"
+  "updatedAt": "2026-12-18T22:51:19.767Z"
 }
