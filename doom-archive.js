@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-18T06:00:00.000Z",
+  "generatedAt": "2026-12-18T13:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-18",
@@ -17,11 +17,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
           "peak": 51.65,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-18",
           "firstObservedAt": "2026-12-18T06:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 51.65
         },
         {
@@ -31,25 +31,25 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-18",
           "firstObservedAt": "2026-12-18T06:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 51.23
         },
         {
           "storyId": "3b2c460c2767d28d0a38",
-          "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+          "title": "How one AI tool is supercharging hacking",
           "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News AI",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b44/live/c48d89e0-fab9-11f1-b462-6bbda1ac84cb.jpg",
           "peak": 49.75,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-18",
           "firstObservedAt": "2026-12-18T06:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 49.75
         },
         {
@@ -59,11 +59,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-18",
           "firstObservedAt": "2026-12-18T06:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 49.66
         },
         {
@@ -73,11 +73,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.45,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-18",
           "firstObservedAt": "2026-12-18T06:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 49.45
         },
         {
@@ -87,11 +87,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Lawfare AI",
           "image": "",
           "peak": 49.34,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-18",
           "firstObservedAt": "2026-12-18T06:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 49.34
         },
         {
@@ -101,11 +101,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-18",
           "firstObservedAt": "2026-12-18T06:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 49.17
         },
         {
@@ -115,11 +115,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Ars Technica AI",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
           "peak": 48.9,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-18",
           "firstObservedAt": "2026-12-18T06:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 48.9
         },
         {
@@ -129,11 +129,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Tech Policy Press AI",
           "image": "",
           "peak": 48.45,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-18",
           "firstObservedAt": "2026-12-18T06:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 48.45
         },
         {
@@ -143,11 +143,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/CleanShot-2026-11-17-at-7.11.44-AM@2x.png",
           "peak": 48.29,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-18",
           "firstObservedAt": "2026-12-18T06:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 48.29
         }
       ]
@@ -16114,11 +16114,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
           "peak": 51.65,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 2,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T21:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 51.65
         },
         {
@@ -16128,11 +16128,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 11,
+          "observations": 12,
           "daysTracked": 5,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 51.23
         },
         {
@@ -16165,16 +16165,16 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
         },
         {
           "storyId": "3b2c460c2767d28d0a38",
-          "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+          "title": "How one AI tool is supercharging hacking",
           "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News AI",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b44/live/c48d89e0-fab9-11f1-b462-6bbda1ac84cb.jpg",
           "peak": 49.75,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-18",
           "firstObservedAt": "2026-12-18T06:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 49.75
         },
         {
@@ -16184,11 +16184,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 11,
+          "observations": 12,
           "daysTracked": 5,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 49.66
         },
         {
@@ -16198,11 +16198,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.45,
-          "observations": 9,
+          "observations": 10,
           "daysTracked": 4,
           "peakDate": "2026-12-15",
           "firstObservedAt": "2026-12-16T04:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 49.45
         },
         {
@@ -16212,11 +16212,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Lawfare AI",
           "image": "",
           "peak": 49.34,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 2,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-18T00:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 49.34
         },
         {
@@ -16226,11 +16226,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 11,
+          "observations": 12,
           "daysTracked": 5,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 49.17
         },
         {
@@ -18609,11 +18609,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
           "peak": 51.65,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 2,
           "peakDate": "2026-12-17",
           "firstObservedAt": "2026-12-17T21:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 51.65
         },
         {
@@ -18623,11 +18623,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 35,
+          "observations": 36,
           "daysTracked": 18,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 51.23
         },
         {
@@ -18688,16 +18688,16 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
         },
         {
           "storyId": "3b2c460c2767d28d0a38",
-          "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+          "title": "How one AI tool is supercharging hacking",
           "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News AI",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b44/live/c48d89e0-fab9-11f1-b462-6bbda1ac84cb.jpg",
           "peak": 49.75,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-18",
           "firstObservedAt": "2026-12-18T06:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 49.75
         },
         {
@@ -18707,11 +18707,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 19,
+          "observations": 20,
           "daysTracked": 10,
           "peakDate": "2026-12-09",
           "firstObservedAt": "2026-12-09T07:00:00.000Z",
-          "lastObservedAt": "2026-12-18T06:00:00.000Z",
+          "lastObservedAt": "2026-12-18T13:00:00.000Z",
           "average": 49.66
         }
       ]
