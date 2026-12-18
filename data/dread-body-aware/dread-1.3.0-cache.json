@@ -474831,8 +474831,1231 @@
           "vulnerability": 0
         }
       }
+    },
+    "bc36e9e554bbbfe01d90": {
+      "storyId": "bc36e9e554bbbfe01d90",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+      "title": "Anthropic paid UK staff £1.2m on average last year",
+      "source": "The Guardian AI",
+      "published": "2026-12-18T13:45:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b687ec1af0e8614247cb9b67",
+      "bodyFingerprint": "1b7bf8796566ed355a20f0ba",
+      "bodyCharacterCount": 3364,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.119Z",
+      "assessment": {
+        "centralEvent": "Anthropic paid UK staff £1.2m on average last year",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "London’s property agents have also reported a wave of tech wealth into the city, with many newly minted millionaires searching for mansions and penthouses. skip past newsletter promotion after newsletter promotion The surge in AI pay comes ",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 25,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "62653ffbd287b23bfc59": {
+      "storyId": "62653ffbd287b23bfc59",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "title": "Doctors fear AI could hurt patients, but they’re still training it",
+      "source": "The Guardian AI",
+      "published": "2026-12-18T12:51:48.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "edbfe19a741d0ccab2119fd7",
+      "bodyFingerprint": "b38338e7ba34a16dde06e409",
+      "bodyCharacterCount": 11724,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.128Z",
+      "assessment": {
+        "centralEvent": "Doctors fear AI could hurt patients, but they’re still training it",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Some medical professionals wonder if AI training side gigs are a scam.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artific",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Huang is among hundreds of thousands of medical professionals worldwide with a lucrative new side hustle: teaching medicine to AI.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "OpenAI’s announcement said that the feature is not meant for “diagnosis” or “treatment”, but the company has already been sued at least twice this year over allegations the chatbot gave dangerous medical advice , with one suit saying it led",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 84,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 49.83,
+        "rawScore": 49.83,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.53,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "657e882212e830b6e2db": {
+      "storyId": "657e882212e830b6e2db",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-18T12:40:54.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b3e0372da601043cc0e1f6f7",
+      "bodyFingerprint": "8a27267014aa01c4ffaa0660",
+      "bodyCharacterCount": 11851,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.137Z",
+      "assessment": {
+        "centralEvent": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "One contained soil from Earth and was exposed to Earth's atmosphere, providing a comparison for the other samples.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Over 28 days, the researchers exposed these samples to ultraviolet radiation, a simulated Martian atmosphere consisting primarily of carbon dioxide, or a combination of both.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "An international study co-led by researchers at Penn State Altoona found that radiation and minerals on the Martian surface pose significant threats to tardigrades.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 70,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.18,
+        "rawScore": 48.18,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9a00a9dda7f8386f7517": {
+      "storyId": "9a00a9dda7f8386f7517",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+      "title": "Engineers create revolutionary new sound technology that could transform music",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-18T11:53:27.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f23004181fe7980045bd6a61",
+      "bodyFingerprint": "cccafaa6b341905840ff0009",
+      "bodyCharacterCount": 7015,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.214Z",
+      "assessment": {
+        "centralEvent": "Engineers create revolutionary new sound technology that could transform music",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "22, 2023  Researchers study the impact of hearing loss on subjects' enjoyment of different music mixes.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 48,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9c055a338d7dbc887e33": {
+      "storyId": "9c055a338d7dbc887e33",
+      "url": "https://www.inc.com/scott-hutcheson/employees-can-master-ai-and-still-feel-less-valuable-microsofts-satya-nadella-has-a-solution/91456970",
+      "title": "Employees Can Master AI and Still Feel Less Valuable. Microsoft’s Satya Nadella Has a Solution",
+      "source": "Inc. AI",
+      "published": "2026-12-18T12:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "873fd9785413ce32c82ab5fa",
+      "bodyFingerprint": "c0dfa0c3a8131ce216015812",
+      "bodyCharacterCount": 37,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-18T13:57:31.221Z",
+      "assessment": {
+        "centralEvent": "Employees Can Master AI and Still Feel Less Valuable. Microsoft’s Satya Nadella Has a Solution",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "f2a3f60e9dbbebc7b259": {
+      "storyId": "f2a3f60e9dbbebc7b259",
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting",
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "source": "WIRED AI",
+      "published": "2026-12-18T12:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "10172adcc348b12bcd742d40",
+      "bodyFingerprint": "7b8537dd048bae92e39560fb",
+      "bodyCharacterCount": 10372,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.232Z",
+      "assessment": {
+        "centralEvent": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "But Duolingo invited a more acute backlash when CEO and cofounder Luis von Ahn announced in 2025 that it would become an “AI-first” company, opting wherever possible to automate work instead of employing contractors.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Many have said they finally quit Duolingo, or are on the brink of doing so, after lesson streaks that have lasted hundreds or thousands days because they were sick of what they saw as low-quality coursework or added obstacles to progress.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Some customers have expressed annoyance at being unable to skip or opt out of this and similar game elements, calling them a “ distraction ” and “ stupid and demotivating .” Nails further claims that the puzzle missions are “rigged,” saying",
+            "matchedRule": "/\\b(?:widespread and continuous|continuously occurring|every day|daily occurrence)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 51,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.52,
+        "rawScore": 27.52,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.32,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 4,
+          "vulnerability": 0
+        }
+      }
+    },
+    "a693be942688524055c2": {
+      "storyId": "a693be942688524055c2",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "title": "AI could spot early signs of Alzheimer’s in under a minute",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-18T12:53:19.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2de071f3c034a306cbf4bb37",
+      "bodyFingerprint": "d077f5a59cb37fed6ee43dba",
+      "bodyCharacterCount": 10734,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.236Z",
+      "assessment": {
+        "centralEvent": "AI could spot early signs of Alzheimer’s in under a minute",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The researchers suggest that the technology could identify warning signs of dementia earlier and more accurately than conventional screening exams.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Research has demonstrated ...",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "These challenges are compounded by a nationwide shortage of specialists in older adult care.",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 2,
+            "source": "body",
+            "excerpt": "21, 2026  Scientists have developed an AI tool that can uncover hidden warning signs of bladder cancer up to five years before diagnosis, identifying 85% of cases in a major study involving nearly 70,000 ...",
+            "matchedRule": "/\\b(?:multiple|several|two|three|four|five)\\b.*\\b(?:incidents?|attacks?|breaches?|cases?|organizations?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 68,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.8,
+        "rawScore": 27.8,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.345,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 2,
+          "vulnerability": 0
+        }
+      }
+    },
+    "746304958b930b5013aa": {
+      "storyId": "746304958b930b5013aa",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "title": "Your voice may reveal how fast your brain and body are aging",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-18T10:47:39.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "84a6f7e2d4ca1c91ea71e8db",
+      "bodyFingerprint": "4c75288cadf4af0db06ed015",
+      "bodyCharacterCount": 11871,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.297Z",
+      "assessment": {
+        "centralEvent": "Your voice may reveal how fast your brain and body are aging",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Does Your Biological Age Affect Your Risk of Dementia?",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "summary",
+            "excerpt": "Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function.",
+            "matchedRule": "/\\b(?:investigation|researchers?|officials?|court|regulator)\\b.*\\b(?:found|concluded|reported|ruled)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "A large international study suggests that everyday speech contains valuable clues about how the brain and body are aging, cognitive health, dementia, and even the accumulated effects of challenging life circumstances.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Instead of focusing on a single vocal characteristic, the team used machine learning to examine hundreds of features related to both how people speak and what they say.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 71,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.96,
+        "rawScore": 27.96,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.36,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "864ca4fb1681f2fb344e": {
+      "storyId": "864ca4fb1681f2fb344e",
+      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say",
+      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+      "source": "WIRED AI",
+      "published": "2026-12-18T10:30:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "c8cd51c2f6fbe2fb2e721c58",
+      "bodyFingerprint": "db916c3982f13198d833c300",
+      "bodyCharacterCount": 11766,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.307Z",
+      "assessment": {
+        "centralEvent": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“And so the weird thing is that the more transparent you are about it, the less of a security concern it is.” Federal investigators also want to ensure that someone’s sexual behavior isn’t of a “criminal nature.” Meyer said that he worked o",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Separately, a survey of tech executives from 2023 found widespread reliance on controlled substances, which they described as needed to cope with work-related stresses and long hours.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "The process of applying for a security clearance—which is how the government decides who can be entrusted with national secrets—is understandably arduous.",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The SEAD 4, which dates to 2016 , created a single set of guidelines and uniform clearance standards.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 73,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.02,
+        "rawScore": 28.02,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.365,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "39370dba618bdf4e6db5": {
+      "storyId": "39370dba618bdf4e6db5",
+      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time",
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "source": "WIRED AI",
+      "published": "2026-12-18T11:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f100cf1f460a3fb12aaa19db",
+      "bodyFingerprint": "bc1d3ee29664f3e4378ad35d",
+      "bodyCharacterCount": 17019,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.334Z",
+      "assessment": {
+        "centralEvent": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Sinnreich and Gilbert, two technology and data surveillance experts, set out to provide a road map to the subterranean panopticon of data collection and sharing that now ensnares us all (even grandpa with his old pickup truck and cable TV).",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "It makes topical and logical leaps, citing research proving communication between beings that don't appear to have the capacity to think or interact with each other but demonstrate that they most certainly do: fungi, kelp plants, sequoias, ",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "If you like this, check out What the Doormouse Said and Whole Earth , by John Markoff, and Heads , by Jesse Jarnow. 🔗 Buy at Bookshop.org , Barnes & Noble , Amazon The Four-Dimensional Human , by Laurence Scott The tech essay was perhaps p",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "It sounds like a whole lot of despair—things have gotten so bad that entire families check out together by taking a drug that promises instant death—but the difference between this brisk, powerful novel and so many other speculative glimpse",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Dune —the story of a young man (Paul Atreides) who goes to a foreign world, becomes the leader of the local population, and eventually starts an intergalactic war that kills billions—also foretold decades of conflict over natural resources ",
+            "matchedRule": "/\\b(?:repeated|recurring|ongoing pattern|pattern of|again and again)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 100,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 49.17,
+        "rawScore": 49.17,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.47,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 3,
+          "vulnerability": 0
+        }
+      }
+    },
+    "f69374a4d596b53ea635": {
+      "storyId": "f69374a4d596b53ea635",
+      "url": "https://www.inc.com/joe-procopio/the-ceo-of-anthropic-is-times-person-of-the-year-but-wait-it-gets-stupider/91457461",
+      "title": "The CEO of Anthropic is TIME’s ‘Person of the Year’ —But Wait, It Gets Stupider",
+      "source": "Inc. AI",
+      "published": "2026-12-18T09:30:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "eb94e8093630147e3dd27589",
+      "bodyFingerprint": "57d3f5d06cf502f1de261c0c",
+      "bodyCharacterCount": 77,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-18T13:57:31.338Z",
+      "assessment": {
+        "centralEvent": "The CEO of Anthropic is TIME’s ‘Person of the Year’ —But Wait, It Gets Stupider",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9a83adf2e6c918b591b8": {
+      "storyId": "9a83adf2e6c918b591b8",
+      "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+      "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+      "source": "The Guardian AI",
+      "published": "2026-12-18T09:00:02.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "0db156f2fae4412d8467e823",
+      "bodyFingerprint": "61937eb61d3b79d9e90f5ece",
+      "bodyCharacterCount": 4933,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.349Z",
+      "assessment": {
+        "centralEvent": "UK immigration used child refugees’ images without consent to test AI age verification",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“If the government cannot explain what relevant legal power it has relied on to use the images of potentially hundreds of thousands of children in this way, or how it gained the consent of the children involved, then there is a serious dang",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seeker",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "“This is an important test case for how the UK government, and governments around the world, will use AI tools on children and other vulnerable people in future,” said Hegarty.",
+            "matchedRule": "/\\b(?:billions of people|across the world|around the world)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 2,
+            "source": "body",
+            "excerpt": "AI tool will lead to more child refugees being treated as adults, charity warns Read more Anna Turley, minister for border policy and asylum, said the government was still developing policy, with no final decision made on how AI systems wou",
+            "matchedRule": "/\\b(?:partially contained|still developing|unresolved|ongoing investigation|remains active)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 29,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.07,
+        "rawScore": 28.07,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.37,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 2,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "fe11bd47df5c7eb0e85e": {
+      "storyId": "fe11bd47df5c7eb0e85e",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+      "source": "The Guardian AI",
+      "published": "2026-12-18T08:22:11.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "c9ca97c632b8217ad4dcec4e",
+      "bodyFingerprint": "186d20e235c063f5548baca4",
+      "bodyCharacterCount": 5305,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.354Z",
+      "assessment": {
+        "centralEvent": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Ransomware and malware attacks came in smaller numbers.",
+            "matchedRule": "/\\b(?:malware|malicious code|unauthorized access|took over|hijack)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "These latest incidents followed attacks on the Boots Online Doctor service and the budget airlines Ryanair, Wizz Air and Jet2, an attack on the governing Labour party , and an AI-enabled hack that prevented millions of welfare claimants fro",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The rise of cyber-attacks has sparked global alarm as AI systems rapidly expose flaws in software and enable malicious actors to exploit them faster than ever. skip past newsletter promotion after newsletter promotion “Just look at the rate",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "These latest incidents followed attacks on the Boots Online Doctor service and the budget airlines Ryanair, Wizz Air and Jet2, an attack on the governing Labour party , and an AI-enabled hack that prevented millions of welfare claimants fro",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 29,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.67,
+        "rawScore": 48.67,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.425,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "f9fb28a89242d4881ec1": {
+      "storyId": "f9fb28a89242d4881ec1",
+      "url": "https://mashable.com/tech/openai-dots-apple-watch",
+      "title": "OpenAIs Dots are now available on the Apple Watch",
+      "source": "Mashable AI",
+      "published": "2026-12-18T09:05:48.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "0957a86a48d9fa4374b23c0d",
+      "bodyFingerprint": "5113afffec562ea6d58ddd88",
+      "bodyCharacterCount": 2707,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.361Z",
+      "assessment": {
+        "centralEvent": "OpenAIs Dots are now available on the Apple Watch",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 17,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "761ae45c4a5344cc03de": {
+      "storyId": "761ae45c4a5344cc03de",
+      "url": "https://mashable.com/tech/howard-lutnick-nvidia-hearing-congress-testimony",
+      "title": "U.S. AI chips could get mandatory location tracking, says Lutnick",
+      "source": "Mashable AI",
+      "published": "2026-12-18T07:08:54.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "9f3b4fe89ab24995899e4b84",
+      "bodyFingerprint": "026513ccb3a0109ba1e8f022",
+      "bodyCharacterCount": 6494,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.400Z",
+      "assessment": {
+        "centralEvent": "U.S. AI chips could get mandatory location tracking, says Lutnick",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "According to Lutnick, this was \"effectively the same\" as the Entity List. \"It is the same criminal and civil liability and the same outcome,\" Lutnick claimed during his testimony.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 47,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "3e43e7b3a2333f9d2307": {
+      "storyId": "3e43e7b3a2333f9d2307",
+      "url": "https://techpolicy.press/can-the-eus-new-ai-marking-rules-deliver-reliable-detection-of-ai-content",
+      "title": "Can the EU’s New AI Marking Rules Deliver Reliable Detection of AI Content?",
+      "source": "Tech Policy Press AI",
+      "published": "2026-12-18T07:48:25.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4c7f7a5bf438a4b0c028a7d1",
+      "bodyFingerprint": "b9b32bd97d3bcf291a92f99e",
+      "bodyCharacterCount": 17831,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.665Z",
+      "assessment": {
+        "centralEvent": "Can the EU’s New AI Marking Rules Deliver Reliable Detection of AI Content?",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "These detectors will nonetheless be made available to a smaller group of verified “expert users,” such as regulators, media, fact-checkers, and researchers, subject to appropriate access controls.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 141,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "26b4c67559ccc9e93ab7": {
+      "storyId": "26b4c67559ccc9e93ab7",
+      "url": "https://techpolicy.press/local-data-corpora-could-help-the-global-south-capture-ais-downstream-value",
+      "title": "Local Data Could Help the Global South Capture AI's Downstream Value",
+      "source": "Tech Policy Press AI",
+      "published": "2026-12-18T09:51:31.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "ae4dbfed96ec9bff6a6746da",
+      "bodyFingerprint": "f14ec1951a796aa5bc6e21b8",
+      "bodyCharacterCount": 9879,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T13:57:31.686Z",
+      "assessment": {
+        "centralEvent": "Local Data Could Help the Global South Capture AI's Downstream Value",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Topics Related Perspective Brazil Points the Way Forward for Competition Policy and Digital Sovereignty in the Global South October 6, 2025 Analysis LatamGPT Navigates the Gap Between Regional Aspiration and Market Realities March 2, 2026 N",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 63,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "d074d2f7d748100ea7f9": {
+      "storyId": "d074d2f7d748100ea7f9",
+      "url": "https://www.nature.com/articles/d41586-026-04106-8",
+      "title": "Five AI discoveries from the world’s biggest machine-learning conference",
+      "source": "Nature AI News & Comment",
+      "published": "2026-12-18T00:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "de3dbe95227c5057870870f8",
+      "bodyFingerprint": "58f7c9762952ac2234e14270",
+      "bodyCharacterCount": 73,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-18T13:57:31.996Z",
+      "assessment": {
+        "centralEvent": "Five AI discoveries from the world’s biggest machine-learning conference",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-18T06:39:59.054Z"
+  "updatedAt": "2026-12-18T13:57:31.996Z"
 }
