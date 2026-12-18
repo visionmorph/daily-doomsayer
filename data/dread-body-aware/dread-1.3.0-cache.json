@@ -474513,8 +474513,326 @@
           "vulnerability": 0
         }
       }
+    },
+    "6a339d7f2ec99c88cd23": {
+      "storyId": "6a339d7f2ec99c88cd23",
+      "url": "https://news.sky.com/story/musk-sued-amid-claims-grok-ai-bot-coached-man-about-suicide-13625173",
+      "title": "SpaceX 'took my children's father away forever,' fiancee alleges",
+      "source": "Sky News AI",
+      "published": "2026-12-18T02:26:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a06f9d9dcb4b288d1f437722",
+      "bodyFingerprint": "168e503b4777e3a3ce642cc1",
+      "bodyCharacterCount": 171,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-18T06:39:58.979Z",
+      "assessment": {
+        "centralEvent": "SpaceX 'took my children's father away forever,' fiancee alleges",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9f85da13e9371d8e1530": {
+      "storyId": "9f85da13e9371d8e1530",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "source": "The Verge AI",
+      "published": "2026-12-18T02:01:55.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "64d17558af9dbd6565b63f2a",
+      "bodyFingerprint": "cd48521733feb14dfb5d3a35",
+      "bodyCharacterCount": 8232,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T06:39:59.025Z",
+      "assessment": {
+        "centralEvent": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Sierra Club expects just the seven new power plants to have the potential to emit 18 million tons of carbon pollution each year.",
+            "matchedRule": "/\\b(?:material harm|meaningful harm|significant disruption|financial loss|pollution)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "And one analysis by consumer and environmental advocacy groups opposing the plan found that if the project goes over budget by even 3.5 percent from Entergy’s cost projections, it could eliminate any projected cost savings.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 48,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 45.1,
+        "rawScore": 45.1,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6caf553afc76ed9560f4": {
+      "storyId": "6caf553afc76ed9560f4",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_campaign=rss&at_medium=RSS",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "source": "BBC News AI",
+      "published": "2026-12-18T03:17:44.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "288a485df941b97766e86946",
+      "bodyFingerprint": "f618d0c1dbe9f58577d935e6",
+      "bodyCharacterCount": 2661,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T06:39:59.044Z",
+      "assessment": {
+        "centralEvent": "Anthropic unveils hundreds of potential biological AI discoveries",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image source, Getty Images By Joanna Hynds Published 3 hours ago Anthropic has published hundreds of potential biological discoveries generated with the help of its artificial intelligence model Claude, inviting scientists to investigate th",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 17,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "019c9b4a2a8a02e5f79f": {
+      "storyId": "019c9b4a2a8a02e5f79f",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T01:02:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f7573238b965df4b07ff4358",
+      "bodyFingerprint": "2ef9b683dc1980dd765d9f8d",
+      "bodyCharacterCount": 6356,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T06:39:59.050Z",
+      "assessment": {
+        "centralEvent": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "title",
+            "excerpt": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The number of deep tech startups receiving funding for the first time fell 53% to 84 in 2026, according to a report released Thursday by market intelligence firm Tracxn.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "“So, it was a very difficult conversation to go through.” Chouhan said he originally intended to build Copperhead as a global tech company headquartered in India.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 2,
+            "source": "body",
+            "excerpt": "“There is more capital in the U.S., and India is still developing its base of investors who are both patient and informed about deep tech,” Kumar told TechCrunch.",
+            "matchedRule": "/\\b(?:partially contained|still developing|unresolved|ongoing investigation|remains active)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 44,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.07,
+        "rawScore": 28.07,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.37,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 2,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "2a479877d2b07d12b6a9": {
+      "storyId": "2a479877d2b07d12b6a9",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T01:32:25.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "55d48a2c4976dcbc507ed9b4",
+      "bodyFingerprint": "b3f100c0e6aa9854cd833a08",
+      "bodyCharacterCount": 4766,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-18T06:39:59.054Z",
+      "assessment": {
+        "centralEvent": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The demo lets each person try it for up to six minutes at a time, up to 15 times a day.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 33,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-18T00:47:19.774Z"
+  "updatedAt": "2026-12-18T06:39:59.054Z"
 }
