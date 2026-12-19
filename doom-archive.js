@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-19T18:00:00.000Z",
+  "generatedAt": "2026-12-19T22:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-19",
@@ -31,11 +31,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Guardian AI",
           "image": "https://i.guim.co.uk/img/media/7b1f624edc3adeaa3a0351a7e6aacaec7e204e2f/719_0_5001_4000/master/5001.jpg?width=1900&dpr=2&s=none&crop=none",
           "peak": 51.59,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T18:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 51.59
         },
         {
@@ -45,11 +45,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T08:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 51.23
         },
         {
@@ -59,11 +59,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
           "peak": 50.16,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T18:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 50.16
         },
         {
@@ -87,11 +87,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T08:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 49.66
         },
         {
@@ -101,12 +101,26 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.45,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T08:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 49.45
+        },
+        {
+          "storyId": "a077186f78fc98deaefc",
+          "title": "The year AI got better, and the backlash got worse",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "source": "The Verge AI",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "peak": 49.39,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-19",
+          "firstObservedAt": "2026-12-19T22:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
+          "average": 49.39
         },
         {
           "storyId": "4adb64342a587c8fe378",
@@ -115,11 +129,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T08:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 49.17
         },
         {
@@ -129,26 +143,12 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg",
           "peak": 49.17,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T08:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 49.17
-        },
-        {
-          "storyId": "7d29e0d96432db8308d7",
-          "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-          "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-          "source": "WIRED AI",
-          "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
-          "peak": 49.09,
-          "observations": 1,
-          "daysTracked": 1,
-          "peakDate": "2026-12-19",
-          "firstObservedAt": "2026-12-19T18:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
-          "average": 49.09
         }
       ]
     },
@@ -16273,11 +16273,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Guardian AI",
           "image": "https://i.guim.co.uk/img/media/7b1f624edc3adeaa3a0351a7e6aacaec7e204e2f/719_0_5001_4000/master/5001.jpg?width=1900&dpr=2&s=none&crop=none",
           "peak": 51.59,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T18:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 51.59
         },
         {
@@ -16287,11 +16287,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 18,
+          "observations": 19,
           "daysTracked": 6,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 51.23
         },
         {
@@ -16329,11 +16329,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
           "peak": 50.16,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T18:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 50.16
         },
         {
@@ -16371,11 +16371,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 18,
+          "observations": 19,
           "daysTracked": 6,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 49.66
         },
         {
@@ -16385,11 +16385,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.45,
-          "observations": 16,
+          "observations": 17,
           "daysTracked": 5,
           "peakDate": "2026-12-15",
           "firstObservedAt": "2026-12-16T04:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 49.45
         }
       ]
@@ -18768,11 +18768,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Guardian AI",
           "image": "https://i.guim.co.uk/img/media/7b1f624edc3adeaa3a0351a7e6aacaec7e204e2f/719_0_5001_4000/master/5001.jpg?width=1900&dpr=2&s=none&crop=none",
           "peak": 51.59,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T18:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 51.59
         },
         {
@@ -18782,11 +18782,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 42,
+          "observations": 43,
           "daysTracked": 19,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 51.23
         },
         {
@@ -18838,11 +18838,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
           "peak": 50.16,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T18:00:00.000Z",
-          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T22:00:00.000Z",
           "average": 50.16
         },
         {
