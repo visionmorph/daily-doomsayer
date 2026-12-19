@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-19T14:00:00.000Z",
+  "generatedAt": "2026-12-19T18:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-19",
@@ -25,18 +25,46 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "average": 51.65
         },
         {
+          "storyId": "259289d4b0abe011da2c",
+          "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+          "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+          "source": "The Guardian AI",
+          "image": "https://i.guim.co.uk/img/media/7b1f624edc3adeaa3a0351a7e6aacaec7e204e2f/719_0_5001_4000/master/5001.jpg?width=1900&dpr=2&s=none&crop=none",
+          "peak": 51.59,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-19",
+          "firstObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "average": 51.59
+        },
+        {
           "storyId": "3bf44cdfb8f59b7f06d5",
           "title": "Kaiser Permanente nurses say technology is making their jobs — and patient care — worse",
           "url": "https://themarkup.org/artificial-intelligence/2026/07/09/kaiser-permanente-nurses-say-technology-is-making-their-jobs-and-patient-care-worse",
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T08:00:00.000Z",
-          "lastObservedAt": "2026-12-19T14:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
           "average": 51.23
+        },
+        {
+          "storyId": "b90502634573b200514b",
+          "title": "Our favorite Installer things of 2026",
+          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "source": "The Verge AI",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "peak": 50.16,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-19",
+          "firstObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "average": 50.16
         },
         {
           "storyId": "62653ffbd287b23bfc59",
@@ -59,11 +87,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T08:00:00.000Z",
-          "lastObservedAt": "2026-12-19T14:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
           "average": 49.66
         },
         {
@@ -73,11 +101,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.45,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T08:00:00.000Z",
-          "lastObservedAt": "2026-12-19T14:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
           "average": 49.45
         },
         {
@@ -87,11 +115,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T08:00:00.000Z",
-          "lastObservedAt": "2026-12-19T14:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
           "average": 49.17
         },
         {
@@ -101,54 +129,26 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg",
           "peak": 49.17,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T08:00:00.000Z",
-          "lastObservedAt": "2026-12-19T14:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
           "average": 49.17
         },
         {
-          "storyId": "fe11bd47df5c7eb0e85e",
-          "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-          "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-          "source": "The Guardian AI",
-          "image": "https://i.guim.co.uk/img/media/dfe8087e539ab79a1749482134e517eb4c79d7fa/985_392_4141_3313/master/4141.jpg?width=800&dpr=2&s=none&crop=none",
-          "peak": 48.67,
+          "storyId": "7d29e0d96432db8308d7",
+          "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+          "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+          "source": "WIRED AI",
+          "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
+          "peak": 49.09,
           "observations": 1,
           "daysTracked": 1,
           "peakDate": "2026-12-19",
-          "firstObservedAt": "2026-12-19T08:00:00.000Z",
-          "lastObservedAt": "2026-12-19T08:00:00.000Z",
-          "average": 48.67
-        },
-        {
-          "storyId": "a80b8e1eeaae98ce4d99",
-          "title": "Should Governments Use AI to Listen More and Engage People Less?",
-          "url": "https://techpolicy.press/should-governments-use-ai-to-listen-more-and-engage-people-less",
-          "source": "Tech Policy Press AI",
-          "image": "",
-          "peak": 48.45,
-          "observations": 2,
-          "daysTracked": 1,
-          "peakDate": "2026-12-19",
-          "firstObservedAt": "2026-12-19T08:00:00.000Z",
-          "lastObservedAt": "2026-12-19T14:00:00.000Z",
-          "average": 48.45
-        },
-        {
-          "storyId": "a8d6cfaec298d66393e8",
-          "title": "The Department of Justice Is Using AI Detector Pangram Against Defense Attorneys",
-          "url": "https://www.404media.co/the-department-of-justice-is-using-ai-detector-pangram-against-defense-attorneys/",
-          "source": "404 Media AI",
-          "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/CleanShot-2026-11-17-at-7.11.44-AM@2x.png",
-          "peak": 48.29,
-          "observations": 2,
-          "daysTracked": 1,
-          "peakDate": "2026-12-19",
-          "firstObservedAt": "2026-12-19T08:00:00.000Z",
-          "lastObservedAt": "2026-12-19T14:00:00.000Z",
-          "average": 48.29
+          "firstObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "average": 49.09
         }
       ]
     },
@@ -16267,17 +16267,31 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "average": 51.65
         },
         {
+          "storyId": "259289d4b0abe011da2c",
+          "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+          "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+          "source": "The Guardian AI",
+          "image": "https://i.guim.co.uk/img/media/7b1f624edc3adeaa3a0351a7e6aacaec7e204e2f/719_0_5001_4000/master/5001.jpg?width=1900&dpr=2&s=none&crop=none",
+          "peak": 51.59,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-19",
+          "firstObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "average": 51.59
+        },
+        {
           "storyId": "3bf44cdfb8f59b7f06d5",
           "title": "Kaiser Permanente nurses say technology is making their jobs — and patient care — worse",
           "url": "https://themarkup.org/artificial-intelligence/2026/07/09/kaiser-permanente-nurses-say-technology-is-making-their-jobs-and-patient-care-worse",
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 17,
+          "observations": 18,
           "daysTracked": 6,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-19T14:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
           "average": 51.23
         },
         {
@@ -16307,6 +16321,20 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
           "lastObservedAt": "2026-12-17T10:00:00.000Z",
           "average": 50.33
+        },
+        {
+          "storyId": "b90502634573b200514b",
+          "title": "Our favorite Installer things of 2026",
+          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "source": "The Verge AI",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "peak": 50.16,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-19",
+          "firstObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "average": 50.16
         },
         {
           "storyId": "62653ffbd287b23bfc59",
@@ -16343,11 +16371,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 17,
+          "observations": 18,
           "daysTracked": 6,
           "peakDate": "2026-12-14",
           "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-19T14:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
           "average": 49.66
         },
         {
@@ -16357,40 +16385,12 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "ScienceDaily Technology",
           "image": "",
           "peak": 49.45,
-          "observations": 15,
+          "observations": 16,
           "daysTracked": 5,
           "peakDate": "2026-12-15",
           "firstObservedAt": "2026-12-16T04:00:00.000Z",
-          "lastObservedAt": "2026-12-19T14:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
           "average": 49.45
-        },
-        {
-          "storyId": "ae6aba076ca20e530a14",
-          "title": "AI Company Audits Under Illinois Law Could Raise the Bar for the Industry",
-          "url": "https://www.lawfaremedia.org/article/ai-company-audits-under-illinois-law-could-raise-the-bar-for-the-industry",
-          "source": "Lawfare AI",
-          "image": "",
-          "peak": 49.34,
-          "observations": 4,
-          "daysTracked": 2,
-          "peakDate": "2026-12-17",
-          "firstObservedAt": "2026-12-18T00:00:00.000Z",
-          "lastObservedAt": "2026-12-18T18:00:00.000Z",
-          "average": 49.34
-        },
-        {
-          "storyId": "4adb64342a587c8fe378",
-          "title": "Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project",
-          "url": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
-          "source": "404 Media AI",
-          "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
-          "peak": 49.17,
-          "observations": 17,
-          "daysTracked": 6,
-          "peakDate": "2026-12-14",
-          "firstObservedAt": "2026-12-14T10:00:00.000Z",
-          "lastObservedAt": "2026-12-19T14:00:00.000Z",
-          "average": 49.17
         }
       ]
     },
@@ -18762,17 +18762,31 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "average": 51.65
         },
         {
+          "storyId": "259289d4b0abe011da2c",
+          "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+          "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+          "source": "The Guardian AI",
+          "image": "https://i.guim.co.uk/img/media/7b1f624edc3adeaa3a0351a7e6aacaec7e204e2f/719_0_5001_4000/master/5001.jpg?width=1900&dpr=2&s=none&crop=none",
+          "peak": 51.59,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-19",
+          "firstObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "average": 51.59
+        },
+        {
           "storyId": "3bf44cdfb8f59b7f06d5",
           "title": "Kaiser Permanente nurses say technology is making their jobs — and patient care — worse",
           "url": "https://themarkup.org/artificial-intelligence/2026/07/09/kaiser-permanente-nurses-say-technology-is-making-their-jobs-and-patient-care-worse",
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 41,
+          "observations": 42,
           "daysTracked": 19,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-19T14:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
           "average": 51.23
         },
         {
@@ -18818,6 +18832,20 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "average": 50.16
         },
         {
+          "storyId": "b90502634573b200514b",
+          "title": "Our favorite Installer things of 2026",
+          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "source": "The Verge AI",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "peak": 50.16,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-19",
+          "firstObservedAt": "2026-12-19T18:00:00.000Z",
+          "lastObservedAt": "2026-12-19T18:00:00.000Z",
+          "average": 50.16
+        },
+        {
           "storyId": "62653ffbd287b23bfc59",
           "title": "Doctors fear AI could hurt patients, but they’re still training it",
           "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
@@ -18830,34 +18858,6 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "firstObservedAt": "2026-12-18T18:00:00.000Z",
           "lastObservedAt": "2026-12-19T08:00:00.000Z",
           "average": 49.83
-        },
-        {
-          "storyId": "6bdfccb498eb826a94e3",
-          "title": "Study reveals data centers’ long-distance damage to air quality",
-          "url": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119",
-          "source": "MIT News AI",
-          "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-Datacenter-Health-01-press.jpg?itok=GrhdbTzT",
-          "peak": 49.83,
-          "observations": 1,
-          "daysTracked": 1,
-          "peakDate": "2026-12-01",
-          "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-01T19:00:00.000Z",
-          "average": 49.83
-        },
-        {
-          "storyId": "3b2c460c2767d28d0a38",
-          "title": "How one AI tool is supercharging hacking",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News AI",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b44/live/c48d89e0-fab9-11f1-b462-6bbda1ac84cb.jpg",
-          "peak": 49.75,
-          "observations": 5,
-          "daysTracked": 1,
-          "peakDate": "2026-12-18",
-          "firstObservedAt": "2026-12-18T06:00:00.000Z",
-          "lastObservedAt": "2026-12-19T02:00:00.000Z",
-          "average": 49.75
         }
       ]
     },
