@@ -478057,8 +478057,968 @@
           "vulnerability": 0
         }
       }
+    },
+    "72d3a8f29bc8e4fb3227": {
+      "storyId": "72d3a8f29bc8e4fb3227",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "title": "San Francisco hunger striker nears fourth week outside Anthropic: ‘It’s empowering’",
+      "source": "The Guardian AI",
+      "published": "2026-12-19T14:00:39.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "610aea98d91ec04cbd25438d",
+      "bodyFingerprint": "e574237b7b83905ec3e57df3",
+      "bodyCharacterCount": 7274,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T14:15:26.065Z",
+      "assessment": {
+        "centralEvent": "San Francisco hunger striker nears fourth week outside Anthropic: ‘It’s empowering’",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "He fears that as AI gets better at improving on itself, it could bring about catastrophic risk to the world.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Photograph: Dara Kerr He first protested against OpenAI, standing in front of that company’s San Francisco headquarters for 38 days.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Ultimately, Callender would like to see a worldwide treaty where countries agree on regulating the growth of AI.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 72,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.18,
+        "rawScore": 28.18,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b17f2fbfd07a386d2c3c": {
+      "storyId": "b17f2fbfd07a386d2c3c",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "title": "Of course AI can’t make GTA VI",
+      "source": "The Verge AI",
+      "published": "2026-12-19T14:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "04b6fbad010c3cc44a601aaf",
+      "bodyFingerprint": "2bdec4770bf7827e8e7473c6",
+      "bodyCharacterCount": 9376,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T14:15:26.102Z",
+      "assessment": {
+        "centralEvent": "Of course AI can’t make GTA VI",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "One version, called Odysseus: The Fall , was easily the worst movie I’ve watched all year , a 2.5-hour-long mess full of inconsistencies, mispronunciations, and just generally unwatchable animation and special effects.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 50,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b90502634573b200514b": {
+      "storyId": "b90502634573b200514b",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "title": "Our favorite Installer things of 2026",
+      "source": "The Verge AI",
+      "published": "2026-12-19T13:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "c0984ab7da4a6be9d154418f",
+      "bodyFingerprint": "2cf55f7df0bd1539b99c2224",
+      "bodyCharacterCount": 11992,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T14:15:26.117Z",
+      "assessment": {
+        "centralEvent": "Our favorite Installer things of 2026",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "David Pierce AI Gadgets Installer Tech Most Popular Most Popular People are going viral turning GPT-6.3 Astra into a surveillance machine The Snap Specs are a disaster TP-Link changed its name to Arqorem in the US Rivian thinks it can shrin",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "You can now share the extra subscription with your family, or upgrade to a plan with another 30 hours of monthly listening.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "body",
+            "excerpt": "I asked you what new things have become part of your life this year, and as always, you responded! (I got so many emails the last couple of weeks that I couldn’t respond to all of them; please know that I read and appreciate every one.) A f",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "I love my CMF Speaker S , and the new iPad Mini seems to have earned a permanent place in my backpack.",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 4,
+            "source": "body",
+            "excerpt": "I now use Claude and Gemini almost every day for various mundane tasks and research projects.",
+            "matchedRule": "/\\b(?:widespread and continuous|continuously occurring|every day|daily occurrence)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 97,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 50.16,
+        "rawScore": 50.16,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.56,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 2,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 4,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b0a5c526ce77b3ecd9cf": {
+      "storyId": "b0a5c526ce77b3ecd9cf",
+      "url": "https://www.inc.com/dan-schawbel/mclaren-lets-ai-analyze-the-data-but-humans-still-make-the-call-heres-why/91457149",
+      "title": "McLaren Lets AI Analyze the Data, but Humans Still Make the Call. Here’s Why",
+      "source": "Inc. AI",
+      "published": "2026-12-19T14:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "79f884fd7c29c372b51e710c",
+      "bodyFingerprint": "aeb7a42b8efaaa63b8736f56",
+      "bodyCharacterCount": 60,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-19T14:15:26.119Z",
+      "assessment": {
+        "centralEvent": "McLaren Lets AI Analyze the Data, but Humans Still Make the Call. Here’s Why",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 5,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "d34290754206a1801ff5": {
+      "storyId": "d34290754206a1801ff5",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "source": "The Guardian AI",
+      "published": "2026-12-19T14:00:38.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "0afb5b84fd62ce083775b781",
+      "bodyFingerprint": "9259fbf0294b9f5fbbcdbcb4",
+      "bodyCharacterCount": 8830,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T14:15:26.137Z",
+      "assessment": {
+        "centralEvent": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "H&M, Zalando and Inditex have said AI would complement rather than replace their creative teams, downplaying the risk to photographers and production staff. skip past newsletter promotion after newsletter promotion Regulators are responding",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "They said: “Over the past year the company has already been pushing for higher daily output from traditional photoshoots, sometimes expecting teams to shoot up to 60 outfits in a day, including videos.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The global fashion and beauty retailer is using computer-generated models to showcase items from clothes to jewellery, and is even giving them body and height measurements.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "CityAM, which first reported Zara’s decision, cited an unnamed model who said the retailer had sought approval and paid the same as for another shoot.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 53,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.51,
+        "rawScore": 28.51,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.41,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "56810d252da5e75f6077": {
+      "storyId": "56810d252da5e75f6077",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/becky-barnicoat-twelve-days-of-christmas-ai-2026-cartoon",
+      "title": "Becky Barnicoat on AI’s Twelve Days of Christmas – cartoon",
+      "source": "The Guardian AI",
+      "published": "2026-12-19T11:00:34.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b5b52eb76541c4a3c0f9d87d",
+      "bodyFingerprint": "d3bb750ed3e05d8f9efbf1e0",
+      "bodyCharacterCount": 521,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T14:15:26.149Z",
+      "assessment": {
+        "centralEvent": "Becky Barnicoat on AI’s Twelve Days of Christmas – cartoon",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 2,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "eaaea642f3a4bf026378": {
+      "storyId": "eaaea642f3a4bf026378",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+      "title": "‘It’s me but not me’: can AI give good beauty advice?",
+      "source": "The Guardian AI",
+      "published": "2026-12-19T12:00:38.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "54f5f987e25d278e2011cf2e",
+      "bodyFingerprint": "81dd983399a2076978e9c7cf",
+      "bodyCharacterCount": 17694,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T14:15:26.159Z",
+      "assessment": {
+        "centralEvent": "‘It’s me but not me’: can AI give good beauty advice?",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Take looksmaxxing : the pressure to have a masculine jawline, a rounder bottom, more hair.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "“Makeup alone cannot physically alter the skin fold of a hooded eye.” View image in fullscreen How Morwenna would look according to Gemini if she followed their advice ...",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The aim, it says matter-of-factly, is to restore glow rather than change anything, and it brings up a brief list of changes including SPF, a retinoid, vitamin C and a richer moisturiser because my “skin looks a little dry and flat”.",
+            "matchedRule": "/\\b(?:substantial effort|costly recovery|rebuild|restore|remediation|months to recover)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "I know that my skin structure cannot be fixed by eating more salmon, just as I’m not sure it is possible to look actively younger without either a facelift or a dermatologist.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Sleep is out of my control but I will commit to SPF every day, drink more water and may even, for the first time in my life, start wearing the colour cream.",
+            "matchedRule": "/\\b(?:widespread and continuous|continuously occurring|every day|daily occurrence)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 155,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.74,
+        "rawScore": 27.74,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.34,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 2,
+          "containment": 1,
+          "recurrence": 4,
+          "vulnerability": 0
+        }
+      }
+    },
+    "259289d4b0abe011da2c": {
+      "storyId": "259289d4b0abe011da2c",
+      "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+      "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+      "source": "The Guardian AI",
+      "published": "2026-12-19T12:00:38.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4899a116dfd383be10a83deb",
+      "bodyFingerprint": "2c123a7ef7f8ec9d809d3974",
+      "bodyCharacterCount": 6116,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T14:15:26.219Z",
+      "assessment": {
+        "centralEvent": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Thanks to reduced hiring caused in part by AI, Stanford researchers found that employment among workers aged 22-25 in highly AI-exposed occupations was 19% below where it would have been had employment kept pace with less-exposed occupation",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Goldman Sachs economists estimate that 6%-7% of the US workforce could be displaced by AI over the next decade.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "In December, the World Economic Forum released research that forecasts that technological advances will displace 52m jobs worldwide by 2032.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Paul Ehrlich, a Stanford professor, said in 1968 that hundreds of millions of people would starve to death in the following two decades.",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The retired professor who blocked the delivery robot used to teach a course on freedom of expression.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "I ask ChatGPT to automatically generate a list of 10 interesting news stories a day and it fails to complete this simple task ... every single time.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          },
+          {
+            "factor": "vulnerability",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Thanks to reduced hiring caused in part by AI, Stanford researchers found that employment among workers aged 22-25 in highly AI-exposed occupations was 19% below where it would have been had employment kept pace with less-exposed occupation",
+            "matchedRule": "/\\b(?:students|workers|consumers|patients|children|communities)\\b.*\\b(?:affected|exposed|targeted|disrupted)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 7 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 61,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 51.59,
+        "rawScore": 51.59,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.69,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 1,
+          "recurrence": 1,
+          "vulnerability": 2
+        }
+      }
+    },
+    "ec0b046ae4d079adf590": {
+      "storyId": "ec0b046ae4d079adf590",
+      "url": "https://mashable.com/tech/csam-solutions-for-reducing-preventing",
+      "title": "3 critical solutions for stopping Child Sexual Abuse Material",
+      "source": "Mashable AI",
+      "published": "2026-12-19T10:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f4d89cba2d28093dd5b8cc9a",
+      "bodyFingerprint": "f7777f4258fcfcddfae260c6",
+      "bodyCharacterCount": 14350,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T14:15:26.240Z",
+      "assessment": {
+        "centralEvent": "3 critical solutions for stopping Child Sexual Abuse Material",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "title",
+            "excerpt": "3 critical solutions for stopping Child Sexual Abuse Material",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The scope and scale of CSAM is staggering, but experts say there are solutions to preventing it.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Erin Saltman, president and CEO of the Tech Coalition, told Mashable in a statement. \"The expansion of the Tech Coalition's signal sharing program, Lantern, to financial institutions worldwide is a significant step to scale this collaborati",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Block shut down the accounts, banned the users, and reported them to authorities.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 79,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.58,
+        "rawScore": 47.58,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.325,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "fd4c8c27386782979d55": {
+      "storyId": "fd4c8c27386782979d55",
+      "url": "https://mashable.com/tech/dec-19-1minai-advanced-business-plan-lifetime-subscription",
+      "title": "Get a lifetime of ChatGPT, Claude, and Gemini in 1 app for $69.99",
+      "source": "Mashable AI",
+      "published": "2026-12-19T10:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "c6494c762870c384d5bf397a",
+      "bodyFingerprint": "8220151b6903f79883314a44",
+      "bodyCharacterCount": 2919,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T14:15:26.257Z",
+      "assessment": {
+        "centralEvent": "Get a lifetime of ChatGPT, Claude, and Gemini in 1 app for $69.99",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Up to 2 messages/day.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 33,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "7d29e0d96432db8308d7": {
+      "storyId": "7d29e0d96432db8308d7",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout",
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "source": "WIRED AI",
+      "published": "2026-12-19T13:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "e771bee9098f2514f461b55c",
+      "bodyFingerprint": "c75423e8d00bde6463632f62",
+      "bodyCharacterCount": 10533,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T14:15:26.269Z",
+      "assessment": {
+        "centralEvent": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "With millions of people’s personal information exposed and potentially breached as a result of the vulnerabilities, though, the situation raises broader questions about what should be done to protect impacted individuals who could be more v",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "With millions of people’s personal information exposed and potentially breached as a result of the vulnerabilities, though, the situation raises broader questions about what should be done to protect impacted individuals who could be more v",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 1,
+            "source": "body",
+            "excerpt": "In many cases, the weaknesses, which have all been fixed, also could have made it possible for an attacker to approve or deny visas or extend the duration of a traveler’s stay in a country.",
+            "matchedRule": "/\\b(?:patched|fixed|restored|recovered|reversible|quickly resolved)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "In many cases, the weaknesses, which have all been fixed, also could have made it possible for an attacker to approve or deny visas or extend the duration of a traveler’s stay in a country.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 54,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 49.09,
+        "rawScore": 49.09,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.4625,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 1,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "df4b4aa67c77b7799795": {
+      "storyId": "df4b4aa67c77b7799795",
+      "url": "https://mashable.com/tech/dec-19-askanymodel-ai-pro-plan-lifetime-subscription",
+      "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
+      "source": "Mashable AI",
+      "published": "2026-12-19T09:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2a29d92f0f22d63fa4f87e91",
+      "bodyFingerprint": "4cb0f7b24e17dff73e2e2865",
+      "bodyCharacterCount": 2654,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T14:15:26.275Z",
+      "assessment": {
+        "centralEvent": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Up to 2 messages/day.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 36,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4eb8f53ad7c2124b7a69": {
+      "storyId": "4eb8f53ad7c2124b7a69",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "source": "WIRED AI",
+      "published": "2026-12-19T11:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "07d77f7daa0708e04ff8fe3c",
+      "bodyFingerprint": "ee7c4984d00be0ae20afc4e3",
+      "bodyCharacterCount": 7642,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T14:15:26.300Z",
+      "assessment": {
+        "centralEvent": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "With AI verboten, humans in Herbert’s world decided to build what he called “mentats”—essentially, human computers who use special training to weigh risk, analyze data, and make recommendations.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "AI and cloud computing companies like Nvidia , SpaceX , Palantir , and even Google promise that their tools can speed up targeting, reduce collateral damage, and enhance intelligence gathering and analysis.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "In the film, the AI-powered tools of warfare that real-world militaries around the world are now implementing have already been outlawed for being too dangerous.",
+            "matchedRule": "/\\b(?:billions of people|across the world|around the world)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "But speed increases the opportunity for mistakes, which can result in anything from wasted munitions and redundant targeting (not optimal) to civilian deaths (rather horrific).",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 61,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.73,
+        "rawScore": 28.73,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.43,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-19T08:04:11.752Z"
+  "updatedAt": "2026-12-19T14:15:26.300Z"
 }
