@@ -477994,8 +477994,71 @@
           "vulnerability": 0
         }
       }
+    },
+    "873b011308bb553fcd82": {
+      "storyId": "873b011308bb553fcd82",
+      "url": "https://www.bbc.co.uk/news/articles/cq36g612n7d6o?at_campaign=rss&at_medium=RSS",
+      "title": "Pupils in NI use AI for work much less than global average, study finds",
+      "source": "BBC News AI",
+      "published": "2026-12-19T06:37:31.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "28fcd60204f069a03d333986",
+      "bodyFingerprint": "65a83e0d4a0b7b6a5f791d8e",
+      "bodyCharacterCount": 5335,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T08:04:11.752Z",
+      "assessment": {
+        "centralEvent": "Pupils in NI use AI for work much less than global average, study finds",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image source, Getty Images Image caption, Almost half of 15-year-olds in Northern Ireland said they never used AI for reading or writing homework By Robbie Meredith Education and arts correspondent, BBC News NI Published 1 hour ago Pupils i",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 21,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-19T02:15:44.342Z"
+  "updatedAt": "2026-12-19T08:04:11.752Z"
 }
