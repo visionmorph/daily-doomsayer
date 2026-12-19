@@ -479017,8 +479017,238 @@
           "vulnerability": 0
         }
       }
+    },
+    "2fba952ce84a9f9d2e69": {
+      "storyId": "2fba952ce84a9f9d2e69",
+      "url": "https://mashable.com/tech/google-ai-researcher-resigns-chernobyl",
+      "title": "Google AI lead resigns, calls for development slowdown to stop AI Chernobyl",
+      "source": "Mashable AI",
+      "published": "2026-12-19T16:10:26.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "5300b36fc05eac4ae12b70b8",
+      "bodyFingerprint": "41eb53a593af9d23b68cf590",
+      "bodyCharacterCount": 2948,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T18:33:40.704Z",
+      "assessment": {
+        "centralEvent": "Google AI lead resigns, calls for development slowdown to stop AI Chernobyl",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "He's moved to a position at an \"AI risk-evaluation\" company called Metr, which aligns with his belief that \"the whole industry is doing something very risky in broad daylight.\" Indeed, Nanda is not the only person ringing warning bells abou",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Experts have warned that AI companies are not fully prepared for rogue AI agents, and a few events, such as the OpenAI-Hugging Face hack earlier this year, have demonstrated the potential dangers of agentic AI.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 23,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.65,
+        "rawScore": 25.65,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "a077186f78fc98deaefc": {
+      "storyId": "a077186f78fc98deaefc",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "title": "The year AI got better, and the backlash got worse",
+      "source": "The Verge AI",
+      "published": "2026-12-19T15:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "155c810a50569f2272bd5e6b",
+      "bodyFingerprint": "df5264848d68d766d40a2290",
+      "bodyCharacterCount": 18023,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T18:33:40.758Z",
+      "assessment": {
+        "centralEvent": "The year AI got better, and the backlash got worse",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "I was on it way before ChatGPT ever came out, back when I was reporting on racist or sexist mortgage algorithms or credit card fraud algorithms and how they worked.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "So far his testimony has been pretty damning, according to the accounts of a lot of people.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Again, I’m going to see so many people making caveats here.",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Just to add to that, the amount of money pouring through the creator ecosystem from AI companies is out of control.",
+            "matchedRule": "/\\b(?:out of control|uncontrollable|control (?:was|has been) lost|escaped containment)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "So I had a good foundation for being able to understand how the technology worked back then, which meant I wasn’t totally flying by the seat of my pants when generative AI started coming out, because I had some understanding of the technolo",
+            "matchedRule": "/\\b(?:widespread and continuous|continuously occurring|every day|daily occurrence)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 636,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 49.39,
+        "rawScore": 49.39,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.49,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 2,
+          "reversibility": 0,
+          "containment": 4,
+          "recurrence": 4,
+          "vulnerability": 0
+        }
+      }
+    },
+    "86881e31d79885fe153f": {
+      "storyId": "86881e31d79885fe153f",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+      "source": "The Guardian AI",
+      "published": "2026-12-19T17:00:41.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "32e913f5576d17f8eabeca16",
+      "bodyFingerprint": "fd3c03f496ba8a8f7daa1120",
+      "bodyCharacterCount": 7710,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-19T18:33:40.770Z",
+      "assessment": {
+        "centralEvent": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "He added that companies such as Sophos were receiving approaches from hacked businesses who were struggling to find a cybersecurity company that had the capacity to help.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "It will go find it on its own.” Britain hit by more than 100 cyber-attacks a week, watchdog says Read more This month Microsoft revealed a flaw in IT systems called NemesIIS and within 24 hours 26 Sophos customers were affected.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Explore more on these topics Cybercrime AI (artificial intelligence) Hacking Internet Data and computer security Technology sector news Share Reuse this content More on this story More on this story Modelling agencies urge fashion brands to",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "AI products such as Artex, Cairn and Strix are turning a “single threat actor into an army of 100”, Levesque said.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 45,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.51,
+        "rawScore": 48.51,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.41,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-19T14:15:26.300Z"
+  "updatedAt": "2026-12-19T18:33:40.770Z"
 }
