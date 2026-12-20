@@ -479449,8 +479449,166 @@
           "vulnerability": 0
         }
       }
+    },
+    "7332be7512a5e5bfd804": {
+      "storyId": "7332be7512a5e5bfd804",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_campaign=rss&at_medium=RSS",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "source": "BBC News AI",
+      "published": "2026-12-20T00:40:33.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d51a2d03e51256aefc382a25",
+      "bodyFingerprint": "51701964640d28ec8620b53f",
+      "bodyCharacterCount": 6661,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-20T01:03:21.506Z",
+      "assessment": {
+        "centralEvent": "I asked an AI bot to make my phone calls. Here's what happened",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "This is why they're happening Published 1 day ago What is AI and how does it work?",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "As a direct response, US bank Wells Fargo has updated its terms and conditions to explicitly make customers responsible for any activity that bots do - either online or on the phone - as first reported by Wired , external . \"Any instruction",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 39,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.53,
+        "rawScore": 26.53,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.23,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9a58e6aa343e80cbc4a6": {
+      "storyId": "9a58e6aa343e80cbc4a6",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_campaign=rss&at_medium=RSS",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "source": "BBC News AI",
+      "published": "2026-12-19T23:05:29.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "5ce700de0933840f6113eec6",
+      "bodyFingerprint": "84c97680c3bbe26dd6934129",
+      "bodyCharacterCount": 12589,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-20T01:03:21.516Z",
+      "assessment": {
+        "centralEvent": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "For young people chasing their dreams, the pressure is intense.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image source, Lee Jin-woo/Instagram Image caption, Lee Jin-woo styled himself as a revision expert and even released a self-help book of study tips By Jake Kwon , Seoul correspondent and Leehyun Choi Published 1 hour ago Lee Jin-woo sold hi",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Help and support outside the UK can be found at Befrienders Worldwide , external .",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Image source, YEONMEDIA Image caption, Lee originally won a spot at Korea University, but switched to another top school pictured here - Seoul National University - to study dentistry With his sharp eyes and neat black hair, Lee claimed to ",
+            "matchedRule": "/\\b(?:repeated|recurring|ongoing pattern|pattern of|again and again)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 92,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 30.82,
+        "rawScore": 30.82,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.62,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 3,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-19T22:13:49.963Z"
+  "updatedAt": "2026-12-20T01:03:21.516Z"
 }
