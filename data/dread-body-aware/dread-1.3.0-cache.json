@@ -479962,8 +479962,474 @@
           "vulnerability": 0
         }
       }
+    },
+    "030052648d12f39bad95": {
+      "storyId": "030052648d12f39bad95",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "source": "TechCrunch AI",
+      "published": "2026-12-20T17:26:34.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "39d0c5e1b6911e1231d935fc",
+      "bodyFingerprint": "25f5a7caee78127dbc2c4942",
+      "bodyCharacterCount": 3436,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-20T18:28:32.341Z",
+      "assessment": {
+        "centralEvent": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "But if nothing else, his comments are a sign of how strongly the actor seems to feel about the subject, and of how the debate over AI safety — with its terminology like “guardrails” — has escaped the confines of Silicon Valley.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 20,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9fbc684402e294246fcf": {
+      "storyId": "9fbc684402e294246fcf",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "source": "TechCrunch AI",
+      "published": "2026-12-20T16:10:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "8901e910f75cc687753dcfe6",
+      "bodyFingerprint": "ab1b1ccf534a108b708e34cf",
+      "bodyCharacterCount": 5942,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-20T18:28:32.348Z",
+      "assessment": {
+        "centralEvent": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "That means Casado is constantly opening mysterous boxes arriving on his doorstep and installing whatever Grokbot bought according to its instructions.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 58,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "1b8007328170ee8c147f": {
+      "storyId": "1b8007328170ee8c147f",
+      "url": "https://mashable.com/tech/timothee-chalamet-snl-goodnights-ai-guardrails",
+      "title": "Timothée Chalamet used his SNL goodnights to ask for AI guardrails",
+      "source": "Mashable AI",
+      "published": "2026-12-20T15:00:21.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "757fd6a8e44dbf6a5363e5b6",
+      "bodyFingerprint": "342aaa51405c112faf0d705b",
+      "bodyCharacterCount": 2592,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-20T18:28:32.403Z",
+      "assessment": {
+        "centralEvent": "Timothée Chalamet used his SNL goodnights to ask for AI guardrails",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 7,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "c531a92e2f3325a6f787": {
+      "storyId": "c531a92e2f3325a6f787",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+      "source": "The Guardian AI",
+      "published": "2026-12-20T14:00:07.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4eb8b938dd662146964c742b",
+      "bodyFingerprint": "dfd8b872b4cc75944e22e76e",
+      "bodyCharacterCount": 6737,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-20T18:28:32.455Z",
+      "assessment": {
+        "centralEvent": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 3,
+            "source": "body",
+            "excerpt": "The possibility of a major cybersecurity breach, carried out with the help of powerful AI, is on everyone’s mind in the security industry: “I do think that there’s going to be a period in which we are going to have broad-impact cyber-events",
+            "matchedRule": "/\\b(?:major|widespread|severe)\\b.*\\b(?:outage|breach|disruption|harm|pollution|damage)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "“Yesterday morning, we got 45 new ones,” Stenberg said, “If we spent four hours each, that’s like four full work weeks in just one go.” Fixing the code isn’t always the most wanted or glorious job: “It’s a chore, like cleaning toilets,” Ste",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "body",
+            "excerpt": "In the year since then, the flood of valid-seeming bugs has been reported by multiple cybersecurity companies, as concerned maintainers see their time eaten up by hallucinated findings.",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 2,
+            "source": "body",
+            "excerpt": "‘The pace and workload of the vulnerability remediation is a problem.’ Photograph: Mike Ngo Photography/wwwintechchat.com View image in fullscreen ‘The pace and workload of the vulnerability remediation is a problem.’ Photograph: Mike Ngo P",
+            "matchedRule": "/\\b(?:substantial effort|costly recovery|rebuild|restore|remediation|months to recover)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Nextcloud, an open-source and self-hosted cloud storage company, stopped providing monetary bounties of any kind, while Google’s cybersecurity teams raised the bar in March 2026 for top-tier programs due to a massive surge in AI-generated r",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 46,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.51,
+        "rawScore": 68.51,
+        "band": "ALARMING",
+        "requestedBand": "DIRE",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.41,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "Dire requires strongly confirmed severe harm and at least two aggravating conditions."
+        ],
+        "factors": {
+          "harm": 3,
+          "certainty": 4,
+          "reach": 2,
+          "reversibility": 2,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8eb530568dbecf8eab5c": {
+      "storyId": "8eb530568dbecf8eab5c",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "source": "The Verge AI",
+      "published": "2026-12-20T11:59:15.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "130bc5afefa6c10f67f0932a",
+      "bodyFingerprint": "626907405e926ae34947cfb4",
+      "bodyCharacterCount": 7050,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-20T18:28:32.506Z",
+      "assessment": {
+        "centralEvent": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Dominic Preston Dec 2 Most Popular Most Popular OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics Of course AI can’t make GTA VI People are going viral turning GPT-6.3 Astra into a surveillance machine",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "summary",
+            "excerpt": "If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Under the institute’s rules , a proposed solution must be published and withstand at least two years of scrutiny before it can be considered for the prize, during which time it must have “received general acceptance in the global mathematic",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 39,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.63,
+        "rawScore": 47.63,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.33,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 3,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "851de14785ddd327691e": {
+      "storyId": "851de14785ddd327691e",
+      "url": "https://www.inc.com/dan-schawbel/cognitions-ceo-thinks-ai-could-run-a-company-better-than-humans-altman-isnt-so-sure/91457099",
+      "title": "Cognition’s CEO Thinks AI Could Run a Company Better Than Humans. Altman Isn’t So Sure",
+      "source": "Inc. AI",
+      "published": "2026-12-20T15:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b05b3351883531d3ba38d6fa",
+      "bodyFingerprint": "388d6444d18339b04892c91c",
+      "bodyCharacterCount": 60,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-20T18:28:32.508Z",
+      "assessment": {
+        "centralEvent": "Cognition’s CEO Thinks AI Could Run a Company Better Than Humans. Altman Isn’t So Sure",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 6,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "43c3ff335bb3e6fe84cf": {
+      "storyId": "43c3ff335bb3e6fe84cf",
+      "url": "https://techpolicy.press/four-states-sue-to-halt-high-risk-ai",
+      "title": "Four States Sue to Halt 'High-Risk AI'",
+      "source": "Tech Policy Press AI",
+      "published": "2026-12-20T16:27:16.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "3fc9ec12e57b970b9ad93d60",
+      "bodyFingerprint": "ec687fabfc896cfcbc778fa7",
+      "bodyCharacterCount": 13735,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-20T18:28:32.963Z",
+      "assessment": {
+        "centralEvent": "Four States Sue to Halt 'High-Risk AI'",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Many observers in Europe perceived the House Judiciary Committee’s work as “a McCarthy-style intimidation effort,” writes Michael Meyer-Resende , co-founder and executive director of Democracy Reporting International, who says the committee",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Viñals Musquera said litigation \"is not stopping social media regulation altogether,\" but it is pushing states toward narrower rules focused on \"very specific product features and harms.\" Looking ahead to 2027, Brennen said, \"This is going ",
+            "matchedRule": "/\\b(?:proposal|proposed|planned|considering|expects?|predicts?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Many observers in Europe perceived the House Judiciary Committee’s work as “a McCarthy-style intimidation effort,” writes Michael Meyer-Resende , co-founder and executive director of Democracy Reporting International, who says the committee",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 79,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.53,
+        "rawScore": 46.53,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.23,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-20T13:25:01.032Z"
+  "updatedAt": "2026-12-20T18:28:32.963Z"
 }
