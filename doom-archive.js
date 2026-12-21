@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-21T08:00:00.000Z",
+  "generatedAt": "2026-12-21T19:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-21",
@@ -17,11 +17,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 51.23
         },
         {
@@ -31,11 +31,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
           "peak": 50.16,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 50.16
         },
         {
@@ -45,11 +45,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 49.66
         },
         {
@@ -73,11 +73,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
           "peak": 49.39,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 49.39
         },
         {
@@ -87,11 +87,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 49.17
         },
         {
@@ -101,11 +101,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg",
           "peak": 49.17,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 49.17
         },
         {
@@ -115,26 +115,12 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
           "peak": 49.09,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 49.09
-        },
-        {
-          "storyId": "86881e31d79885fe153f",
-          "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-          "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-          "source": "The Guardian AI",
-          "image": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=800&dpr=2&s=none&crop=none",
-          "peak": 48.51,
-          "observations": 1,
-          "daysTracked": 1,
-          "peakDate": "2026-12-21",
-          "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
-          "average": 48.51
         },
         {
           "storyId": "c531a92e2f3325a6f787",
@@ -142,6 +128,20 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
           "source": "The Guardian AI",
           "image": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=800&dpr=2&s=none&crop=none",
+          "peak": 48.51,
+          "observations": 2,
+          "daysTracked": 1,
+          "peakDate": "2026-12-21",
+          "firstObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
+          "average": 48.51
+        },
+        {
+          "storyId": "86881e31d79885fe153f",
+          "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+          "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+          "source": "The Guardian AI",
+          "image": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=800&dpr=2&s=none&crop=none",
           "peak": 48.51,
           "observations": 1,
           "daysTracked": 1,
@@ -16549,11 +16549,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 51.23
         },
         {
@@ -16563,11 +16563,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
           "peak": 50.16,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 50.16
         },
         {
@@ -16577,11 +16577,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 49.66
         },
         {
@@ -16605,11 +16605,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
           "peak": 49.39,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 49.39
         },
         {
@@ -16619,11 +16619,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 49.17
         },
         {
@@ -16633,11 +16633,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg",
           "peak": 49.17,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 49.17
         },
         {
@@ -16647,26 +16647,12 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
           "peak": 49.09,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 49.09
-        },
-        {
-          "storyId": "86881e31d79885fe153f",
-          "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-          "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-          "source": "The Guardian AI",
-          "image": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=800&dpr=2&s=none&crop=none",
-          "peak": 48.51,
-          "observations": 1,
-          "daysTracked": 1,
-          "peakDate": "2026-12-21",
-          "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
-          "average": 48.51
         },
         {
           "storyId": "c531a92e2f3325a6f787",
@@ -16674,6 +16660,20 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
           "source": "The Guardian AI",
           "image": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=800&dpr=2&s=none&crop=none",
+          "peak": 48.51,
+          "observations": 2,
+          "daysTracked": 1,
+          "peakDate": "2026-12-21",
+          "firstObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
+          "average": 48.51
+        },
+        {
+          "storyId": "86881e31d79885fe153f",
+          "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+          "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+          "source": "The Guardian AI",
+          "image": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=800&dpr=2&s=none&crop=none",
           "peak": 48.51,
           "observations": 1,
           "daysTracked": 1,
@@ -19217,11 +19217,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 50,
+          "observations": 51,
           "daysTracked": 21,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 51.23
         },
         {
@@ -19259,11 +19259,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
           "peak": 50.16,
-          "observations": 9,
+          "observations": 10,
           "daysTracked": 3,
           "peakDate": "2026-12-19",
           "firstObservedAt": "2026-12-19T18:00:00.000Z",
-          "lastObservedAt": "2026-12-21T08:00:00.000Z",
+          "lastObservedAt": "2026-12-21T19:00:00.000Z",
           "average": 50.16
         },
         {
