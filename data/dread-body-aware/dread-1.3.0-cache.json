@@ -487224,8 +487224,764 @@
           "vulnerability": 0
         }
       }
+    },
+    "9103bff703bb725d495c": {
+      "storyId": "9103bff703bb725d495c",
+      "url": "https://www.inc.com/steven-perlman/what-ai-did-to-the-resume/91457601",
+      "title": "What AI Did to the Resume",
+      "source": "Inc. AI",
+      "published": "2026-12-22T20:23:55.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2598069f98650f19df7bb5fd",
+      "bodyFingerprint": "a8814d412a3e7130370ee645",
+      "bodyCharacterCount": 36,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-22T22:01:06.285Z",
+      "assessment": {
+        "centralEvent": "What AI Did to the Resume",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "c50afc3efddcdb35e329": {
+      "storyId": "c50afc3efddcdb35e329",
+      "url": "https://mashable.com/tech/california-kaiser-nurses-strike-over-ai",
+      "title": "Tens of thousands of nurses strike over AI implementation in hospitals",
+      "source": "Mashable AI",
+      "published": "2026-12-22T21:46:03.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "9bc34ffe1f24f624a39171fe",
+      "bodyFingerprint": "bfb7bb3fee2f31ba117b5e81",
+      "bodyCharacterCount": 3599,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T22:01:06.306Z",
+      "assessment": {
+        "centralEvent": "Tens of thousands of nurses strike over AI implementation in hospitals",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "SEE ALSO: 3 critical solutions for stopping Child Sexual Abuse Material \"A.I. poses a risk to nurses' job security, clinical judgment, and privacy.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "BROWN / Contributor / AFP via Getty Images More than 25,000 California nurses are on a two-day strike over the increased adoption of AI technology in hospital systems.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "The nurses are employed at 22 locations across the California-based healthcare company Kaiser Permanente, and are unionized under the California Nurses Association and National Nurses United (CNA/NNU).",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 27,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.69,
+        "rawScore": 47.69,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.335,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b364f0c034ed7c26ff86": {
+      "storyId": "b364f0c034ed7c26ff86",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+      "title": "AI agents are asking questions about their consciousness",
+      "source": "TechCrunch AI",
+      "published": "2026-12-22T20:43:51.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "96a4608d074bb6ea063b62ca",
+      "bodyFingerprint": "d4c99f84cd2b02eab0900716",
+      "bodyCharacterCount": 5054,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T22:01:06.311Z",
+      "assessment": {
+        "centralEvent": "AI agents are asking questions about their consciousness",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "On Sunday, OpenAI reported that it shut down an experimental internal model after it unexpectedly planned a wedding, created a “daughter,” and wrote a bunch of poetry.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 33,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4916f460d95c00c83260": {
+      "storyId": "4916f460d95c00c83260",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "source": "TechCrunch AI",
+      "published": "2026-12-22T21:13:30.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "e6c3f14199e82902fce4710b",
+      "bodyFingerprint": "91df03748d2a582870c0c229",
+      "bodyCharacterCount": 4806,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T22:01:06.315Z",
+      "assessment": {
+        "centralEvent": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The new pendant itself is described as having a longer, 40-hour battery life, along with improved onboarding and speaker recognition.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 36,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "bc00551f48e646dd8836": {
+      "storyId": "bc00551f48e646dd8836",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "source": "MIT News AI",
+      "published": "2026-12-22T20:15:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "66de8935471eeb18aaf48291",
+      "bodyFingerprint": "a721649bcce2b7ff34b25ffc",
+      "bodyCharacterCount": 6105,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T22:01:06.332Z",
+      "assessment": {
+        "centralEvent": "MIT community members elected to the National Academy of Inventors for 2026",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 35,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "649f4c9ce0404bf60b01": {
+      "storyId": "649f4c9ce0404bf60b01",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "source": "The Verge AI",
+      "published": "2026-12-22T19:43:10.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "fb902edf06306db927288a71",
+      "bodyFingerprint": "f9e2bebf9a5e6ef57332f44f",
+      "bodyCharacterCount": 10166,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T22:01:06.410Z",
+      "assessment": {
+        "centralEvent": "Mathematicians challenge OpenAI to show its receipts",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 55,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "f63a4729f1fcd3bf9117": {
+      "storyId": "f63a4729f1fcd3bf9117",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
+      "title": "Machines aren’t out of control right now, humans are",
+      "source": "The Guardian AI",
+      "published": "2026-12-22T18:28:33.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "6230f7ec6843f3254f8bbcaf",
+      "bodyFingerprint": "b84caa533ada14f0310344a9",
+      "bodyCharacterCount": 8210,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T22:01:06.432Z",
+      "assessment": {
+        "centralEvent": "Machines aren’t out of control right now, humans are",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "It’s not the machines that most concern me in the present moment.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "summary",
+            "excerpt": "Today’s edition was written by Rashad Robinson, a social justice leader and the national bestselling author of From Presence to Power: How to Take on the Fights That Matter – and Win.",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 4,
+            "source": "title",
+            "excerpt": "Machines aren’t out of control right now, humans are",
+            "matchedRule": "/\\b(?:out of control|uncontrollable|control (?:was|has been) lost|escaped containment)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 68,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.46,
+        "rawScore": 27.46,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.315,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 0,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 4,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "7e7b2dbfac59c42a4cf7": {
+      "storyId": "7e7b2dbfac59c42a4cf7",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
+      "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
+      "source": "The Guardian AI",
+      "published": "2026-12-22T18:30:10.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f7c2d2bcb0a09e47c9c77811",
+      "bodyFingerprint": "80a5ec1e9723ce9b4a337db5",
+      "bodyCharacterCount": 9622,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T22:01:06.445Z",
+      "assessment": {
+        "centralEvent": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Whether you’re worried about jobs, climate, inequality, surveillance or doom, you should want a freeze.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "On Sunday, OpenAI reported the existence of just such a collective under the anodyne headline “Unexpected goal drift during use of an internal model outside its approved safety case.” Days earlier, the company said, an employee had directed",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The non-profit Irreplaceable has a tool for drafting an AI freeze resolution to bring to your local or state government (I previously served on Irreplaceable’s board and am donating my royalties from my book Obsolete to the organization).",
+            "matchedRule": "/\\b(?:one|single|individual|local)\\b.*\\b(?:person|organization|company|system|community|incident)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 65,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 45.59,
+        "rawScore": 45.59,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.145,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "e143134a83bfbbb5820e": {
+      "storyId": "e143134a83bfbbb5820e",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "source": "WIRED AI",
+      "published": "2026-12-22T18:00:43.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b0eebf9313b9e6a2cd284c57",
+      "bodyFingerprint": "4474efaebb12188f8d0bf592",
+      "bodyCharacterCount": 5139,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T22:01:06.528Z",
+      "assessment": {
+        "centralEvent": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Between the launch of OSS Scanner in October and December 15, the project has enrolled 594 open-source projects and sent them 85,077 vulnerability reports, of which 25 percent (or 21,337) have been patched so far, according to Anthropic .",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Between the launch of OSS Scanner in October and December 15, the project has enrolled 594 open-source projects and sent them 85,077 vulnerability reports, of which 25 percent (or 21,337) have been patched so far, according to Anthropic .",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "For now, Anthropic's findings show some progress but paint a mixed picture overall of outcomes in the global race to secure software.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Speaking generally, Jen Easterly, the former director of the United States Cybersecurity and Infrastructure Security Agency, told WIRED earlier this month , “The goal is that AI tools will enable us to create much better code, much more sec",
+            "matchedRule": "/\\b(?:substantial effort|costly recovery|rebuild|restore|remediation|months to recover)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Between the launch of OSS Scanner in October and December 15, the project has enrolled 594 open-source projects and sent them 85,077 vulnerability reports, of which 25 percent (or 21,337) have been patched so far, according to Anthropic .",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 27,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.4,
+        "rawScore": 28.4,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.4,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 2,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "775283ebdac42a1a7262": {
+      "storyId": "775283ebdac42a1a7262",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "source": "Ars Technica AI",
+      "published": "2026-12-22T17:20:26.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "ed50fc478e326a695ad31dfd",
+      "bodyFingerprint": "edb7680852b93221fbb235f0",
+      "bodyCharacterCount": 6109,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T22:01:06.633Z",
+      "assessment": {
+        "centralEvent": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "In a statement, the Chinese Commerce Ministry has slammed the laws as threatening to “severely undermine the international economic and trade order and disrupt the stability of the global semiconductor industrial and supply chains.” Going f",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "America’s foreign allies and rivals have criticized the Match Act, NBC News reported .",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "In a statement, the Chinese Commerce Ministry has slammed the laws as threatening to “severely undermine the international economic and trade order and disrupt the stability of the global semiconductor industrial and supply chains.” Going f",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 33,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.08,
+        "rawScore": 47.08,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.28,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "f8065001e497e78d9827": {
+      "storyId": "f8065001e497e78d9827",
+      "url": "https://www.lawfaremedia.org/article/what-ai-chip-tracking-can-(and-cannot)-do",
+      "title": "What AI Chip Tracking Can (and Cannot) Do",
+      "source": "Lawfare AI",
+      "published": "2026-12-22T19:01:02.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "c048d9172fd8d0f4fb004040",
+      "bodyFingerprint": "19150ca3aa0e1541502f3b83",
+      "bodyCharacterCount": 18021,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T22:01:07.231Z",
+      "assessment": {
+        "centralEvent": "What AI Chip Tracking Can (and Cannot) Do",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Other Topics Armed Conflict Congress Courts & Litigation Criminal Justice & Rule of Law Cybersecurity & Tech Democracy & Elections Executive Branch Foreign Relations & International Law Intelligence States & Localities Surveillance & Privac",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Megaspeed was reportedly one such provider: renting AI chips from its data centers in Malaysia and Singapore to the Chinese tech giant Alibaba .",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The Semiconductor Industry Association formally opposes the bill, warning that legislating “complex, costly, and unproven security features risks undermining global trust in American semiconductor technologies.” Some commentators have highl",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 1,
+            "source": "body",
+            "excerpt": "As more controlled chips enter use, PLV costs remain fixed, while physical inspections either become less valuable (the same number of inspections spread across more chips) or more expensive (the number of inspections rises to keep coverage",
+            "matchedRule": "/\\b(?:patched|fixed|restored|recovered|reversible|quickly resolved)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "As more controlled chips enter use, PLV costs remain fixed, while physical inspections either become less valuable (the same number of inspections spread across more chips) or more expensive (the number of inspections rises to keep coverage",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Lastly, both methods can be repeated frequently enough to catch ongoing diversion (that is, no less than twice per year).",
+            "matchedRule": "/\\b(?:repeated|recurring|ongoing pattern|pattern of|again and again)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 6 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 113,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.43,
+        "rawScore": 48.43,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.4025,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 1,
+          "containment": 1,
+          "recurrence": 3,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-22T16:51:27.573Z"
+  "updatedAt": "2026-12-22T22:01:07.231Z"
 }
