@@ -483463,8 +483463,1446 @@
           "vulnerability": 0
         }
       }
+    },
+    "84ac775d6f8bbb1d0b69": {
+      "storyId": "84ac775d6f8bbb1d0b69",
+      "url": "https://www.politico.com/news/2026/12/21/timothee-chalamet-ai-snl-congress-01223644",
+      "title": "Timothée Chalamet’s call for AI guardrails catches Democrats’ attention",
+      "source": "POLITICO AI",
+      "published": "2026-12-21T23:44:58.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a3ff9d3520f0f41d7d432e0c",
+      "bodyFingerprint": "0a0165ad36b795c7125f7bae",
+      "bodyCharacterCount": 124,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-22T01:30:25.133Z",
+      "assessment": {
+        "centralEvent": "Timothée Chalamet’s call for AI guardrails catches Democrats’ attention",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 5,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "d6209d1f65a3c6151c11": {
+      "storyId": "d6209d1f65a3c6151c11",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+      "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+      "source": "The Guardian AI",
+      "published": "2026-12-22T00:01:48.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "02705078598d4f4e7b180550",
+      "bodyFingerprint": "4a41726be862b43c498f7fc2",
+      "bodyCharacterCount": 5270,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.154Z",
+      "assessment": {
+        "centralEvent": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "In a warning to ministers, the Institute for Public Policy Research (IPPR) said that in a worst-case scenario, AI companies based in the US could extract hundreds of millions of pounds in fees and charges from UK businesses without paying t",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Analysts at the IPPR have previously estimated that as many as 8 million jobs could be lost, especially from large firms that use AI to automate jobs previously carried out by white-collar workers.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Carsten Jung, the associate director at IPPR, said: “In the worst-case scenario, AI could deliver a double blow to Britain: millions of people losing their jobs and billions of pounds less to spend on our schools, hospitals and other public",
+            "matchedRule": "/\\b(?:millions|hundreds of thousands)\\b.*\\b(?:people|users|workers|patients|students|customers)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 30,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.68,
+        "rawScore": 27.68,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.335,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "aa140ca0ac26bc4af93f": {
+      "storyId": "aa140ca0ac26bc4af93f",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "source": "The Verge AI",
+      "published": "2026-12-21T23:05:26.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "fc26313dc90c53b9cbd6d333",
+      "bodyFingerprint": "32743028d80cf3af692f0463",
+      "bodyCharacterCount": 6246,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.163Z",
+      "assessment": {
+        "centralEvent": "Nvidia scandal propels Congress to crack down on chip exports",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "It’s not yet clear whether Trump will sign the package, and the White House did not immediately respond to a request for comment, but Congress appears to have the votes to override a veto.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 30,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "509b1981b9bef610c3c2": {
+      "storyId": "509b1981b9bef610c3c2",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "source": "The Guardian AI",
+      "published": "2026-12-21T21:56:24.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "294010267cc2bfa76cfdcf23",
+      "bodyFingerprint": "e1fc510a9f922d4f38d60074",
+      "bodyCharacterCount": 6666,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.179Z",
+      "assessment": {
+        "centralEvent": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "In advance of the vote, China warned that it would respond after accusing the US of an “abuse” of export controls and “overstretching the concept of national security”.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "It was unclear whether Donald Trump – who has threatened to veto legislation he dislikes from the forthcoming Democratic-controlled Congress due to be sworn in on 3 January – will sign the bill into law.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Lyle Goldstein, an international affairs fellow and China specialist at Brown University, warned it could presage a downturn in relations between Washington and Beijing, which he said had “stabilized” as a result of the encounters between t",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 35,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.53,
+        "rawScore": 46.53,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.23,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "7892ffd3400bb4309bb4": {
+      "storyId": "7892ffd3400bb4309bb4",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_campaign=rss&at_medium=RSS",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "source": "BBC News AI",
+      "published": "2026-12-21T23:02:47.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "3a9700555228ed2a75a8bc9f",
+      "bodyFingerprint": "9b50052b1fde49d0a11814de",
+      "bodyCharacterCount": 5991,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.188Z",
+      "assessment": {
+        "centralEvent": "Why Canada is asking citizens to keep cash on hand",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "It comes after a warning issued last week by the Canada Deposit Insurance Corporation (CDIC), a government corporation that protects savings up to a set limit if a bank fails, that its insurance does not cover losses resulting from fraud, t",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image source, Getty Images Image caption, Prime Minister Mark Carney says Canadians should keep \"a modest amount\" of cash on hand in case of temporary digital disruptions By Nadine Yousif Senior Canada reporter Published 2 hours ago Canada ",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Ottawa is proposing the creation of an international council on technology stability.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 32,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.18,
+        "rawScore": 48.18,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "53ec41a89046eac5fdb3": {
+      "storyId": "53ec41a89046eac5fdb3",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_campaign=rss&at_medium=RSS",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "source": "BBC News AI",
+      "published": "2026-12-21T22:52:24.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "6413454fdb74ce7a180566c3",
+      "bodyFingerprint": "0e1e63fbdcd467b335c12e42",
+      "bodyCharacterCount": 5365,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.196Z",
+      "assessment": {
+        "centralEvent": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The House passed the legislation on Monday in a 331-0 vote, a day after the Senate unanimously passed the package.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 32,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4c4137f7e110523a2af7": {
+      "storyId": "4c4137f7e110523a2af7",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "source": "TechCrunch AI",
+      "published": "2026-12-21T21:55:48.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "dd74a70c238bb553ba82c83d",
+      "bodyFingerprint": "daaa6a66b4114d6b56cfa2fa",
+      "bodyCharacterCount": 4949,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.217Z",
+      "assessment": {
+        "centralEvent": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The company reported in October that the backlog, known as commercial remaining performance obligations, had grown to $677 billion .",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 32,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "84fa61836dd1ca8c45b3": {
+      "storyId": "84fa61836dd1ca8c45b3",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "source": "TechCrunch AI",
+      "published": "2026-12-21T21:35:40.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "292fbc8e1b8610755ac8aa04",
+      "bodyFingerprint": "3ae25138ae52cdf4d6cf4ee9",
+      "bodyCharacterCount": 4765,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.239Z",
+      "assessment": {
+        "centralEvent": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "OpenAI released an updated cybersecurity-focused model Monday for select teams participating in its Daybreak Red program, a tier for vetted defenders, and said it’s relaxing some of the guardrails that have kept security professionals from ",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Organizations tasked with securing critical information have complained about the costs of dealing with these challenges, with JPMorgan CEO Jamie Dimon reportedly comparing paying AI companies for protection to “buying a fire extinguisher f",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Formerly, he was a senior reporter at Quartz, the global business news site, for more than a decade, and began his career as a political reporter in Washington, D.C.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“The rest of the economy should be able to use AI as a tool without paying an ever-increasing tax to protect itself from it as a weapon.” OpenAI also said it plans to add more organizations to Daybreak Blue, its lower-tier security partners",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 23,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.02,
+        "rawScore": 27.02,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.275,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "fb7af1fe1ae44862e29d": {
+      "storyId": "fb7af1fe1ae44862e29d",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "source": "WIRED AI",
+      "published": "2026-12-21T21:52:38.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "9727949d882114ab6f8f7ec9",
+      "bodyFingerprint": "f466e1e8492e751e67627af6",
+      "bodyCharacterCount": 7705,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.301Z",
+      "assessment": {
+        "centralEvent": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Under the new legislation, the Commerce Department would be required to share details with Congress about proposed deals to sell certain advanced AI chips to China at least 15 days before approving them.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 46,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8e8d83ed784b4698ac61": {
+      "storyId": "8e8d83ed784b4698ac61",
+      "url": "https://www.inc.com/chloe-aiello/timothee-chalamet-went-off-script-at-snl-to-make-a-blunt-plea-it-wasnt-a-joke/91458878",
+      "title": "Timothée Chalamet Went Off-Script at SNL to Make a Blunt Plea. It Wasn’t a Joke",
+      "source": "Inc. AI",
+      "published": "2026-12-21T21:32:24.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "9a0665a45b213d9af126a790",
+      "bodyFingerprint": "dc5d73f98a28a0098c33394e",
+      "bodyCharacterCount": 114,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-22T01:30:25.306Z",
+      "assessment": {
+        "centralEvent": "Timothée Chalamet Went Off-Script at SNL to Make a Blunt Plea. It Wasn’t a Joke",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "d467c41b8139c7c4a2dd": {
+      "storyId": "d467c41b8139c7c4a2dd",
+      "url": "https://mashable.com/tech/file-claim-apple-250-million-siri-settlement",
+      "title": "This is the last chance to file a claim in Apples $250 million Siri settlement",
+      "source": "Mashable AI",
+      "published": "2026-12-21T20:46:27.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "20045dbf62f37343fdbe606b",
+      "bodyFingerprint": "9bfdd827af516b67a3c48a76",
+      "bodyCharacterCount": 3660,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.351Z",
+      "assessment": {
+        "centralEvent": "This is the last chance to file a claim in Apples $250 million Siri settlement",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "21) is the last day to file a claim.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 27,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "751bba6a9fac67fb0559": {
+      "storyId": "751bba6a9fac67fb0559",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_campaign=rss&at_medium=RSS",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "source": "BBC News AI",
+      "published": "2026-12-21T20:46:23.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "8eac7e00ecc0491ff7f40c12",
+      "bodyFingerprint": "a47056a1aeb5f55167e6120e",
+      "bodyCharacterCount": 3975,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.360Z",
+      "assessment": {
+        "centralEvent": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Microsoft said the outage was a result of a \"latent software defect.\" Yet, Microsoft's recent issues appear to underlie Nadella's criticism.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "By Kali Hays Technology reporter Published 4 hours ago Satya Nadella has criticised the way companies developing the most advanced artificial intelligence (AI) models are creating problems and costs for various businesses.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The long-time Microsoft chief executive wrote on his personal blog that frontier AI labs, or companies focused solely on the development of AI tools, had essentially created a new global \"tax.\" As these companies frequently release new AI m",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The long-time Microsoft chief executive wrote on his personal blog that frontier AI labs, or companies focused solely on the development of AI tools, had essentially created a new global \"tax.\" As these companies frequently release new AI m",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 23,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 29.83,
+        "rawScore": 29.83,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.53,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "f680862713cb64f821de": {
+      "storyId": "f680862713cb64f821de",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "source": "Ars Technica AI",
+      "published": "2026-12-21T21:44:38.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "5a247964ca8c7720c45ac370",
+      "bodyFingerprint": "cf94dbc4e8cd8cf5454cb932",
+      "bodyCharacterCount": 3309,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.396Z",
+      "assessment": {
+        "centralEvent": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "According to Sensor Tower , a market intelligence firm, Strava’s global downloads grew 34 percent from January 1 through December 20, 2026, when compared to the same period in 2025.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 25,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ac92d9bcd184c0b24195": {
+      "storyId": "ac92d9bcd184c0b24195",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "source": "TechCrunch AI",
+      "published": "2026-12-21T20:14:47.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "500d3c834a1362d6b26f5e31",
+      "bodyFingerprint": "3a5fc09c8e3675ae98fbbc78",
+      "bodyCharacterCount": 5196,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.400Z",
+      "assessment": {
+        "centralEvent": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "The post, which was designed to market Google’s cloud services to publishers, attracted attention among the SEO community in particular, as it seemingly confirmed concerns about how AI Overviews and other AI search features have been impact",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 28,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "44039dc1bc021db58161": {
+      "storyId": "44039dc1bc021db58161",
+      "url": "https://www.inc.com/lucia-auerbach/micro1-100-million-dollars-openhands-acquisition/91458765",
+      "title": "Micro1 Is Buying OpenHands for $100 Million. The Real Prize Isn’t the Platform",
+      "source": "Inc. AI",
+      "published": "2026-12-21T19:54:25.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b8d85a8e0998333564d87740",
+      "bodyFingerprint": "9384ccdc92a434dcd9f662d6",
+      "bodyCharacterCount": 148,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-22T01:30:25.433Z",
+      "assessment": {
+        "centralEvent": "Micro1 Is Buying OpenHands for $100 Million. The Real Prize Isn’t the Platform",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": true,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "e38ddb4ae88d827ad1b5": {
+      "storyId": "e38ddb4ae88d827ad1b5",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "source": "Ars Technica AI",
+      "published": "2026-12-21T21:08:03.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a55c9e05e09454c7abefb5cf",
+      "bodyFingerprint": "ad21468ae86fbf6e84bd2c68",
+      "bodyCharacterCount": 11912,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.449Z",
+      "assessment": {
+        "centralEvent": "When AI can outthink us, what still makes humans special?",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "New heart disease guidelines change how doctors calculate risk—and how you can lower it 4.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "And that all gives us a very unique set of moral responsibilities to care for the rest of creation that AI [lacks].” Using these principles, Sullivan and her team have been working with AI developers on the one hand and with schools, profes",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "This is true even if the action may result in a second, unintended evil effect—the attacker’s death.",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Embodiment: Humans have bodies, and that is “not an accident, and it’s not something that has to be fixed by software.” A body lets us “know things about the world that software will never know, no matter how good robotics are.” Love: Emoti",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“AI models are going to be embedded in every single piece of software in our lives in a year’s time,” Sullivan told me.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 74,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.45,
+        "rawScore": 28.45,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.405,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 0,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 1,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "cafe35b9761efd5d14d5": {
+      "storyId": "cafe35b9761efd5d14d5",
+      "url": "https://www.inc.com/sam-blum/fake-websites-are-impersonating-skims-glossier-and-caraway-ai-is-making-it-worse/91457371",
+      "title": "Fake Websites Are Impersonating Skims, Glossier, and Caraway. AI Is Making It Worse",
+      "source": "Inc. AI",
+      "published": "2026-12-21T19:49:03.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "96c0e060a4eb8dde1f5fbd8b",
+      "bodyFingerprint": "8f7a4edf28708c620bbf6f5f",
+      "bodyCharacterCount": 176,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-22T01:30:25.462Z",
+      "assessment": {
+        "centralEvent": "Fake Websites Are Impersonating Skims, Glossier, and Caraway. AI Is Making It Worse",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 6,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "185177abc14da3a32160": {
+      "storyId": "185177abc14da3a32160",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "source": "TechCrunch AI",
+      "published": "2026-12-21T19:30:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2f3ed84a47b8415bbfd0c2a5",
+      "bodyFingerprint": "7f48c44e278379bcf70e1618",
+      "bodyCharacterCount": 3384,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.465Z",
+      "assessment": {
+        "centralEvent": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "According to Anthropic, the model “cross-referenced multiple data sources and iterated until the result matched the goal, designing optimized code systems robust enough to carry that complexity.” More broadly, the new artifact is expected t",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 21,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "48563e6cfd429872f555": {
+      "storyId": "48563e6cfd429872f555",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "source": "The Verge AI",
+      "published": "2026-12-21T19:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "cd02adbde425a665be3389fe",
+      "bodyFingerprint": "035edb7803492cba6f18731d",
+      "bodyCharacterCount": 6267,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.475Z",
+      "assessment": {
+        "centralEvent": "Anthropic debuts new models with controversial restrictions on AI research",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control.” But since the announcement, there’s been widespread criticism that Anthropic’s limits boil down to inten",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced ",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 1,
+            "source": "body",
+            "excerpt": "One Hacker News user wrote , “If an AI system is too dangerous to make available to the public, then it’s also too dangerous to use privately to develop its successor.” McCandlish addressed the speculation in Friday’s blog post: “We don’t t",
+            "matchedRule": "/\\b(?:one|single|individual|local)\\b.*\\b(?:person|organization|company|system|community|incident)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The company also said that since it was “starting out cautious,” some “harmless requests may be blocked” and that the company would narrow the safeguards over time as it did with Claude Fable 5.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 22,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.19,
+        "rawScore": 27.19,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.29,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "d42d0d9985170a223e89": {
+      "storyId": "d42d0d9985170a223e89",
+      "url": "https://www.inc.com/alexis-franzese/holiday-cards-ai-leadership/91458595",
+      "title": "Holiday Cards Mean More in an Age of AI. Smart Leaders Can Learn From Them",
+      "source": "Inc. AI",
+      "published": "2026-12-21T19:30:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "c6b72e867e0b4c57f0ba460c",
+      "bodyFingerprint": "6268cb0f95650f5b5d54e0cc",
+      "bodyCharacterCount": 86,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-22T01:30:25.483Z",
+      "assessment": {
+        "centralEvent": "Holiday Cards Mean More in an Age of AI. Smart Leaders Can Learn From Them",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "400b2fc5afa9f723ea37": {
+      "storyId": "400b2fc5afa9f723ea37",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "source": "Ars Technica AI",
+      "published": "2026-12-21T20:29:59.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4e291a4ad6ff6524a42a2f36",
+      "bodyFingerprint": "7cb47f8d8e108de62d16ab8f",
+      "bodyCharacterCount": 5770,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T01:30:25.573Z",
+      "assessment": {
+        "centralEvent": "Robots build solar farms as US solar power growth faces labor shortage",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "New heart disease guidelines change how doctors calculate risk—and how you can lower it 4.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Minimize to nav Total US solar power installations are expected to double in the next five years—and many companies",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "But safety is a major factor for solar installation robots working around people in uncontrolled field environments—a much bigger challenge than having industrial robotic arms or even humanoid robots operating in isolated work cells.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 37,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.52,
+        "rawScore": 27.52,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.32,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 2,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "872cbe43235c296ebb94": {
+      "storyId": "872cbe43235c296ebb94",
+      "url": "https://www.nature.com/articles/d41586-026-04177-7",
+      "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+      "source": "Nature AI News & Comment",
+      "published": "2026-12-21T00:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d0ddc6bd769bf89e3eb32037",
+      "bodyFingerprint": "57dfcf6ede8658000025cc93",
+      "bodyCharacterCount": 81,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-22T01:30:27.636Z",
+      "assessment": {
+        "centralEvent": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-21T19:02:13.616Z"
+  "updatedAt": "2026-12-22T01:30:27.636Z"
 }
