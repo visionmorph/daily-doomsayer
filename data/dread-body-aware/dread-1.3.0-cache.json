@@ -484901,8 +484901,341 @@
           "vulnerability": 0
         }
       }
+    },
+    "a4958c49bace5f8caef2": {
+      "storyId": "a4958c49bace5f8caef2",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+      "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+      "source": "The Guardian AI",
+      "published": "2026-12-22T03:55:45.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2b12a82764f387d3ab14f617",
+      "bodyFingerprint": "dd56551aa52924aeb13cdee0",
+      "bodyCharacterCount": 5337,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T08:59:18.609Z",
+      "assessment": {
+        "centralEvent": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "For the sake of national security, US lawmakers agree it’s critical that the US leads the AI race; and recent congressional hearings have exposed how advanced tech from Nvidia – the world’s biggest chip-maker – illegally made their way into",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "It is unclear if President Donald Trump will sign the bill into law, given last year he appeared to favour the easing of chip export restrictions to China.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The Dutch technology company ASML is a key player in global chip production, with China expected to account for about 20% of total sales in 2026, so any US enforced export restrictions would dent revenues.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 45,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.53,
+        "rawScore": 46.53,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.23,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "536cccf03e15a3b1b273": {
+      "storyId": "536cccf03e15a3b1b273",
+      "url": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+      "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+      "source": "The Guardian AI",
+      "published": "2026-12-22T07:00:57.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "e0b99513a6909bc162065427",
+      "bodyFingerprint": "cf50e0180757656f8ae6ba1d",
+      "bodyCharacterCount": 5849,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T08:59:18.707Z",
+      "assessment": {
+        "centralEvent": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "title",
+            "excerpt": "Dune is a warning about the dangers of artificial intelligence.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "The film’s lead actor Timothée Chalamet is certainly on board with the message, as his outburst on Saturday Night Live demonstrated.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Artificial intelligence did exist, once, in the Duniverse – but more than 10,000 years before the birth of Paul Atreides, it ran out of control and tried to destroy all of humanity.",
+            "matchedRule": "/\\b(?:out of control|uncontrollable|control (?:was|has been) lost|escaped containment)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 42,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.63,
+        "rawScore": 27.63,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.33,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 4,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "278bc9a12e0018fa2055": {
+      "storyId": "278bc9a12e0018fa2055",
+      "url": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
+      "title": "In This Challenge, We All Win",
+      "source": "EFF AI",
+      "published": "2026-12-22T08:06:07.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "1cb570a6ddbc0d5d6dc59b84",
+      "bodyFingerprint": "6e335e617bc30d10b27885e2",
+      "bodyCharacterCount": 2296,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T08:59:18.742Z",
+      "assessment": {
+        "centralEvent": "In This Challenge, We All Win",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": true,
+          "segmentCount": 41,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "bcf5e7e794f90bb77de4": {
+      "storyId": "bcf5e7e794f90bb77de4",
+      "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+      "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+      "source": "Sky News AI",
+      "published": "2026-12-22T01:29:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4cc65401be0aae1a73ac2a3c",
+      "bodyFingerprint": "003954546ec14030892560fc",
+      "bodyCharacterCount": 163,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-22T08:59:18.799Z",
+      "assessment": {
+        "centralEvent": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": true,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "5d26d3a7b02923578a5e": {
+      "storyId": "5d26d3a7b02923578a5e",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/data-leaked-cybersecurity-technology",
+      "title": "‘Your data has been leaked.’ Has it really? Just another day in our new tech hellscape, then | Imogen West-Knights",
+      "source": "The Guardian AI",
+      "published": "2026-12-22T07:00:59.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "21249e4dd0346b57302ea96e",
+      "bodyFingerprint": "b9b7d64be01ba7ede7fb1bb9",
+      "bodyCharacterCount": 6092,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-22T08:59:18.932Z",
+      "assessment": {
+        "centralEvent": "‘Your data has been leaked.’ Has it really? Just another day in our new tech hellscape, then | Imogen West-Knights",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "title",
+            "excerpt": "‘Your data has been leaked.’ Has it really?",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "His prognosis is that we should not expect the world to crumble, or AI-powered death rays to vaporise humanity.",
+            "matchedRule": "/\\b(?:proposal|proposed|planned|considering|expects?|predicts?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "In recent weeks there have been countless news stories about how AI is causing a worldwide cybersecurity crisis .",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "His prognosis is that we should not expect the world to crumble, or AI-powered death rays to vaporise humanity.",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 67,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.18,
+        "rawScore": 48.18,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-22T01:30:27.636Z"
+  "updatedAt": "2026-12-22T08:59:18.932Z"
 }
