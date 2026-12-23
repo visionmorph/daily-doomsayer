@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-23T17:00:00.000Z",
+  "generatedAt": "2026-12-23T23:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-23",
@@ -31,11 +31,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-23",
           "firstObservedAt": "2026-12-23T10:00:00.000Z",
-          "lastObservedAt": "2026-12-23T17:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
           "average": 51.23
         },
         {
@@ -45,11 +45,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Guardian AI",
           "image": "https://i.guim.co.uk/img/media/992a32285a1a0687ac1ea3d35fa8092a7e6d73e9/271_0_4335_3468/master/4335.jpg?width=800&dpr=2&s=none&crop=none",
           "peak": 50.49,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-23",
           "firstObservedAt": "2026-12-23T10:00:00.000Z",
-          "lastObservedAt": "2026-12-23T17:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
           "average": 50.49
         },
         {
@@ -67,17 +67,45 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "average": 50.33
         },
         {
+          "storyId": "8d7813c6a1420f5f1306",
+          "title": "How to Design Judicial Review of AI Shutdown Orders",
+          "url": "https://www.lawfaremedia.org/article/how-to-design-judicial-review-of-ai-shutdown-orders",
+          "source": "Lawfare AI",
+          "image": "",
+          "peak": 50.33,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-23",
+          "firstObservedAt": "2026-12-23T23:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
+          "average": 50.33
+        },
+        {
+          "storyId": "6b157c7757c3d78cfa8c",
+          "title": "No human in the loop",
+          "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+          "source": "The Verge AI",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "peak": 50.1,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-23",
+          "firstObservedAt": "2026-12-23T23:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
+          "average": 50.1
+        },
+        {
           "storyId": "035f724d84246441d440",
           "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
           "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-23",
           "firstObservedAt": "2026-12-23T10:00:00.000Z",
-          "lastObservedAt": "2026-12-23T17:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
           "average": 49.66
         },
         {
@@ -87,11 +115,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Rest of World AI",
           "image": "https://fastly.restofworld.org/uploads/2026/12/illo_ai_suicide_lawsuit_sketch.jpg?width=380&dpr=2&crop=16:9",
           "peak": 49.28,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-23",
           "firstObservedAt": "2026-12-23T10:00:00.000Z",
-          "lastObservedAt": "2026-12-23T17:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
           "average": 49.28
         },
         {
@@ -101,11 +129,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-23",
           "firstObservedAt": "2026-12-23T10:00:00.000Z",
-          "lastObservedAt": "2026-12-23T17:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
           "average": 49.17
         },
         {
@@ -115,40 +143,12 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
           "peak": 49.17,
-          "observations": 2,
+          "observations": 3,
           "daysTracked": 1,
           "peakDate": "2026-12-23",
           "firstObservedAt": "2026-12-23T10:00:00.000Z",
-          "lastObservedAt": "2026-12-23T17:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
           "average": 49.17
-        },
-        {
-          "storyId": "7d29e0d96432db8308d7",
-          "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-          "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-          "source": "WIRED AI",
-          "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
-          "peak": 49.09,
-          "observations": 1,
-          "daysTracked": 1,
-          "peakDate": "2026-12-23",
-          "firstObservedAt": "2026-12-23T10:00:00.000Z",
-          "lastObservedAt": "2026-12-23T10:00:00.000Z",
-          "average": 49.09
-        },
-        {
-          "storyId": "fb383719255ada27b9db",
-          "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
-          "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-          "source": "The Guardian AI",
-          "image": "https://i.guim.co.uk/img/media/bba2c4f6d8e15ada71c47d1078c83a3c8de2904e/227_0_5445_4358/master/5445.jpg?width=800&dpr=2&s=none&crop=none",
-          "peak": 48.51,
-          "observations": 2,
-          "daysTracked": 1,
-          "peakDate": "2026-12-23",
-          "firstObservedAt": "2026-12-23T10:00:00.000Z",
-          "lastObservedAt": "2026-12-23T17:00:00.000Z",
-          "average": 48.51
         }
       ]
     },
@@ -16853,11 +16853,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 9,
+          "observations": 10,
           "daysTracked": 3,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-23T17:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
           "average": 51.23
         },
         {
@@ -16867,11 +16867,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Guardian AI",
           "image": "https://i.guim.co.uk/img/media/992a32285a1a0687ac1ea3d35fa8092a7e6d73e9/271_0_4335_3468/master/4335.jpg?width=800&dpr=2&s=none&crop=none",
           "peak": 50.49,
-          "observations": 4,
+          "observations": 5,
           "daysTracked": 2,
           "peakDate": "2026-12-22",
           "firstObservedAt": "2026-12-22T22:00:00.000Z",
-          "lastObservedAt": "2026-12-23T17:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
           "average": 50.49
         },
         {
@@ -16889,6 +16889,20 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "average": 50.33
         },
         {
+          "storyId": "8d7813c6a1420f5f1306",
+          "title": "How to Design Judicial Review of AI Shutdown Orders",
+          "url": "https://www.lawfaremedia.org/article/how-to-design-judicial-review-of-ai-shutdown-orders",
+          "source": "Lawfare AI",
+          "image": "",
+          "peak": 50.33,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-23",
+          "firstObservedAt": "2026-12-23T23:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
+          "average": 50.33
+        },
+        {
           "storyId": "b90502634573b200514b",
           "title": "Our favorite Installer things of 2026",
           "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
@@ -16903,17 +16917,31 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "average": 50.16
         },
         {
+          "storyId": "6b157c7757c3d78cfa8c",
+          "title": "No human in the loop",
+          "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+          "source": "The Verge AI",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "peak": 50.1,
+          "observations": 1,
+          "daysTracked": 1,
+          "peakDate": "2026-12-23",
+          "firstObservedAt": "2026-12-23T23:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
+          "average": 50.1
+        },
+        {
           "storyId": "035f724d84246441d440",
           "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
           "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 9,
+          "observations": 10,
           "daysTracked": 3,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-23T17:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
           "average": 49.66
         },
         {
@@ -16943,34 +16971,6 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
           "lastObservedAt": "2026-12-22T16:00:00.000Z",
           "average": 49.39
-        },
-        {
-          "storyId": "80ff999334815f03e10c",
-          "title": "OpenAI faces first lawsuit over teen suicide outside the U.S.",
-          "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-          "source": "Rest of World AI",
-          "image": "https://fastly.restofworld.org/uploads/2026/12/illo_ai_suicide_lawsuit_sketch.jpg?width=380&dpr=2&crop=16:9",
-          "peak": 49.28,
-          "observations": 7,
-          "daysTracked": 3,
-          "peakDate": "2026-12-21",
-          "firstObservedAt": "2026-12-22T01:00:00.000Z",
-          "lastObservedAt": "2026-12-23T17:00:00.000Z",
-          "average": 49.28
-        },
-        {
-          "storyId": "4adb64342a587c8fe378",
-          "title": "Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project",
-          "url": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
-          "source": "404 Media AI",
-          "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
-          "peak": 49.17,
-          "observations": 9,
-          "daysTracked": 3,
-          "peakDate": "2026-12-21",
-          "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-23T17:00:00.000Z",
-          "average": 49.17
         }
       ]
     },
@@ -19521,11 +19521,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 58,
+          "observations": 59,
           "daysTracked": 23,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-23T17:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
           "average": 51.23
         },
         {
@@ -19549,11 +19549,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Guardian AI",
           "image": "https://i.guim.co.uk/img/media/992a32285a1a0687ac1ea3d35fa8092a7e6d73e9/271_0_4335_3468/master/4335.jpg?width=800&dpr=2&s=none&crop=none",
           "peak": 50.49,
-          "observations": 4,
+          "observations": 5,
           "daysTracked": 2,
           "peakDate": "2026-12-22",
           "firstObservedAt": "2026-12-22T22:00:00.000Z",
-          "lastObservedAt": "2026-12-23T17:00:00.000Z",
+          "lastObservedAt": "2026-12-23T23:00:00.000Z",
           "average": 50.49
         },
         {
