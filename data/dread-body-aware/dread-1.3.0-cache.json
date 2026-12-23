@@ -488222,8 +488222,302 @@
           "vulnerability": 0
         }
       }
+    },
+    "51640d0fe7d4928b0fca": {
+      "storyId": "51640d0fe7d4928b0fca",
+      "url": "https://mashable.com/tech/trump-ai-chip-export-restriction-bill-sign-law",
+      "title": "Trump hesitates to sign AI chip export bill: Well see.",
+      "source": "Mashable AI",
+      "published": "2026-12-23T07:57:08.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b70b9638c494718f1eae59d6",
+      "bodyFingerprint": "8f6ae327c8b6df1a3aafe8fe",
+      "bodyCharacterCount": 4551,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-23T10:11:29.993Z",
+      "assessment": {
+        "centralEvent": "Trump hesitates to sign AI chip export bill: Well see.",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Despite such limitations, Nvidia still reported quarterly revenue of $115.8 billion in Q3 2027 , a 20 percent increase from $96.2 billion in Q2 .",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 38,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "92cc124d0bad75936375": {
+      "storyId": "92cc124d0bad75936375",
+      "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place",
+      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+      "source": "WIRED AI",
+      "published": "2026-12-23T07:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "baaf3209de36a68dc757a435",
+      "bodyFingerprint": "28ceeba2f1bbed089f21b31c",
+      "bodyCharacterCount": 7498,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-23T10:11:30.034Z",
+      "assessment": {
+        "centralEvent": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“We need pressure for Russia to end the war,” he tells WIRED in an interview, “because without that, Russia will continue playing for time, even with the US .” US president Donald Trump closed last week’s G20 summit by defending his relatio",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Russia imports 17 percent of its alumina from the Russian-owned Aughinish Alumina refinery in Ireland, according to the Economic Security Council of Ukraine.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Make WIRED a preferred source in Google Topics Russia Vladimir Putin Ukraine Europe war national security artificial intelligence",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 45,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.59,
+        "rawScore": 26.59,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.235,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "26aed371adb3a54f82b7": {
+      "storyId": "26aed371adb3a54f82b7",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/2026-in-review-did-it-suck-massively-yes-were-there-good-bits-yes",
+      "title": "2026 in review – did it suck massively? Yes. Were there good bits? Yes! | First Dog on the Moon",
+      "source": "The Guardian AI",
+      "published": "2026-12-23T05:44:35.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "3bffcfe661d87e181635f753",
+      "bodyFingerprint": "6a039adc242c058bcc3fb0c5",
+      "bodyCharacterCount": 693,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-23T10:11:30.085Z",
+      "assessment": {
+        "centralEvent": "2026 in review – did it suck massively? Yes. Were there good bits? Yes! | First Dog on the Moon",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 9,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "aeb5d6bb846273db2b18": {
+      "storyId": "aeb5d6bb846273db2b18",
+      "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
+      "title": "Christmas turkeys: the 11 worst films released in 2026",
+      "source": "The Guardian AI",
+      "published": "2026-12-23T07:00:25.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "02e44ffd70e17f66ca6e3898",
+      "bodyFingerprint": "1a1dbb079419a6166ad2cc08",
+      "bodyCharacterCount": 6432,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-23T10:11:30.180Z",
+      "assessment": {
+        "centralEvent": "Christmas turkeys: the 11 worst films released in 2026",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 33,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b3605351a0ce22f4c3aa": {
+      "storyId": "b3605351a0ce22f4c3aa",
+      "url": "https://www.nature.com/articles/d41586-026-04157-x",
+      "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+      "source": "Nature AI News & Comment",
+      "published": "2026-12-23T00:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "aded3ad19c351be3f105ffa7",
+      "bodyFingerprint": "104dd3d4632884d24189de54",
+      "bodyCharacterCount": 83,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-23T10:11:30.679Z",
+      "assessment": {
+        "centralEvent": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-23T02:26:40.399Z"
+  "updatedAt": "2026-12-23T10:11:30.679Z"
 }
