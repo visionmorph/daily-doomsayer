@@ -490339,8 +490339,606 @@
           "vulnerability": 0
         }
       }
+    },
+    "0208a58fc16a16e23e64": {
+      "storyId": "0208a58fc16a16e23e64",
+      "url": "https://www.inc.com/brian-contreras/video-game-arcade-side-hustle-revenue-first-year-ai-infrastructure/91458561",
+      "title": "An Arcade Side Hustle Made Nearly $300,000 in Its First Year. Behind the Scenes, AI Kept Things Running",
+      "source": "Inc. AI",
+      "published": "2026-12-23T19:37:32.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "1ac20bfb23566d7fa59ff7dd",
+      "bodyFingerprint": "893b8ea84431defb3d6c54cd",
+      "bodyCharacterCount": 91,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-23T23:01:42.857Z",
+      "assessment": {
+        "centralEvent": "An Arcade Side Hustle Made Nearly $300,000 in Its First Year. Behind the Scenes, AI Kept Things Running",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "3408992e5b2e4afb15e1": {
+      "storyId": "3408992e5b2e4afb15e1",
+      "url": "https://www.inc.com/tom-mccarty/3-ways-im-investing-in-people-to-make-ai-pay-off-in-2027/91458897",
+      "title": "3 Ways I’m Investing in People to Make AI Pay Off in 2027",
+      "source": "Inc. AI",
+      "published": "2026-12-23T19:27:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "38fbae249faa0d0ba1c7ebfc",
+      "bodyFingerprint": "5defc818797a0dc101046f5b",
+      "bodyCharacterCount": 86,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-23T23:01:42.868Z",
+      "assessment": {
+        "centralEvent": "3 Ways I’m Investing in People to Make AI Pay Off in 2027",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "e6b031edacd42ec55fc4": {
+      "storyId": "e6b031edacd42ec55fc4",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "source": "TechCrunch AI",
+      "published": "2026-12-23T18:51:10.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2c0beb44298314bc58c7ea9a",
+      "bodyFingerprint": "845007399c7ac9373b2c9147",
+      "bodyCharacterCount": 6397,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-23T23:01:42.880Z",
+      "assessment": {
+        "centralEvent": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 30,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "d725068dc77236aefb9d": {
+      "storyId": "d725068dc77236aefb9d",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "source": "TechCrunch AI",
+      "published": "2026-12-23T22:19:38.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "13d8d5298068d3fb43e9c704",
+      "bodyFingerprint": "a18b946db3429c4757ad4c6d",
+      "bodyCharacterCount": 2949,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-23T23:01:42.885Z",
+      "assessment": {
+        "centralEvent": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Sign up for our waitlist Register Now Newsletters See More Subscribe for the industry’s biggest tech news Related AI Friend’s AI pendant now does errands — for a whopping $999 a month Sarah Perez 1 day ago AI AI agents are asking questions ",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": true,
+          "segmentCount": 14,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "353fa4bd54d16e51dd7a": {
+      "storyId": "353fa4bd54d16e51dd7a",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+      "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
+      "source": "EFF AI",
+      "published": "2026-12-23T17:50:27.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b274af5a072f4c8da7f2003a",
+      "bodyFingerprint": "b37f1a52fb94e977fc1b7f66",
+      "bodyCharacterCount": 5572,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-23T23:01:42.942Z",
+      "assessment": {
+        "centralEvent": "Meeting the Moment: A Secure Internet Is a Free Internet",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "We’ve seen days-long outages, the discovery of more critical security bugs than anyone knows what to do with, another round of compromised Android devices available for purchase at major retailers like Amazon, and zero-click spyware deliver",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 75,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 44,
+        "rawScore": 44,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "69c57e1308f137e8adfa": {
+      "storyId": "69c57e1308f137e8adfa",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
+      "title": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
+      "source": "The Guardian AI",
+      "published": "2026-12-23T17:56:11.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "412bd600fc9a46a8a3c0de04",
+      "bodyFingerprint": "7633e1408d57247dbf0396ac",
+      "bodyCharacterCount": 19,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-23T23:01:42.974Z",
+      "assessment": {
+        "centralEvent": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 1,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "576ea6697707df7b3ad5": {
+      "storyId": "576ea6697707df7b3ad5",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "source": "Ars Technica AI",
+      "published": "2026-12-23T18:30:32.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "987721840a6034cd6586e50e",
+      "bodyFingerprint": "1cff8069cb9408acd4af3ee6",
+      "bodyCharacterCount": 3853,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-23T23:01:43.037Z",
+      "assessment": {
+        "centralEvent": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "An 8-year-old Linux kernel flaw gives attackers root access 3.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 26,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 24,
+        "rawScore": 24,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "265dfdc65cad6d8c3bb3": {
+      "storyId": "265dfdc65cad6d8c3bb3",
+      "url": "https://mashable.com/tech/grammarly-expert-review-ai-feature-class-action-lawsuit-settlement",
+      "title": "Grammarly settles lawsuit over its unauthorized AI impersonation of experts",
+      "source": "Mashable AI",
+      "published": "2026-12-23T17:04:23.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b5dcc2fe973391178c97343a",
+      "bodyFingerprint": "13483efe48d59cdc33f02552",
+      "bodyCharacterCount": 3489,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-23T23:01:43.077Z",
+      "assessment": {
+        "centralEvent": "Grammarly settles lawsuit over its unauthorized AI impersonation of experts",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "According to the court filings, Grammarly had utilized around 279,000 expert names in the Expert Review feature.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 22,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8c559124acce8f6a44d5": {
+      "storyId": "8c559124acce8f6a44d5",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "source": "Ars Technica AI",
+      "published": "2026-12-23T17:22:03.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "50d44295abcffeee5e197cc4",
+      "bodyFingerprint": "01d61db617684a7f069bc510",
+      "bodyCharacterCount": 5795,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-23T23:01:43.110Z",
+      "assessment": {
+        "centralEvent": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "An analyst told CNBC that China could even tie license extension deadlines to US export-curb timelines, increasing pressure on lawmakers and the Trump administration.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Further, Congress restricted shipments of older chips, requiring 15 days’ notice and placing caps at half of US sales volumes.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Chip equipment makers may be screwed China dominates the rare earths market , accounting for 91 percent of global refined output of rare earths used in magnets in 2024, Reuters reported.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 43,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.18,
+        "rawScore": 28.18,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "90e114f9c1d155a5b191": {
+      "storyId": "90e114f9c1d155a5b191",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-23T17:27:40.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "60e669ae71ebd53ac2b38eec",
+      "bodyFingerprint": "33f46e2016c0d1819736cbc4",
+      "bodyCharacterCount": 8072,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-23T23:01:43.175Z",
+      "assessment": {
+        "centralEvent": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "7, 2025  Researchers have found special atomic patterns called quasicrystals in 3D-printed aluminum alloys.",
+            "matchedRule": "/\\b(?:investigation|researchers?|officials?|court|regulator)\\b.*\\b(?:found|concluded|reported|ruled)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 58,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-23T17:22:58.731Z"
+  "updatedAt": "2026-12-23T23:01:43.175Z"
 }
