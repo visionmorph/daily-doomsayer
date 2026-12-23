@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-22T22:00:00.000Z",
+  "generatedAt": "2026-12-23T02:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-22",
@@ -17,11 +17,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
           "peak": 51.48,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-22",
           "firstObservedAt": "2026-12-22T08:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 51.48
         },
         {
@@ -31,25 +31,25 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-22",
           "firstObservedAt": "2026-12-22T08:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 51.23
         },
         {
           "storyId": "b3a6388e89d6cddd91aa",
-          "title": "Trump set to meet Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
+          "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
           "source": "The Guardian AI",
-          "image": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=800&dpr=2&s=none&crop=none",
+          "image": "https://i.guim.co.uk/img/media/992a32285a1a0687ac1ea3d35fa8092a7e6d73e9/271_0_4335_3468/master/4335.jpg?width=800&dpr=2&s=none&crop=none",
           "peak": 50.49,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-22",
           "firstObservedAt": "2026-12-22T22:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 50.49
         },
         {
@@ -59,11 +59,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Guardian AI",
           "image": "https://i.guim.co.uk/img/media/807f20449a9b5c6201188506713d74cfb9f10c69/0_0_3000_2400/master/3000.jpg?width=800&dpr=2&s=none&crop=none",
           "peak": 50.33,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-22",
           "firstObservedAt": "2026-12-22T22:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 50.33
         },
         {
@@ -87,11 +87,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-22",
           "firstObservedAt": "2026-12-22T08:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 49.66
         },
         {
@@ -115,11 +115,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Rest of World AI",
           "image": "https://fastly.restofworld.org/uploads/2026/12/illo_ai_suicide_lawsuit_sketch.jpg?width=380&dpr=2&crop=16:9",
           "peak": 49.28,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-22",
           "firstObservedAt": "2026-12-22T08:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 49.28
         },
         {
@@ -129,11 +129,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-22",
           "firstObservedAt": "2026-12-22T08:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 49.17
         },
         {
@@ -143,11 +143,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
           "peak": 49.17,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-22",
           "firstObservedAt": "2026-12-22T08:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 49.17
         }
       ]
@@ -16694,11 +16694,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
           "peak": 51.48,
-          "observations": 4,
+          "observations": 5,
           "daysTracked": 2,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-22T01:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 51.48
         },
         {
@@ -16708,25 +16708,25 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 6,
+          "observations": 7,
           "daysTracked": 2,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 51.23
         },
         {
           "storyId": "b3a6388e89d6cddd91aa",
-          "title": "Trump set to meet Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
+          "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
           "source": "The Guardian AI",
-          "image": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=800&dpr=2&s=none&crop=none",
+          "image": "https://i.guim.co.uk/img/media/992a32285a1a0687ac1ea3d35fa8092a7e6d73e9/271_0_4335_3468/master/4335.jpg?width=800&dpr=2&s=none&crop=none",
           "peak": 50.49,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-22",
           "firstObservedAt": "2026-12-22T22:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 50.49
         },
         {
@@ -16736,11 +16736,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Guardian AI",
           "image": "https://i.guim.co.uk/img/media/807f20449a9b5c6201188506713d74cfb9f10c69/0_0_3000_2400/master/3000.jpg?width=800&dpr=2&s=none&crop=none",
           "peak": 50.33,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-22",
           "firstObservedAt": "2026-12-22T22:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 50.33
         },
         {
@@ -16764,11 +16764,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 6,
+          "observations": 7,
           "daysTracked": 2,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 49.66
         },
         {
@@ -16806,11 +16806,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Rest of World AI",
           "image": "https://fastly.restofworld.org/uploads/2026/12/illo_ai_suicide_lawsuit_sketch.jpg?width=380&dpr=2&crop=16:9",
           "peak": 49.28,
-          "observations": 4,
+          "observations": 5,
           "daysTracked": 2,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-22T01:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 49.28
         },
         {
@@ -16820,11 +16820,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 6,
+          "observations": 7,
           "daysTracked": 2,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-21T08:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 49.17
         }
       ]
@@ -19362,11 +19362,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
           "peak": 51.48,
-          "observations": 4,
+          "observations": 5,
           "daysTracked": 2,
           "peakDate": "2026-12-21",
           "firstObservedAt": "2026-12-22T01:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 51.48
         },
         {
@@ -19376,11 +19376,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01.jpg",
           "peak": 51.23,
-          "observations": 55,
+          "observations": 56,
           "daysTracked": 22,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 51.23
         },
         {
@@ -19399,16 +19399,16 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
         },
         {
           "storyId": "b3a6388e89d6cddd91aa",
-          "title": "Trump set to meet Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
+          "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
           "source": "The Guardian AI",
-          "image": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=800&dpr=2&s=none&crop=none",
+          "image": "https://i.guim.co.uk/img/media/992a32285a1a0687ac1ea3d35fa8092a7e6d73e9/271_0_4335_3468/master/4335.jpg?width=800&dpr=2&s=none&crop=none",
           "peak": 50.49,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-22",
           "firstObservedAt": "2026-12-22T22:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 50.49
         },
         {
@@ -19432,11 +19432,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Guardian AI",
           "image": "https://i.guim.co.uk/img/media/807f20449a9b5c6201188506713d74cfb9f10c69/0_0_3000_2400/master/3000.jpg?width=800&dpr=2&s=none&crop=none",
           "peak": 50.33,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-22",
           "firstObservedAt": "2026-12-22T22:00:00.000Z",
-          "lastObservedAt": "2026-12-22T22:00:00.000Z",
+          "lastObservedAt": "2026-12-23T02:00:00.000Z",
           "average": 50.33
         }
       ]
