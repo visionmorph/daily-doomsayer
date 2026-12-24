@@ -491176,8 +491176,594 @@
           "vulnerability": 0
         }
       }
+    },
+    "9d4dad2d67ef67f4117e": {
+      "storyId": "9d4dad2d67ef67f4117e",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content",
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "source": "WIRED AI",
+      "published": "2026-12-24T11:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "33c5c180637a702a234145a4",
+      "bodyFingerprint": "3b511a29eedefb8cf8b472ce",
+      "bodyCharacterCount": 8288,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T11:33:07.050Z",
+      "assessment": {
+        "centralEvent": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Comments Back to top Join the discussion Comments Back to top Expired/Tired/WIRED 2026 2026 Was the Year of ‘ Too Big to Fire ’ Rich People Can’t Buy Elections Like They Used To Why People Hate Data Centers This Time Around ‘ Pervert Glasse",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "In the video , which looked like it was shot in the style of a low-budget 1970s television special, Rumpelstiltskin brings his finger to his lips before doing a little soft-shoe to Riff Raff’s “Tip Toe Wing in My Jawwdinz.” The clip had all",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Presumably, many people knew by then that it was computer-generated; in at least some corners of the internet, it didn’t matter.",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 49,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.64,
+        "rawScore": 46.64,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.24,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 3,
+          "reach": 2,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "3c86b8117b36b42167a3": {
+      "storyId": "3c86b8117b36b42167a3",
+      "url": "https://www.inc.com/sneha-saigal/hinges-ceo-gives-employees-3-hours-every-tuesday-to-do-something-most-bosses-wont/91458809",
+      "title": "Hinge’s CEO Gives Employees 3 Hours Every Tuesday to Do Something Most Bosses Won’t",
+      "source": "Inc. AI",
+      "published": "2026-12-24T10:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4852ff8d861ab8892514a8f3",
+      "bodyFingerprint": "f89920f5554ce2f97cb38850",
+      "bodyCharacterCount": 244,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-24T11:33:07.054Z",
+      "assessment": {
+        "centralEvent": "Hinge’s CEO Gives Employees 3 Hours Every Tuesday to Do Something Most Bosses Won’t",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "title",
+            "excerpt": "Hinge’s CEO Gives Employees 3 Hours Every Tuesday to Do Something Most Bosses Won’t",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 5,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "70b6a6367853d148c515": {
+      "storyId": "70b6a6367853d148c515",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "source": "The Verge AI",
+      "published": "2026-12-24T10:50:37.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "7c5c860bd577a9b1a0dfcd87",
+      "bodyFingerprint": "a716c85bc3f7a59793ef5993",
+      "bodyCharacterCount": 3541,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T11:33:07.063Z",
+      "assessment": {
+        "centralEvent": "OpenAI resumes testing model that wrote poetry and held a wedding",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "These actions circumvented multiple layers of security and monitoring required by the approved safety case.” The company says that it considers this “an internal security incident,” and that while EIM-1 had some internet access, there’s no ",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 14,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "84753ed3f2f6c64f0bc7": {
+      "storyId": "84753ed3f2f6c64f0bc7",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion",
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "source": "WIRED AI",
+      "published": "2026-12-24T11:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "9333a8957301345f85297ab2",
+      "bodyFingerprint": "b67de609290cab41c30d1179",
+      "bodyCharacterCount": 7757,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T11:33:07.072Z",
+      "assessment": {
+        "centralEvent": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Comments Back to top Join the discussion Comments Back to top Expired/Tired/WIRED 2026 2026 Was the Year of ‘ Too Big to Fire ’ Rich People Can’t Buy Elections Like They Used To Why People Hate Data Centers This Time Around ‘ Pervert Glasse",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "Tech bros, it seems, are yearning for something bigger.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“He’s saying, ‘Hey, some of the problems in your life cannot be fixed by software.’ Loneliness, grief—there will never be an app for that.",
+            "matchedRule": "/\\b(?:patched|fixed|restored|recovered|reversible|quickly resolved)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“He’s saying, ‘Hey, some of the problems in your life cannot be fixed by software.’ Loneliness, grief—there will never be an app for that.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 62,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 45.46,
+        "rawScore": 45.46,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.1325,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 1,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "908361410b181ad8c00b": {
+      "storyId": "908361410b181ad8c00b",
+      "url": "https://www.inc.com/nick-hobson/a-city-in-prague-asked-kindergarteners-to-design-its-christmas-decor-san-francisco-used-ai-guess-which-1-got-roasted/91457079",
+      "title": "A City in Prague Asked Kindergarteners to Design Its Christmas Decor. San Francisco Used AI. Guess Which 1 Got Roasted",
+      "source": "Inc. AI",
+      "published": "2026-12-24T09:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a2f8a0a4ef8577f1af7d61cb",
+      "bodyFingerprint": "334e8f8e6368b8ae929c662d",
+      "bodyCharacterCount": 204,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-24T11:33:07.104Z",
+      "assessment": {
+        "centralEvent": "A City in Prague Asked Kindergarteners to Design Its Christmas Decor. San Francisco Used AI. Guess Which 1 Got Roasted",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 7,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "769478dc8c533c7e96a5": {
+      "storyId": "769478dc8c533c7e96a5",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+      "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+      "source": "The Guardian AI",
+      "published": "2026-12-24T07:00:54.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "8f5a05e7987ea733f3f8ed67",
+      "bodyFingerprint": "4e37f0cb314262bf55bf3d65",
+      "bodyCharacterCount": 7168,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T11:33:07.130Z",
+      "assessment": {
+        "centralEvent": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "From large institutions such as the National Archives, the National Library of Wales and the Wellcome Collection to regional record offices, these institutions say bot activity is putting pressure on their cash-strapped facilities, threaten",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "View image in fullscreen The Wellcome Collection experienced 2.5m requests from a single crawler bot over four days.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "The National Archives building in Kew, London.",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "View image in fullscreen The Wellcome Collection experienced 2.5m requests from a single crawler bot over four days.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 51,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.02,
+        "rawScore": 28.02,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.365,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "57c2fe804410542cae27": {
+      "storyId": "57c2fe804410542cae27",
+      "url": "https://www.theguardian.com/news/video/2026/dec/24/2026-from-inside-the-newsroom-with-editor-in-chief-katharine-viner",
+      "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
+      "source": "The Guardian AI",
+      "published": "2026-12-24T09:00:03.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a153b478499cf1fcc27dbe8a",
+      "bodyFingerprint": "357b1fb6bd82771782203a15",
+      "bodyCharacterCount": 661,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T11:33:07.133Z",
+      "assessment": {
+        "centralEvent": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 5,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "d8e4833055b84d525931": {
+      "storyId": "d8e4833055b84d525931",
+      "url": "https://www.politico.com/news/2026/12/24/catholic-church-ai-colleges-hospitals-01221063",
+      "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
+      "source": "POLITICO AI",
+      "published": "2026-12-24T10:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d48f9a7219f2462946857961",
+      "bodyFingerprint": "537d9ca9362f5945eabde39b",
+      "bodyCharacterCount": 131,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-24T11:33:07.134Z",
+      "assessment": {
+        "centralEvent": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "d3cd5d84a6bbe43a66c5": {
+      "storyId": "d3cd5d84a6bbe43a66c5",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "source": "TechCrunch AI",
+      "published": "2026-12-23T18:12:10.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "cda9cced240c8e29d9386ed8",
+      "bodyFingerprint": "1650e4d0daf0cc62c07b42de",
+      "bodyCharacterCount": 2213,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T11:33:07.213Z",
+      "assessment": {
+        "centralEvent": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Lucas Ropek 2 days ago Latest in Security In Brief Palo Alto Networks to acquire Terra Security to tackle AI security threats Zack Whittaker 17 hours ago Security Cloudflare reports 3,000% jump in cyberattack response calls in December as A",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Sign up for our waitlist Register Now Newsletters See More Subscribe for the industry’s biggest tech news Related AI Inside Anthropic, AI agents run the show and humans try to catch up Tim Fernholz 17 hours ago AI Friend’s AI pendant now do",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Lucas Ropek 2 days ago Latest in Security In Brief Palo Alto Networks to acquire Terra Security to tackle AI security threats Zack Whittaker 17 hours ago Security Cloudflare reports 3,000% jump in cyberattack response calls in December as A",
+            "matchedRule": "/\\b(?:millions|hundreds of thousands)\\b.*\\b(?:people|users|workers|patients|students|customers)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 11,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.69,
+        "rawScore": 47.69,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.335,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-24T03:19:46.457Z"
+  "updatedAt": "2026-12-24T11:33:07.213Z"
 }
