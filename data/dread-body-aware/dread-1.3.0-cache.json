@@ -490937,8 +490937,247 @@
           "vulnerability": 0
         }
       }
+    },
+    "3acd5ad554fc2112c07e": {
+      "storyId": "3acd5ad554fc2112c07e",
+      "url": "https://www.theguardian.com/global/video/2026/dec/24/what-is-yotpo-and-what-was-accessed-video",
+      "title": "What is Yotpo and what was accessed? - video",
+      "source": "The Guardian AI",
+      "published": "2026-12-23T23:40:59.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "8cdf2bdb9b3d26036f1b3bb2",
+      "bodyFingerprint": "df90af5b75b72fce9bdb74e6",
+      "bodyCharacterCount": 581,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T03:19:46.439Z",
+      "assessment": {
+        "centralEvent": "What is Yotpo and what was accessed? - video",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 7,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "03a881948c9367fbbc90": {
+      "storyId": "03a881948c9367fbbc90",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/24/christmas-events-letting-go-control-virginia-trioli-comment",
+      "title": "This year I’m letting go: Christmas will be made by others, and I will merely be another guest at the table | Virginia Trioli",
+      "source": "The Guardian AI",
+      "published": "2026-12-23T23:34:05.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "31149ad4a5573d2a66af74b6",
+      "bodyFingerprint": "6749dd3c78932e8ea7a42030",
+      "bodyCharacterCount": 4419,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T03:19:46.449Z",
+      "assessment": {
+        "centralEvent": "This year I’m letting go: Christmas will be made by others, and I will merely be another guest at the table | Virginia Trioli",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "It was the year that circumstance had brought three large family Christmas events to our house, and despite – or maybe because of – my insane hours as a morning TV host (a 2.30am alarm, a five-day week), I had decided that everything was go",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 36,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6020d43a8232e875ea46": {
+      "storyId": "6020d43a8232e875ea46",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/24/how-the-guardian-reported-2026-podcast",
+      "title": "How the Guardian reported 2026 – podcast",
+      "source": "The Guardian AI",
+      "published": "2026-12-24T03:00:49.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "6161f6b976ae58126aab6e31",
+      "bodyFingerprint": "1476504517ffc5d9020a003a",
+      "bodyCharacterCount": 730,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T03:19:46.452Z",
+      "assessment": {
+        "centralEvent": "How the Guardian reported 2026 – podcast",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "title",
+            "excerpt": "How the Guardian reported 2026 – podcast",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 6,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "a54c0f4838659bd51a96": {
+      "storyId": "a54c0f4838659bd51a96",
+      "url": "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation",
+      "title": "Altman says AI models now smarter than people in important ways, calls for regulation",
+      "source": "Mashable AI",
+      "published": "2026-12-24T01:38:15.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "1d4ab6bfc132dd9b6c464b58",
+      "bodyFingerprint": "afc77741e222588f8cc43981",
+      "bodyCharacterCount": 4197,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T03:19:46.457Z",
+      "assessment": {
+        "centralEvent": "Altman says AI models now smarter than people in important ways, calls for regulation",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Related Stories Sam Altman wants all the world's RAM to himself, and the memes are hilarious OpenAI IPO will not take place in 2026, Sam Altman says Jensen Huang will attend CES 2027 following Nvidia scandal Don't worry, 'Artificial's unset",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 22,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-23T23:01:43.175Z"
+  "updatedAt": "2026-12-24T03:19:46.457Z"
 }
