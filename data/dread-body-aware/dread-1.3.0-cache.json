@@ -491762,8 +491762,1036 @@
           "vulnerability": 0
         }
       }
+    },
+    "a5cd8b4c35bb8569ebfe": {
+      "storyId": "a5cd8b4c35bb8569ebfe",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "source": "MIT News AI",
+      "published": "2026-12-24T16:40:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2621eb17f36ba6883c05b3d9",
+      "bodyFingerprint": "d88867e7e56344bb3c4a3816",
+      "bodyCharacterCount": 8745,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T18:48:35.476Z",
+      "assessment": {
+        "centralEvent": "MIT at COP31: Progress beyond the negotiating table",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Share this news article on: X Facebook LinkedIn Reddit Print Related Links Global Climate Policy Project (GCPP) at MIT and Harvard University Center for Energy and Environmental Policy Research Climate Policy Center (CPC) MIT Climate Projec",
+            "matchedRule": "/\\b(?:material harm|meaningful harm|significant disruption|financial loss|pollution)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“Emerging coalitions around carbon pricing, electrification, and technology deployment offer new pathways for global climate action — and significant opportunities for MIT research to help shape that progress.” Other positive outcomes of CO",
+            "matchedRule": "/\\b(?:proposal|proposed|planned|considering|expects?|predicts?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Looking ahead to Africa and a fresh lens The 2027 COP32 conference will be held in Addis Ababa, Ethiopia, birthplace of coffee and the permanent seat of the African Union.",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 36,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.18,
+        "rawScore": 48.18,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "3a72219d3dbc15acd3c9": {
+      "storyId": "3a72219d3dbc15acd3c9",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "source": "The Verge AI",
+      "published": "2026-12-24T18:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b888430d95c6f625c87ee2a7",
+      "bodyFingerprint": "aeddce82a939296157cbe178",
+      "bodyCharacterCount": 6468,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T18:48:35.489Z",
+      "assessment": {
+        "centralEvent": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Lyu tells me the R1 should now get “30 to 40 hours” of standby time, a marked step up from the meager six it managed at launch.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 36,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "02121c2cbe8f3e292408": {
+      "storyId": "02121c2cbe8f3e292408",
+      "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+      "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+      "source": "The Guardian AI",
+      "published": "2026-12-24T17:00:28.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d17ee11407dcec7280b437ff",
+      "bodyFingerprint": "739928af72ac43b7add84b64",
+      "bodyCharacterCount": 5971,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T18:48:35.494Z",
+      "assessment": {
+        "centralEvent": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "title",
+            "excerpt": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Work by Mental Health UK found that many users reported meaningful benefits from AI chatbot conversations, but some felt their interactions had been harmful.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "body",
+            "excerpt": "We need to help the public take charge of AI.” The mass adoption of AI chatbots has brought clear benefits for many people, but there are concerns the tools can reinforce delusional beliefs and contribute to a range of disorders from anxiet",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 40,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.09,
+        "rawScore": 26.09,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.19,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 2,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "f04b1baec72bcfd8c214": {
+      "storyId": "f04b1baec72bcfd8c214",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+      "title": "Why tech made us feel insane this year",
+      "source": "TechCrunch AI",
+      "published": "2026-12-24T16:01:28.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "71f1aa120047a8f61c122ade",
+      "bodyFingerprint": "cfa1da5953d796011a53a8e2",
+      "bodyCharacterCount": 7293,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T18:48:35.503Z",
+      "assessment": {
+        "centralEvent": "Why tech made us feel insane this year",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "There was the “ Hugging Face Incident ,” in which OpenAI’s AI models broke out of a test and hacked into the AI company Hugging Face.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 44,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 44,
+        "rawScore": 44,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "eb53c6d322f259b6d170": {
+      "storyId": "eb53c6d322f259b6d170",
+      "url": "https://www.inc.com/dan-schawbel/nearly-4-in-5-workers-would-give-ai-more-of-their-jobs-if-they-could-watch-it-work/91459435",
+      "title": "Nearly 4 in 5 Workers Would Give AI More of Their Jobs If They Could Watch It Work",
+      "source": "Inc. AI",
+      "published": "2026-12-24T16:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "df4ec64d1f0d2c4f71c0dbdd",
+      "bodyFingerprint": "6880363872c2f9a2ca20f4c6",
+      "bodyCharacterCount": 50,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-24T18:48:35.514Z",
+      "assessment": {
+        "centralEvent": "Nearly 4 in 5 Workers Would Give AI More of Their Jobs If They Could Watch It Work",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "a1170d1f891dc653dfa3": {
+      "storyId": "a1170d1f891dc653dfa3",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell",
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "source": "404 Media AI",
+      "published": "2026-12-24T14:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "5e1ee1acb8a72a4fae922809",
+      "bodyFingerprint": "ecd2bf578a5245d15ece24d7",
+      "bodyCharacterCount": 7808,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T18:48:35.525Z",
+      "assessment": {
+        "centralEvent": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "But the viral videos were taken by other Instagram accounts and were posted to Instagram as a warning about the dangers of AI rather than as actual marketing.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "For advertisers, the models will power image generation in Meta Advantage+ creative and video generation in Ads Creative Studio , helping turn ideas and creative insights into high-quality campaigns faster.” Meta Advantage+, as I’ve reporte",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Within a day the post had over 100,000 views, and nearly every reply wanted to know how I made them.” Kapoor describes himself on X as “aimaxxing as a marketer.” His post highlights a version of a phenomenon we’ve been seeing for the last y",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Each ad came from a single text prompt in Meta’s Muse Video 2, with no character sheet and no reference photo.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 58,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.42,
+        "rawScore": 26.42,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.22,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 2,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "a185b8617d7474100070": {
+      "storyId": "a185b8617d7474100070",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "source": "TechCrunch AI",
+      "published": "2026-12-24T15:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "20d8ec3a85a4fa1811f73346",
+      "bodyFingerprint": "1ece4c1c29c1513248cbccbd",
+      "bodyCharacterCount": 3625,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T18:48:35.541Z",
+      "assessment": {
+        "centralEvent": "Popular to-do app Things now works with ChatGPT and Claude",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 29,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "5e1508a319a5e941ef3a": {
+      "storyId": "5e1508a319a5e941ef3a",
+      "url": "https://www.inc.com/jason-aten/anthropic-just-released-2-new-versions-of-claude-heres-which-one-you-should-actually-use/91460296",
+      "title": "Anthropic Just Released 2 New Versions of Claude. Here’s Which One You Should Actually Use",
+      "source": "Inc. AI",
+      "published": "2026-12-24T13:54:18.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "de79ab9fc1182642c61c476f",
+      "bodyFingerprint": "cace3068043fcdd6f3f63f01",
+      "bodyCharacterCount": 92,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-24T18:48:35.543Z",
+      "assessment": {
+        "centralEvent": "Anthropic Just Released 2 New Versions of Claude. Here’s Which One You Should Actually Use",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 6,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ff5916f3f10f8bc159f0": {
+      "storyId": "ff5916f3f10f8bc159f0",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_campaign=rss&at_medium=RSS",
+      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "source": "BBC News AI",
+      "published": "2026-12-24T13:56:24.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "917ef2f11e25a0763e8f2865",
+      "bodyFingerprint": "e4e35f11b88cfdbfb048e784",
+      "bodyCharacterCount": 18021,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T18:48:35.552Z",
+      "assessment": {
+        "centralEvent": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "What a strange season Chelsea are having and, as I've said before, if they stay in mid-table then at some point Alonso has to come under pressure.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Published 4 hours ago It's panto season so it seems a good time to talk about Manchester United 's defence, especially with Mauricio Pochettino's side bottom of the Premier League at Christmas.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Everything Everything's latest single, Rubber God, is out now.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 133,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.53,
+        "rawScore": 26.53,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.23,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "245a1cb916becfe2f20a": {
+      "storyId": "245a1cb916becfe2f20a",
+      "url": "https://www.inc.com/jason-makevich/my-insurer-never-asked-about-ai-so-i-did/91460123",
+      "title": "My Insurer Never Asked About AI. So I Did",
+      "source": "Inc. AI",
+      "published": "2026-12-24T13:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "affa890a7170dcc5257e9e63",
+      "bodyFingerprint": "ee0561ad81e7af7679d4f360",
+      "bodyCharacterCount": 79,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-24T18:48:35.553Z",
+      "assessment": {
+        "centralEvent": "My Insurer Never Asked About AI. So I Did",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "I learned that hacked businesses tend to get sympathy, but AI mistakes may not.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 24,
+        "rawScore": 24,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "82d3a79dd2bc06d71683": {
+      "storyId": "82d3a79dd2bc06d71683",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "source": "The Verge AI",
+      "published": "2026-12-24T13:08:03.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "fa9785ba2ba0b6c07ee9e6d7",
+      "bodyFingerprint": "2419864987997b7aeb4a1295",
+      "bodyCharacterCount": 3620,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T18:48:35.558Z",
+      "assessment": {
+        "centralEvent": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "It argues Meta intentionally designed its AI answers to prevent users clicking through to publisher websites, noting that in one internal test “only 0.24% of Meta AI’s responses shared any external citation.” Entrepreneur points out that th",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 16,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.2,
+        "rawScore": 26.2,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4714650b6637619ef5f1": {
+      "storyId": "4714650b6637619ef5f1",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+      "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+      "source": "The Guardian AI",
+      "published": "2026-12-24T12:00:22.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "3d7298f795581e0c6e8bc801",
+      "bodyFingerprint": "9c075ae7de3959417810e35b",
+      "bodyCharacterCount": 10202,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T18:48:35.565Z",
+      "assessment": {
+        "centralEvent": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 73,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ba97a988dedcf1552119": {
+      "storyId": "ba97a988dedcf1552119",
+      "url": "https://www.inc.com/angela-adams/theres-no-such-thing-as-free-ai/91460114",
+      "title": "There’s No Such Thing as Free AI",
+      "source": "Inc. AI",
+      "published": "2026-12-24T13:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "050412568f00a31baa7524b9",
+      "bodyFingerprint": "657db68e10d0f025509bb5b2",
+      "bodyCharacterCount": 84,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-24T18:48:35.571Z",
+      "assessment": {
+        "centralEvent": "There’s No Such Thing as Free AI",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "34700f698502ae967394": {
+      "storyId": "34700f698502ae967394",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "title": "The night sky is not your server farm",
+      "source": "The Verge AI",
+      "published": "2026-12-24T12:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "ec826b8aafd078f8fa698a9d",
+      "bodyFingerprint": "a06704a516ce43a2884acbb3",
+      "bodyCharacterCount": 16073,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T18:48:35.585Z",
+      "assessment": {
+        "centralEvent": "The night sky is not your server farm",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Scientists warn we’re trading local problems for a global catastrophe. by Georgina Torbet Dec 24, 2026, 12:00 PM UTC Image: Cath Virginia / The Verge, Getty Images Science AI Report The night sky is not your server farm Tech companies want ",
+            "matchedRule": "/\\b(?:global catastrophe|existential event|civilization(?:al)? collapse)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Maintaining tens of thousands of orbital data center satellites could require a few rocket launches every day, raising fresh concerns about atmospheric damage and ozone depletion.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Scientists warn we’re trading local problems for a global catastrophe. by Georgina Torbet Dec 24, 2026, 12:00 PM UTC Image: Cath Virginia / The Verge, Getty Images Science AI Report The night sky is not your server farm Tech companies want ",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Maintaining tens of thousands of orbital data center satellites could require a few rocket launches every day, raising fresh concerns about atmospheric damage and ozone depletion.",
+            "matchedRule": "/\\b(?:widespread and continuous|continuously occurring|every day|daily occurrence)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 99,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 69.5,
+        "rawScore": 90,
+        "band": "DIRE",
+        "requestedBand": "CATASTROPHIC",
+        "effectiveBand": "DIRE",
+        "supportIntensity": 0.5,
+        "direEligible": true,
+        "catastrophicEligible": false,
+        "constraints": [
+          "Catastrophic requires confirmed exceptional harm, widespread reach, and at least two extreme conditions."
+        ],
+        "factors": {
+          "harm": 4,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 4,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8e8d91e5831ecbc50835": {
+      "storyId": "8e8d91e5831ecbc50835",
+      "url": "https://www.politico.com/news/2026/12/24/poll-americans-prefer-presidential-candidates-who-dont-use-ai-01226241",
+      "title": "Poll: Americans prefer presidential candidates who don’t use AI",
+      "source": "POLITICO AI",
+      "published": "2026-12-24T12:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4efaf4746e6d9a914ba86465",
+      "bodyFingerprint": "a1106b1814f13fdf8024353a",
+      "bodyCharacterCount": 121,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-24T18:48:35.585Z",
+      "assessment": {
+        "centralEvent": "Poll: Americans prefer presidential candidates who don’t use AI",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "The results offer a warning shot to 2028 hopefuls now working to hone their campaign messaging to launch in the new year.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 24,
+        "rawScore": 24,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "caa09bacf175078e5d71": {
+      "storyId": "caa09bacf175078e5d71",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "source": "ScienceDaily Technology",
+      "published": "2026-12-24T11:11:57.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4328278dd981d5dd97adcecb",
+      "bodyFingerprint": "338a11a784d537a20fd6f7e4",
+      "bodyCharacterCount": 6180,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-24T18:48:35.763Z",
+      "assessment": {
+        "centralEvent": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The topics ranged from claims of widespread voter fraud during the 2020 presidential election to the belief that nuclear power is a dangerous source of energy.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "16, 2022  Productivity gurus claim that the best time of day to perform different types of cognitive tasks varies substantially based on the body's biological clock, but a new study led by sleep ...",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 47,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.2,
+        "rawScore": 46.2,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-24T11:33:07.213Z"
+  "updatedAt": "2026-12-24T18:48:35.763Z"
 }
