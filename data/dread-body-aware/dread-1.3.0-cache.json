@@ -493099,8 +493099,221 @@
           "vulnerability": 0
         }
       }
+    },
+    "377307680777c8b86451": {
+      "storyId": "377307680777c8b86451",
+      "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "source": "The Guardian AI",
+      "published": "2026-12-25T06:00:45.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "e81bcdb44faf5a7ff257a8b4",
+      "bodyFingerprint": "071bf90d1c78aa1b5e87c859",
+      "bodyCharacterCount": 5217,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-25T06:09:15.414Z",
+      "assessment": {
+        "centralEvent": "Most Britons uncomfortable over use of smart glasses, poll finds",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "It had a poster in one window of Zuckerberg wearing a pair of Meta Ray-Ban glasses and the slogan “AI surveillance looks good on you”, with the words “pervert glasses available now!” stencilled on the other side.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "There was less concern over cameras that use facial recognition technology, Ring-style camera doorbells or dashcams in cars, which only a minority of people are uncomfortable with, according to polling of more than 2,100 adults in Great Bri",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "“AI has become insidious, and people are getting scared about it and the campaigns against smart glasses are a way of pushing back against AI in our lives.” In January the Norwegian parliament will consider proposals for a temporary nationw",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 30,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.59,
+        "rawScore": 46.59,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.235,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "49903a62ef179a749601": {
+      "storyId": "49903a62ef179a749601",
+      "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "source": "The Guardian AI",
+      "published": "2026-12-25T05:00:45.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "09fc94a2afae411b48b56706",
+      "bodyFingerprint": "738f6d7570e020b87c26308b",
+      "bodyCharacterCount": 5234,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-25T06:09:15.420Z",
+      "assessment": {
+        "centralEvent": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Numerous reports have found that outdated Whitehall computer systems are causing disruption because they depend on archaic technology and are leaving the country exposed to cyber-attack.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The former cabinet secretary, who has co-authored a report on AI in Whitehall for the Global Government Forum (GGF), ran the civil service between 2005 and 2011.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 2,
+            "source": "body",
+            "excerpt": "“AI can help security teams spot attacks earlier, limit damage and restore operations faster ...",
+            "matchedRule": "/\\b(?:substantial effort|costly recovery|rebuild|restore|remediation|months to recover)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Several government services have been hit by AI attacks, including most recently an attempt to breach the defences of the Department and Work and Pensions, leading to its benefit systems going offline for about six days .",
+            "matchedRule": "/\\b(?:multiple|several|two|three|four|five)\\b.*\\b(?:incidents?|attacks?|breaches?|cases?|organizations?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 34,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.47,
+        "rawScore": 47.47,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.315,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 0,
+          "reach": 4,
+          "reversibility": 2,
+          "containment": 0,
+          "recurrence": 2,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ccd187cca5587375c9fd": {
+      "storyId": "ccd187cca5587375c9fd",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
+      "title": "Experience: I turned myself into a human chatbot",
+      "source": "The Guardian AI",
+      "published": "2026-12-25T05:00:44.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "592b89af9300cad34bc1b6ea",
+      "bodyFingerprint": "b078b027ae91daabd83c2924",
+      "bodyCharacterCount": 5007,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-25T06:09:15.430Z",
+      "assessment": {
+        "centralEvent": "Experience: I turned myself into a human chatbot",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 54,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-24T23:30:04.852Z"
+  "updatedAt": "2026-12-25T06:09:15.430Z"
 }
