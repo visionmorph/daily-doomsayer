@@ -493312,8 +493312,148 @@
           "vulnerability": 0
         }
       }
+    },
+    "3f9f87f3218a165d8c2a": {
+      "storyId": "3f9f87f3218a165d8c2a",
+      "url": "https://www.inc.com/aaron-mok/ctos-reveal-their-biggest-tech-wins-and-losses-this-year-and-the-lessons-theyre-taking-into-2027/91448917",
+      "title": "CTOs Reveal Their Biggest Tech Wins and Losses This Year—and the Lessons They’re Taking Into 2027",
+      "source": "Inc. AI",
+      "published": "2026-12-25T12:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "81ff569173a54278b5029fba",
+      "bodyFingerprint": "254165a6f76f96d9b1e4e472",
+      "bodyCharacterCount": 115,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-25T13:54:35.197Z",
+      "assessment": {
+        "centralEvent": "CTOs Reveal Their Biggest Tech Wins and Losses This Year—and the Lessons They’re Taking Into 2027",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 5,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ffe6db58d84e6bd30132": {
+      "storyId": "ffe6db58d84e6bd30132",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "source": "The Verge AI",
+      "published": "2026-12-25T12:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "8ce90a571e29f5c5dbe7dbfb",
+      "bodyFingerprint": "b7517d7c32673c836393e360",
+      "bodyCharacterCount": 15755,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-25T13:54:35.215Z",
+      "assessment": {
+        "centralEvent": "Jensen Huang and the dark side of the founder myth",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Ask Kalanick, who was ousted from Uber in 2017 by venture capitalists on his board , partly because of his mishandling of sexual harassment allegations at the company.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Elizabeth Lopatto AI Business Culture Entertainment Internet Culture Nvidia Policy Politics Tech More In The Verge’s 2026 in review See all The year wearables got creepy Victoria Song Dec 23 The smart home in 2026 was all talk Jennifer Patt",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Because Huang was once again in charge of a company that he’d led politicians to believe was crucial to national security, he was a live target in a way Kress — who briefly replaced him — was not.",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "But if winning means getting your own permanent fiefdom — in addition to world-changing wealth, of course — there will be a steady stream of wannabes creating companies for VCs to invest in and promote.",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "This became clear in the congressional testimony, when Huang tried to say he didn’t know Megaspeed had been blocked from buying Nvidia chips until well after the fact; general counsel Tim Teter testified that when he told Huang that he’d bl",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 101,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 49.83,
+        "rawScore": 49.83,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.53,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 3,
+          "reversibility": 4,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-25T06:09:15.430Z"
+  "updatedAt": "2026-12-25T13:54:35.215Z"
 }
