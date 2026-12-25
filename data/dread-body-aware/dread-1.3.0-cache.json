@@ -493452,8 +493452,335 @@
           "vulnerability": 0
         }
       }
+    },
+    "ee7ffd1d02bc5a05d621": {
+      "storyId": "ee7ffd1d02bc5a05d621",
+      "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+      "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
+      "source": "The Guardian AI",
+      "published": "2026-12-25T17:26:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "7ab79be8d3eb057d6046a4e6",
+      "bodyFingerprint": "c95c54d6b86f1f5b82e29ff7",
+      "bodyCharacterCount": 2381,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-25T19:53:11.693Z",
+      "assessment": {
+        "centralEvent": "OpenAI’s rogue model must do better, just like me | Brief letters",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 22,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "e8798151830f2f1b1be8": {
+      "storyId": "e8798151830f2f1b1be8",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "source": "The Guardian AI",
+      "published": "2026-12-25T15:10:36.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "0533d78679bca5a9702af8d3",
+      "bodyFingerprint": "2b1b3d5c714b31ac75290c9f",
+      "bodyCharacterCount": 6075,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-25T19:53:11.713Z",
+      "assessment": {
+        "centralEvent": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "AI became one of the leading issues of 2026 and will continue to play a growing role in many areas of society, with the prime minister, Andy Burnham, warning earlier this month that a dangerous incident involving the technology could possib",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Photograph: FD/Francis Dias/NEWSPIX INTERNATIONAL The king has taken an interest in the subject, convening two major gatherings of bosses from the world’s leading AI companies including Nvidia, Google DeepMind and OpenAI, with the second me",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 2 supported factors; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 30,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 24.5,
+        "rawScore": 24.5,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.045,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 0,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "e1ca47dbee86f61ddbff": {
+      "storyId": "e1ca47dbee86f61ddbff",
+      "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+      "title": "Inside the bizarre virtual wedding of 17 OpenAI agents",
+      "source": "Mashable AI",
+      "published": "2026-12-25T16:54:36.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "0fc7987fac8a81dfdfc3593f",
+      "bodyFingerprint": "cc4209d6b2f5914e930222c5",
+      "bodyCharacterCount": 9184,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-25T19:53:11.773Z",
+      "assessment": {
+        "centralEvent": "Inside the bizarre virtual wedding of 17 OpenAI agents",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "But as OpenAI acknowledged in its report, the agents demonstrated an ability to independently develop methods of communication that could easily escape the attention of human reviewers.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 72,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.75,
+        "rawScore": 5.75,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "2e90022e7fe4e8d3564d": {
+      "storyId": "2e90022e7fe4e8d3564d",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+      "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+      "source": "The Guardian AI",
+      "published": "2026-12-25T17:30:01.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4f49d81d52598db6b4182e4c",
+      "bodyFingerprint": "ed17e798bf6d8023cd2331e2",
+      "bodyCharacterCount": 7953,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-25T19:53:11.816Z",
+      "assessment": {
+        "centralEvent": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Concern over the construction of vast, resource-hungry datacentres, for example, is mobilising communities across the world.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The failure of Cop31 in Turkey has further darkened horizons, with the prospect of keeping global heating below a threshold of 1.5C effectively a lost cause.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Concern over the construction of vast, resource-hungry datacentres, for example, is mobilising communities across the world.",
+            "matchedRule": "/\\b(?:billions of people|across the world|around the world)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 3 supported factors; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 56,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.05,
+        "rawScore": 25.05,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.095,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 1,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "928e2b992fcdf51ebf66": {
+      "storyId": "928e2b992fcdf51ebf66",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+      "title": "Meeting the Moment: A Global Fight for a Free Internet",
+      "source": "EFF AI",
+      "published": "2026-12-25T17:01:59.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "33f22bbd050162ded0238a10",
+      "bodyFingerprint": "020e35f914576e76027b89fc",
+      "bodyCharacterCount": 6884,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-25T19:53:11.910Z",
+      "assessment": {
+        "centralEvent": "Meeting the Moment: A Global Fight for a Free Internet",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "To make sure the people most affected aren’t an afterthought, we brought a rights-first, evidence-based perspective into the rooms where global standards for online safety, speech, and surveillance are set.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "The scramble to find an effective age verification method shows us that there isn't one, and we’ll continue to urge policymakers to tackle the issues of online safety with holistic and targeted measures rather than the harmful catch-all app",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "title",
+            "excerpt": "Meeting the Moment: A Global Fight for a Free Internet",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 87,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.53,
+        "rawScore": 46.53,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.23,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-25T13:54:35.215Z"
+  "updatedAt": "2026-12-25T19:53:11.910Z"
 }
