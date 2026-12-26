@@ -493997,8 +493997,87 @@
           "vulnerability": 0
         }
       }
+    },
+    "b4a71bce068d0de4873b": {
+      "storyId": "b4a71bce068d0de4873b",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_campaign=rss&at_medium=RSS",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "source": "BBC News AI",
+      "published": "2026-12-26T00:15:05.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4631cb669a0d7c5e2095d0a1",
+      "bodyFingerprint": "654d43f432971cf69bb6dd48",
+      "bodyCharacterCount": 7961,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-26T05:59:01.757Z",
+      "assessment": {
+        "centralEvent": "German voice actors who fear being dubbed out of existence by AI",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "For Winczewski, the voice actor's contribution to German culture is in danger.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image source, Atrium Studios/Felix Birkenseer/Patrick Winczewski Image caption, The voices of Natascha Geisler (L), Claudia Urbschat-Mingues (C) and Patrick Winczewski (R) are well known to German film and TV audiences By Kristina Völk Publ",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "In Germany, nearly all international movies, films and series are dubbed, so the role of the dubbing artist - or Synchronsprecher - is central to the audience's experience.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Image source, Atrium Studios/Felix Birkenseer/Patrick Winczewski Image caption, The voices of Natascha Geisler (L), Claudia Urbschat-Mingues (C) and Patrick Winczewski (R) are well known to German film and TV audiences By Kristina Völk Publ",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 44,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.68,
+        "rawScore": 28.68,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.425,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-26T00:04:15.719Z"
+  "updatedAt": "2026-12-26T05:59:01.757Z"
 }
