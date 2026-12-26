@@ -494076,8 +494076,600 @@
           "vulnerability": 0
         }
       }
+    },
+    "f31a46748623d744eb19": {
+      "storyId": "f31a46748623d744eb19",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
+      "title": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
+      "source": "The Guardian AI",
+      "published": "2026-12-26T11:00:20.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "0a2e4d301bc224efe61a6f5c",
+      "bodyFingerprint": "e05755d18da95416a32c3d5a",
+      "bodyCharacterCount": 8672,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-26T13:13:15.869Z",
+      "assessment": {
+        "centralEvent": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Mullally used her first sermon to highlight pain caused to survivors of abuse by the Church of England.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "10 The US bombed a girls’ elementary school in Iran The attack on a school in Minab killed 156 civilians , including 120 children, and was one of the US military’s deadliest civilian bombings in decades.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Billionaire wealth rose nearly 25% in 2026 to a record $19.7tn, and the global billionaire population exceeded 3,000 for the first time.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "4 The genocide in Gaza continued A report released in January found Israel’s genocidal war in Gaza has led to a 41% fall in births and high numbers of maternal deaths and miscarriages.",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Pregnant women are struggling to access the medical care they need, and ICE seems to have stopped officially recording the number of miscarriages suffered after 3 October 2025.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 66,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 50.33,
+        "rawScore": 50.33,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.575,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 1,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "5248b9c0a44a36e07c87": {
+      "storyId": "5248b9c0a44a36e07c87",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "source": "The Guardian AI",
+      "published": "2026-12-26T13:00:23.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "ae98c7b890216c7a0d1f43e1",
+      "bodyFingerprint": "21274f496c03381bf661b4e9",
+      "bodyCharacterCount": 9855,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-26T13:13:15.891Z",
+      "assessment": {
+        "centralEvent": "If AI is so good, why is no one using it? | Eduardo Porter",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Almost 60% of computer and mathematical occupations are exposed.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Almost 60% of computer and mathematical occupations are exposed.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Who knows whether AI will ever overcome its propensity to spin out of control.",
+            "matchedRule": "/\\b(?:out of control|uncontrollable|control (?:was|has been) lost|escaped containment)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 4,
+            "source": "body",
+            "excerpt": "According to an OECD survey , while 58% of Americans report using AI in some way, only 28% use it for work and merely 6% use it at work every day.",
+            "matchedRule": "/\\b(?:widespread and continuous|continuously occurring|every day|daily occurrence)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 89,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 49.5,
+        "rawScore": 49.5,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.5,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 4,
+          "recurrence": 4,
+          "vulnerability": 0
+        }
+      }
+    },
+    "c9ab3a397220e284a67e": {
+      "storyId": "c9ab3a397220e284a67e",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+      "source": "The Guardian AI",
+      "published": "2026-12-26T11:00:22.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d00b91657e307d197f9bbd0d",
+      "bodyFingerprint": "2a75bf4451299a218cc12367",
+      "bodyCharacterCount": 8440,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-26T13:13:15.903Z",
+      "assessment": {
+        "centralEvent": "Cash for cachet: tech bros are buying their way into fashion and film",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "In New York magazine’s the Cut, it was suggested that the jacket “confessed before he did ... a $9,000 [£7,000] leather moto is not the outerwear of a man faithfully going home to his wife and kids after a long day architecting the AI revol",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 68,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4d4023a51b58a7a9c9f2": {
+      "storyId": "4d4023a51b58a7a9c9f2",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "source": "The Guardian AI",
+      "published": "2026-12-26T08:08:11.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4914336381628a88212b55b3",
+      "bodyFingerprint": "ab291fe5a3948010658e433f",
+      "bodyCharacterCount": 4677,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-26T13:13:15.917Z",
+      "assessment": {
+        "centralEvent": "Western public opinion towards AI defined by distrust, survey finds",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it ",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 26,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "bbca304173468f5f31e2": {
+      "storyId": "bbca304173468f5f31e2",
+      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+      "source": "The Guardian AI",
+      "published": "2026-12-26T08:00:16.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "ea0f77e622541adc56d7eef7",
+      "bodyFingerprint": "ccb991fb20ca98fac08b92e2",
+      "bodyCharacterCount": 9190,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-26T13:13:15.934Z",
+      "assessment": {
+        "centralEvent": "From AI crash to El Niño: five threats to the global economy in 2027",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The International Energy Agency, whose executive director, Fatih Birol, has repeatedly underscored the scale of the crisis, is less optimistic, warning of fresh upward pressure on prices, if the conflict cannot be resolved.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "A recent report from Goldman Sachs’ head of oil research, Daan Struyven, predicted that exports of oil from the Gulf will actually be 1.4m barrels a day higher next year than in 2025, before the conflict.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "title",
+            "excerpt": "From AI crash to El Niño: five threats to the global economy in 2027",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 60,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.18,
+        "rawScore": 28.18,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "c7c669a4d1e7a889049f": {
+      "storyId": "c7c669a4d1e7a889049f",
+      "url": "https://mashable.com/tech/dec-26-1minai-advanced-business-plan-lifetime-subscription",
+      "title": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
+      "source": "Mashable AI",
+      "published": "2026-12-26T10:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "051ad386d3c281c7e8e9583b",
+      "bodyFingerprint": "b68d3c34f757b91c695ecc87",
+      "bodyCharacterCount": 2891,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-26T13:13:15.955Z",
+      "assessment": {
+        "centralEvent": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Up to 2 messages/day.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 32,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "aa2d3172dc2dfba8415e": {
+      "storyId": "aa2d3172dc2dfba8415e",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "source": "WIRED AI",
+      "published": "2026-12-26T10:30:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a1b306697b823cd3144db2c2",
+      "bodyFingerprint": "5bce0c7ddf1e6e40b51d0668",
+      "bodyCharacterCount": 6159,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-26T13:13:15.967Z",
+      "assessment": {
+        "centralEvent": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 43,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "1bb7eec51b988618c5f9": {
+      "storyId": "1bb7eec51b988618c5f9",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "source": "WIRED AI",
+      "published": "2026-12-26T10:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4fdaf52419f2409bf96b40ef",
+      "bodyFingerprint": "c601ac752e23d126d7b0ae25",
+      "bodyCharacterCount": 6281,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-26T13:13:15.996Z",
+      "assessment": {
+        "centralEvent": "You’ll Need to Update Your Phone More Often Now",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "Fair warning: It may get more annoying.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 45,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 24,
+        "rawScore": 24,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "bfdad5e1d9f3950d80d5": {
+      "storyId": "bfdad5e1d9f3950d80d5",
+      "url": "https://thedispatch.com/article/artificial-review-sam-altman-openai-agi-elon-musk",
+      "title": "‘Artificial’ Doesn’t Get Sam Altman",
+      "source": "The Dispatch AI",
+      "published": "2026-12-26T06:00:00+00:00",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "5954b805cddaeaed1b3df47c",
+      "bodyFingerprint": "b894dd96bd0fa98e76bfa310",
+      "bodyCharacterCount": 4905,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-26T13:13:16.508Z",
+      "assessment": {
+        "centralEvent": "‘Artificial’ Doesn’t Get Sam Altman",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Your gift link works for 30 days.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 27,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-26T05:59:01.757Z"
+  "updatedAt": "2026-12-26T13:13:16.508Z"
 }
