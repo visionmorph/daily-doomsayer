@@ -496282,8 +496282,322 @@
           "vulnerability": 0
         }
       }
+    },
+    "e0c3a86e876d2fbdbc71": {
+      "storyId": "e0c3a86e876d2fbdbc71",
+      "url": "https://www.theguardian.com/commentisfree/gallery/2026/dec/28/the-best-of-first-dog-on-the-moon-cartoons-2026",
+      "title": "The best of: First Dog on the Moon cartoons 2026 | First Dog on the Moon",
+      "source": "The Guardian AI",
+      "published": "2026-12-27T23:01:03.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2addf61c7cb37a86920f10e6",
+      "bodyFingerprint": "411d9cfb1d052c9f74da1130",
+      "bodyCharacterCount": 671,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-28T01:12:38.831Z",
+      "assessment": {
+        "centralEvent": "The best of: First Dog on the Moon cartoons 2026 | First Dog on the Moon",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "ed3f1ce7a4aef5754a6a": {
+      "storyId": "ed3f1ce7a4aef5754a6a",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+      "source": "The Guardian AI",
+      "published": "2026-12-28T00:39:46.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "277a95d84323cd0d307c58c5",
+      "bodyFingerprint": "aec630627663997680a7ccb6",
+      "bodyCharacterCount": 5077,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-28T01:12:38.836Z",
+      "assessment": {
+        "centralEvent": "Trump says he will not veto bill to toughen controls on AI chip exports",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The White House is reported to have sent word to lawmakers that the new chip export controls could trigger “World War III” – an apparent reference to China’s ambitions to control Taiwan, the world’s largest manufacturer of computer chips.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 30,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "7f526381658765fe3047": {
+      "storyId": "7f526381658765fe3047",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "TechCrunch AI",
+      "published": "2026-12-27T22:15:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "157f9d40b56bfd925224a458",
+      "bodyFingerprint": "881529cc4781a5a43ea5bc47",
+      "bodyCharacterCount": 2235,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-28T01:12:38.943Z",
+      "assessment": {
+        "centralEvent": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Sign up for our waitlist Register Now Newsletters See More Subscribe for the industry’s biggest tech news Related AI Google says it’s adding guardrails to prevent Gemini from weakening cryptography Anthony Ha 5 hours ago Security Asia-Pacif",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 8,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "1d1d8bc1a0bc2b35c27f": {
+      "storyId": "1d1d8bc1a0bc2b35c27f",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_campaign=rss&at_medium=RSS",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "source": "BBC News AI",
+      "published": "2026-12-27T22:57:46.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "68e7209788d9ebc05fbe8c6b",
+      "bodyFingerprint": "0c50af929183a266dc47438b",
+      "bodyCharacterCount": 3823,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-28T01:12:38.947Z",
+      "assessment": {
+        "centralEvent": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The legislation has been criticised by China as \"egregious in nature\", with Beijing warning that it would lead to \"massive disruption and chaos in international supply chains\".",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "China warns of global economic chaos over US chip law Published 2 days ago Why new US chip controls will be all but impossible to enforce Published 4 days ago Tokyo, meanwhile, is concerned that the legislation risks \"undermining the premis",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The legislation has been criticised by China as \"egregious in nature\", with Beijing warning that it would lead to \"massive disruption and chaos in international supply chains\".",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 26,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.18,
+        "rawScore": 28.18,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b51c05663bea8afd7094": {
+      "storyId": "b51c05663bea8afd7094",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_campaign=rss&at_medium=RSS",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "source": "BBC News AI",
+      "published": "2026-12-28T00:20:31.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "8c1711c224aa638a921f3607",
+      "bodyFingerprint": "2951c0495ea151ae57df586b",
+      "bodyCharacterCount": 7080,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-28T01:12:38.951Z",
+      "assessment": {
+        "centralEvent": "Indian courts have more than 50 million pending cases - can AI help?",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The judiciary has begun working towards this, but it remains a work in progress.\" Narendran's biggest concern is around the lack of transparency in data governance, given how much sensitive personal information court files contain.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Co-created by a firm called PanScience Innovations with the Indian judiciary, it does a range of things - from detecting filing defects to generating headnotes to multilingual translation and judgment analysis.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 39,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.1,
+        "rawScore": 25.1,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-27T20:45:55.805Z"
+  "updatedAt": "2026-12-28T01:12:38.951Z"
 }
