@@ -498482,8 +498482,548 @@
           "vulnerability": 0
         }
       }
+    },
+    "50e4367b7aac0b83004f": {
+      "storyId": "50e4367b7aac0b83004f",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/29/probability-algorithms-prediction-markets-stateside-podcast",
+      "title": "‘Probability’ was everywhere in 2026. How do you turn it off? – Stateside with Kai and Carter",
+      "source": "The Guardian AI",
+      "published": "2026-12-29T11:00:50.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "2cf58445e5810148998444f4",
+      "bodyFingerprint": "fbbe43a61660896ab9423b52",
+      "bodyCharacterCount": 1001,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-29T11:06:27.957Z",
+      "assessment": {
+        "centralEvent": "‘Probability’ was everywhere in 2026. How do you turn it off? – Stateside with Kai and Carter",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 16,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "d818566dfbb87db489ad": {
+      "storyId": "d818566dfbb87db489ad",
+      "url": "https://mashable.com/tech/dec-29-microsoft-visual-studio-professional-2026",
+      "title": "Take some of the detective work out of coding for just $19.97",
+      "source": "Mashable AI",
+      "published": "2026-12-29T10:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b23368f60ef807359e9bc291",
+      "bodyFingerprint": "fee45b5a7783b224a8ff69f2",
+      "bodyCharacterCount": 3468,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-29T11:06:28.016Z",
+      "assessment": {
+        "centralEvent": "Take some of the detective work out of coding for just $19.97",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "A Microsoft account is required for activation, and you’ll need to redeem your code within 30 days.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 35,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8ae73541b1f508c80141": {
+      "storyId": "8ae73541b1f508c80141",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+      "source": "The Guardian AI",
+      "published": "2026-12-29T10:09:46.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "7e51232c8904ae11e41fa0e9",
+      "bodyFingerprint": "84c30f2f757da83abc87c7b4",
+      "bodyCharacterCount": 3981,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-29T11:06:28.026Z",
+      "assessment": {
+        "centralEvent": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "However, growth is increasingly concentrated in tech-intensive industries, with the 10 most AI-exposed sectors accounting for about half of the overall rise in GDP next year, compared with 15% in 2022.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "However, growth is increasingly concentrated in tech-intensive industries, with the 10 most AI-exposed sectors accounting for about half of the overall rise in GDP next year, compared with 15% in 2022.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Vacancies have been declining throughout 2026, and employers are evaluating how many people they need to provide a process or service, he said.",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 19,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.19,
+        "rawScore": 47.19,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.29,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 2,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "af09fbd2c364816bbb16": {
+      "storyId": "af09fbd2c364816bbb16",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai",
+      "title": "Get Ready for AI in Your Brain",
+      "source": "WIRED AI",
+      "published": "2026-12-29T11:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "5015a39a3cc687907cc620d8",
+      "bodyFingerprint": "1f72998c4f36cedfa6ac0526",
+      "bodyCharacterCount": 7723,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-29T11:06:28.044Z",
+      "assessment": {
+        "centralEvent": "Get Ready for AI in Your Brain",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "If this year’s backlash against AI and data centers—and against Flock cameras, always-listening watches, and all-seeing glasses—has taught us anything, it’s that people want less AI and always-on surveillance in their lives, certainly not m",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Not to mention that those machines would operate according to the interests—and whims—of Silicon Valley’s elites.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 1,
+            "source": "body",
+            "excerpt": "One of those, New York-based Synaptrix Labs, unveiled tech in September showing a person controlling a computer cursor with their thoughts—no implant required.",
+            "matchedRule": "/\\b(?:one|single|individual|local)\\b.*\\b(?:person|organization|company|system|community|incident)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 54,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 45.59,
+        "rawScore": 45.59,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.145,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "f091a6d3d4e759973f3e": {
+      "storyId": "f091a6d3d4e759973f3e",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast",
+      "title": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
+      "source": "The Guardian AI",
+      "published": "2026-12-29T03:00:37.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f840b1ec50f301045dbd9b5f",
+      "bodyFingerprint": "dc76fa1ea6a3b16904a94a17",
+      "bodyCharacterCount": 548,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-29T11:06:28.062Z",
+      "assessment": {
+        "centralEvent": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "title",
+            "excerpt": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 9,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "9197aacafcb746405e84": {
+      "storyId": "9197aacafcb746405e84",
+      "url": "https://mashable.com/tech/playstation-privacy-policy-personal-data-ai-training-opt-out",
+      "title": "PlayStation privacy policy update says it may train AI on users personal data",
+      "source": "Mashable AI",
+      "published": "2026-12-29T03:13:18.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b7cbfaf62467a98a4f3b7430",
+      "bodyFingerprint": "e970f06be36fe03b0ee8ae0b",
+      "bodyCharacterCount": 4730,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-29T11:06:28.067Z",
+      "assessment": {
+        "centralEvent": "PlayStation privacy policy update says it may train AI on users personal data",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The update also aims to clarify how PlayStation uses users' personal information. \"We have also expanded and clarified some parts of the policy to better explain how we may use your personal information to operate our services, including to",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 32,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "a66e8dd70f2abcf31701": {
+      "storyId": "a66e8dd70f2abcf31701",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026",
+      "title": "The Worst Hacks of 2026",
+      "source": "WIRED AI",
+      "published": "2026-12-29T10:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "55424d9538147e9e0f177f3b",
+      "bodyFingerprint": "d52d068951e252f7c85e09de",
+      "bodyCharacterCount": 11582,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-29T11:06:28.078Z",
+      "assessment": {
+        "centralEvent": "The Worst Hacks of 2026",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Many of the attacks appeared to have minimal real-world consequences, but cybersecurity researchers at Dragos say the Turntag malware Iran’s hackers used was designed to change values in programmable logic controllers (PLCs) and cause wides",
+            "matchedRule": "/\\b(?:major|widespread|severe)\\b.*\\b(?:outage|breach|disruption|harm|pollution|damage)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Though the entire trove has not been publicly verified, portions of it have been, and it is estimated to impact the data of at least 100,000 people, including government employees, their family members, and other associates.",
+            "matchedRule": "/\\b(?:measured|verified)\\b.*\\b(?:damage|loss|consequences?|impact)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Some of the victims of AI-driven attacks over the past few months include 80 US government websites, banks in South Korea, security companies , domain registrars , government departments around the world , DoorDash , and the US College Boar",
+            "matchedRule": "/\\b(?:billions of people|across the world|around the world)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The weaknesses have all been fixed, but in many of the situations, Zveare found that it would have been possible for attackers to approve or deny visas or extend the duration of a traveler’s stay in a country.",
+            "matchedRule": "/\\b(?:patched|fixed|restored|recovered|reversible|quickly resolved)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The weaknesses have all been fixed, but in many of the situations, Zveare found that it would have been possible for attackers to approve or deny visas or extend the duration of a traveler’s stay in a country.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Lo and behold, multiple breaches and data exposures this year involved exactly such sensitive traveler information.",
+            "matchedRule": "/\\b(?:multiple|several|two|three|four|five)\\b.*\\b(?:incidents?|attacks?|breaches?|cases?|organizations?)\\b/i"
+          },
+          {
+            "factor": "vulnerability",
+            "level": 2,
+            "source": "body",
+            "excerpt": "This put the data of students, educators, and other staff at risk of being used in targeted scams, identity theft, and targeted extortion attacks.",
+            "matchedRule": "/\\b(?:students|workers|consumers|patients|children|communities)\\b.*\\b(?:affected|exposed|targeted|disrupted)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 7 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 75,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 50.68,
+        "rawScore": 70.68,
+        "band": "ALARMING",
+        "requestedBand": "DIRE",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.6075,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "Dire requires strongly confirmed severe harm and at least two aggravating conditions."
+        ],
+        "factors": {
+          "harm": 3,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 1,
+          "containment": 1,
+          "recurrence": 2,
+          "vulnerability": 2
+        }
+      }
+    },
+    "3e90ee022763d77769be": {
+      "storyId": "3e90ee022763d77769be",
+      "url": "https://www.inc.com/joe-procopio/google-just-took-down-a-braggy-blog-post-admitting-ai-has-killed-search/91460566",
+      "title": "Google Just Took Down a Braggy Blog Post Admitting AI Has Killed Search",
+      "source": "Inc. AI",
+      "published": "2026-12-29T09:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "d02290170fe7f66f9c4a057e",
+      "bodyFingerprint": "01046510a62afa1d6c1775e0",
+      "bodyCharacterCount": 82,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-29T11:06:28.108Z",
+      "assessment": {
+        "centralEvent": "Google Just Took Down a Braggy Blog Post Admitting AI Has Killed Search",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 5,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-29T02:27:36.459Z"
+  "updatedAt": "2026-12-29T11:06:28.109Z"
 }
