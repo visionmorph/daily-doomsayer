@@ -500923,8 +500923,648 @@
           "vulnerability": 0
         }
       }
+    },
+    "6863300e660e37db845b": {
+      "storyId": "6863300e660e37db845b",
+      "url": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world",
+      "title": "The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world",
+      "source": "The Guardian AI",
+      "published": "2026-12-30T07:00:14.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "616b804cef42f9bbd4cddb6c",
+      "bodyFingerprint": "136adc6af15748f9813e4284",
+      "bodyCharacterCount": 5279,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-30T07:57:53.653Z",
+      "assessment": {
+        "centralEvent": "The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "When college student Emily Temple-Wood set out to honour more female scientists, she received so much abuse that she vowed to write one page for every rape threat she received, and there were a lot.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "With 68m pages across 364 languages, attracting half a billion page views a day, Wikipedia is by far the most widely used information source in history, including by me, several times, while writing this review.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "It is an international treasure [citation needed].",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 43,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.18,
+        "rawScore": 48.18,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "c6df518e258da0e4b80f": {
+      "storyId": "c6df518e258da0e4b80f",
+      "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+      "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+      "source": "The Guardian AI",
+      "published": "2026-12-30T06:00:13.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "e81d4a8008e4784774f29e6c",
+      "bodyFingerprint": "529328b2a040a85d205374d6",
+      "bodyCharacterCount": 7575,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-30T07:57:53.675Z",
+      "assessment": {
+        "centralEvent": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "With the property market under pressure, so, too, is the construction industry – further jeopardising Labour’s target of building 1.5m new homes in England.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Photograph: Richard Pohle/Reuters According to the Institute for Fiscal Studies, a £17bn top-up to current spending plans could be needed to avoid deep real-terms cuts.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Millions of households will see their energy bills rise by 26% from the start of January as the government’s price cap increases in response to the increase in global oil and gas prices driven by the war in the Middle East.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Analysts at the bank estimate that rejoining the single market could grow the UK economy by 2%-5%, equivalent to between £61bn and £152bn by the start of the next decade.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 56,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.41,
+        "rawScore": 27.41,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.31,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "6a218f47b9c29a3d6994": {
+      "storyId": "6a218f47b9c29a3d6994",
+      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_campaign=rss&at_medium=RSS",
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "source": "BBC News AI",
+      "published": "2026-12-30T07:09:20.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "f0ccc061baf6ae64eb8ff022",
+      "bodyFingerprint": "b5096a41e6d0e593424de382",
+      "bodyCharacterCount": 4089,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-30T07:57:53.742Z",
+      "assessment": {
+        "centralEvent": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "In response to questions from the BBC, a Queensland Police Service spokesperson confirmed that it received a report of online threats and harassment towards a 42-year-old Brisbane man.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "In response to questions from the BBC, a Queensland Police Service spokesperson confirmed that it received a report of online threats and harassment towards a 42-year-old Brisbane man.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 27,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 45.65,
+        "rawScore": 45.65,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "fd9910ee52fd37978c6f": {
+      "storyId": "fd9910ee52fd37978c6f",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_campaign=rss&at_medium=RSS",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "source": "BBC News AI",
+      "published": "2026-12-30T03:43:45.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "38cdeae9bef13d9ef57afad5",
+      "bodyFingerprint": "c37fcb18da48c4d9b5d76673",
+      "bodyCharacterCount": 4503,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-30T07:57:53.748Z",
+      "assessment": {
+        "centralEvent": "Google says cutting-edge AI code stolen in Christmas hack",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "title",
+            "excerpt": "Google says cutting-edge AI code stolen in Christmas hack",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Image source, Getty Images By Osmond Chia Business reporter Published 30 December 2026, 01:21 GMT Updated 4 hours ago Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence ",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The latest breach adds to a recent wave of cyber-attacks around the world that have been linked to the rise of sophisticated new AI systems that can carry out huge hacking campaigns.",
+            "matchedRule": "/\\b(?:billions of people|across the world|around the world)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 29,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.18,
+        "rawScore": 48.18,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "dfc88c23f5eae565c245": {
+      "storyId": "dfc88c23f5eae565c245",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast",
+      "title": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
+      "source": "The Guardian AI",
+      "published": "2026-12-30T03:00:09.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4a8126ff669f0c7654adc6ba",
+      "bodyFingerprint": "26beb11867dd4e796655effc",
+      "bodyCharacterCount": 582,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-30T07:57:53.756Z",
+      "assessment": {
+        "centralEvent": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 9,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "d7f3d8ce5068d6db40da": {
+      "storyId": "d7f3d8ce5068d6db40da",
+      "url": "https://www.inc.com/jason-aten/metas-ai-chief-just-apologized-for-calling-you-stupid-thats-not-even-the-worst-of-it/91460650",
+      "title": "Meta’s AI Chief Just Apologized for Calling You Stupid. That’s Not Even the Worst of It",
+      "source": "Inc. AI",
+      "published": "2026-12-30T01:26:04.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "3eb4185ba7a762d21421e01c",
+      "bodyFingerprint": "caa8e714008163ccee3f882b",
+      "bodyCharacterCount": 108,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-30T07:57:53.835Z",
+      "assessment": {
+        "centralEvent": "Meta’s AI Chief Just Apologized for Calling You Stupid. That’s Not Even the Worst of It",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "94f88ed897a30a23e9d6": {
+      "storyId": "94f88ed897a30a23e9d6",
+      "url": "https://www.inc.com/jason-aten/chatgpt-just-made-it-possible-to-build-an-iphone-app-on-your-iphone-sort-of/91460646",
+      "title": "ChatGPT Just Made It Possible to Build an iPhone App on Your iPhone. Sort Of",
+      "source": "Inc. AI",
+      "published": "2026-12-30T00:39:55.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "6131e680fe3b154d2c4e1404",
+      "bodyFingerprint": "1d4363ef1abe1bea1da8d145",
+      "bodyCharacterCount": 78,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-30T07:57:53.868Z",
+      "assessment": {
+        "centralEvent": "ChatGPT Just Made It Possible to Build an iPhone App on Your iPhone. Sort Of",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "bb94a0a1cd0ba56e67f2": {
+      "storyId": "bb94a0a1cd0ba56e67f2",
+      "url": "https://news.sky.com/story/code-stolen-from-advanced-ai-model-in-hack-on-google-13628561",
+      "title": "Code stolen from advanced AI model as Google hacked",
+      "source": "Sky News AI",
+      "published": "2026-12-30T01:34:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "37eae8ea58520c673cac565c",
+      "bodyFingerprint": "798c08fe20d2e77be33c84c5",
+      "bodyCharacterCount": 132,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-30T07:57:53.929Z",
+      "assessment": {
+        "centralEvent": "Code stolen from advanced AI model as Google hacked",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "title",
+            "excerpt": "Code stolen from advanced AI model as Google hacked",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 44,
+        "rawScore": 44,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "94b3491e0ce30f973bd0": {
+      "storyId": "94b3491e0ce30f973bd0",
+      "url": "https://thedispatch.com/article/economics-2026-year-in-review",
+      "title": "What Mattered in Economics in 2026",
+      "source": "The Dispatch AI",
+      "published": "2026-12-30T06:02:00+00:00",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b5defc62d2fa37a892fcb89d",
+      "bodyFingerprint": "5334ef86b54f5a246b62fb26",
+      "bodyCharacterCount": 4767,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-30T07:57:54.145Z",
+      "assessment": {
+        "centralEvent": "What Mattered in Economics in 2026",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "I’ve always experienced the week between Christmas and New Year’s Day as a sort of temporal black hole—a period marked by the regret of diets violated, good habits compromised, and money foolishly spent.",
+            "matchedRule": "/\\b(?:hacked|breached|compromised|stolen|exposed|leaked)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Your gift link works for 30 days.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Text Size { this.tooltipOpen = false; }, 200); } }\" class=\"relative\"> Members can share articles with friends & family to bypass the paywall. { // Only show dropdown for actual errors, not user cancellation // User cancellation has error.na",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 25,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.18,
+        "rawScore": 48.18,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.38,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "adc43b0f445c4638a5ea": {
+      "storyId": "adc43b0f445c4638a5ea",
+      "url": "https://thedispatch.com/article/unabomber-kaczynski-ideology-ai",
+      "title": "Why the Unabomber’s Ideas Keep Winning Converts",
+      "source": "The Dispatch AI",
+      "published": "2026-12-30T06:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "cd94d398f61775930fa64dfb",
+      "bodyFingerprint": "9fd5aad43ff9adc840c10712",
+      "bodyCharacterCount": 4610,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-30T07:57:54.400Z",
+      "assessment": {
+        "centralEvent": "Why the Unabomber’s Ideas Keep Winning Converts",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Your gift link works for 30 days.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 23,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 6,
+        "rawScore": 6,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-30T00:43:46.966Z"
+  "updatedAt": "2026-12-30T07:57:54.401Z"
 }
