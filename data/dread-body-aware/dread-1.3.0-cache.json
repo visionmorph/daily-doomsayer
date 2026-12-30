@@ -503253,8 +503253,316 @@
           "vulnerability": 0
         }
       }
+    },
+    "d62330c6881287de3d8d": {
+      "storyId": "d62330c6881287de3d8d",
+      "url": "https://mashable.com/tech/google-ai-pixel-camera-coach-shut-down-jan-31",
+      "title": "Goodbye Camera Coach: Google kills a signature AI feature on Pixel phones due to lack of use",
+      "source": "Mashable AI",
+      "published": "2026-12-30T17:00:10.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a7ebec69f32cd2eb3dced42e",
+      "bodyFingerprint": "a5b8440aba866f79742d32dd",
+      "bodyCharacterCount": 2791,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-30T22:09:38.829Z",
+      "assessment": {
+        "centralEvent": "Goodbye Camera Coach: Google kills a signature AI feature on Pixel phones due to lack of use",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "9to5google reported that Google will shut off user access to the Camera Coach feature inside the Pixel camera app starting on Jan.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 24,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "66bafcc7da394a901fc6": {
+      "storyId": "66bafcc7da394a901fc6",
+      "url": "https://mashable.com/tech/elon-musk-sam-altman-zuckerberg-congress-ai-regulation-hearing",
+      "title": "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation",
+      "source": "Mashable AI",
+      "published": "2026-12-30T20:09:10.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "6b32bf5db905ab09aa1c2ed5",
+      "bodyFingerprint": "a14de3e68350fd239f712428",
+      "bodyCharacterCount": 6471,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-30T22:09:38.838Z",
+      "assessment": {
+        "centralEvent": "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "On Tuesday, the New York Times reported that Meta's chief AI officer, Alexandr Wang, told a private gathering of startup founders that AI would eventually replace human workers and become better at building businesses than people.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 1 supported factor; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 42,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.5,
+        "rawScore": 5.5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.1,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "8a03f3365657102c4f3a": {
+      "storyId": "8a03f3365657102c4f3a",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "source": "The Guardian AI",
+      "published": "2026-12-30T19:53:28.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4c2b0ed1815c24b56e7c2e19",
+      "bodyFingerprint": "7fb8dcc35b20c4879e307b3f",
+      "bodyCharacterCount": 3003,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-30T22:09:38.845Z",
+      "assessment": {
+        "centralEvent": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 23,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "b5eca5490eb5bd44f580": {
+      "storyId": "b5eca5490eb5bd44f580",
+      "url": "https://www.inc.com/jason-aten/taco-bells-ai-drive-thru-is-really-good-at-1-thing-annoying-its-customers/91460686",
+      "title": "Taco Bell’s AI Drive-Thru Is Really Good at 1 Thing. Annoying Its Customers",
+      "source": "Inc. AI",
+      "published": "2026-12-30T16:30:36.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "034e3ce787ade5b70bce1f2d",
+      "bodyFingerprint": "c9cfe7644292de15f5877e24",
+      "bodyCharacterCount": 108,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-30T22:09:38.887Z",
+      "assessment": {
+        "centralEvent": "Taco Bell’s AI Drive-Thru Is Really Good at 1 Thing. Annoying Its Customers",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "3712cd68b41a08276db1": {
+      "storyId": "3712cd68b41a08276db1",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-and-building-future-2027",
+      "title": "Meeting the Moment and Building the Future in 2027",
+      "source": "EFF AI",
+      "published": "2026-12-30T16:52:49.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "1a80654f0541289a4ff96543",
+      "bodyFingerprint": "465ff8fbeddd4a621d2c52af",
+      "bodyCharacterCount": 8582,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-30T22:09:38.947Z",
+      "assessment": {
+        "centralEvent": "Meeting the Moment and Building the Future in 2027",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "We are developing the public education resources like Surveillance Self Defense that people around the world rely on every day to protect themselves and have more control over how and whether they use AI and other new technology.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "People have made it clear in recent months that they expect action to ensure technology is serving people, not just profiting a few.",
+            "matchedRule": "/\\b(?:proposal|proposed|planned|considering|expects?|predicts?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "We are developing the public education resources like Surveillance Self Defense that people around the world rely on every day to protect themselves and have more control over how and whether they use AI and other new technology.",
+            "matchedRule": "/\\b(?:billions of people|across the world|around the world)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "We are developing the public education resources like Surveillance Self Defense that people around the world rely on every day to protect themselves and have more control over how and whether they use AI and other new technology.",
+            "matchedRule": "/\\b(?:widespread and continuous|continuously occurring|every day|daily occurrence)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 107,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.85,
+        "rawScore": 47.85,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.35,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 1,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 4,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-30T16:11:47.575Z"
+  "updatedAt": "2026-12-30T22:09:38.948Z"
 }
