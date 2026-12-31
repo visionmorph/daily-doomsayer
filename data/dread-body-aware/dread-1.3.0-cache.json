@@ -503640,8 +503640,525 @@
           "vulnerability": 0
         }
       }
+    },
+    "7f027c37d93513c16b7b": {
+      "storyId": "7f027c37d93513c16b7b",
+      "url": "https://mashable.com/tech/ai-generated-author-kailum-graves-accused-award-winning-australian",
+      "title": "Award-winning author denies his stories are AI-generated",
+      "source": "Mashable AI",
+      "published": "2026-12-31T09:34:23.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "44c1a08193e816fbe6bb6f56",
+      "bodyFingerprint": "d2ec86d6904ce41dd9f78fa7",
+      "bodyCharacterCount": 11361,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-31T11:03:16.658Z",
+      "assessment": {
+        "centralEvent": "Award-winning author denies his stories are AI-generated",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "As of writing, his website states that it is offline due to an \"ongoing online harassment campaign,\" and that he had reported the matter to the Queensland Police Service.\"I deny all allegations,\" Graves wrote in a statement on his website.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "According to the Guardian, the emails came with substantial evidence, including testing of Graves' work across multiple AI detection tools such as Pangram and Winston.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "I wrote my stories myself.\" \"I deny all allegations...I did use Grammarly and have since been made aware that it incorporates artificial intelligence and can affect AI detection results.\" Graves also pointed to a 2025 study examining whethe",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 27,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 47.08,
+        "rawScore": 47.08,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.28,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "1d4210ddb63b8c92aab1": {
+      "storyId": "1d4210ddb63b8c92aab1",
+      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz",
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "source": "WIRED AI",
+      "published": "2026-12-31T11:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "e5e45d620bfba6572e61637d",
+      "bodyFingerprint": "4f72d3bc390b18edb2e251f2",
+      "bodyCharacterCount": 3486,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-31T11:03:16.687Z",
+      "assessment": {
+        "centralEvent": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 16,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "3987ad9ea930287cbc30": {
+      "storyId": "3987ad9ea930287cbc30",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "source": "WIRED AI",
+      "published": "2026-12-31T10:30:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "4db8b21dfe06e4e15ae662ba",
+      "bodyFingerprint": "69ac6492f589553b90904963",
+      "bodyCharacterCount": 8729,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-31T11:03:16.700Z",
+      "assessment": {
+        "centralEvent": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "The move to the bedside raises new questions about consent and privacy—and because the technology is far from perfect, it dials up the risk of mistakes in your medical chart.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Instead of one note, a bedside nurse builds a record across a 12-hour shift.",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Alarms, overhead announcements, and multiple people speaking at one time can throw off these tools , researchers warn.",
+            "matchedRule": "/\\b(?:multiple|several|many)\\b.*\\b(?:people|organizations|companies|systems|communities)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "That’s not necessarily realistic for a nurse who must review many short entries over a single shift.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 79,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.52,
+        "rawScore": 27.52,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.32,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 2,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "3aeb8d645429a6d91793": {
+      "storyId": "3aeb8d645429a6d91793",
+      "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+      "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+      "source": "The Guardian AI",
+      "published": "2026-12-31T05:00:44.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b7f233b7849e23af0e0dc4da",
+      "bodyFingerprint": "f2de68083e114fe7e8f74927",
+      "bodyCharacterCount": 15639,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-31T11:03:16.711Z",
+      "assessment": {
+        "centralEvent": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "It just gets buried under the kind of rubble of what this technology is doing to us.” Rich nods and says he’s bullish about the backlash.",
+            "matchedRule": "/\\b(?:controversy|backlash|criticism|pressure|uncertainty)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "It’s basically glacial.” He flags a recent study finding that 99% of people are yet to interact with a form of AI more complex than a free chatbot.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "If we walked around all day conscious of our impending deaths, we’d be incapacitated.",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 4,
+            "source": "body",
+            "excerpt": "He started with all the power and, by the end, he’s resigned his own humanity.” It had to be that way, Rich continues, because that’s what we all do every day.",
+            "matchedRule": "/\\b(?:widespread and continuous|continuously occurring|every day|daily occurrence)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 165,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 28.07,
+        "rawScore": 28.07,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.37,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 2,
+          "reach": 0,
+          "reversibility": 4,
+          "containment": 0,
+          "recurrence": 4,
+          "vulnerability": 0
+        }
+      }
+    },
+    "672b20186346e4e34493": {
+      "storyId": "672b20186346e4e34493",
+      "url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+      "title": "Microsoft boss reveals his 15 AI predictions for next year",
+      "source": "Sky News AI",
+      "published": "2026-12-31T03:14:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "573b284ad46bab894d4b3dfd",
+      "bodyFingerprint": "b437adc21f359a7af9053f66",
+      "bodyCharacterCount": 228,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2026-12-31T11:03:16.821Z",
+      "assessment": {
+        "centralEvent": "Microsoft boss reveals his 15 AI predictions for next year",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "2b9db2dfdefcc8c62d59": {
+      "storyId": "2b9db2dfdefcc8c62d59",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast",
+      "title": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
+      "source": "The Guardian AI",
+      "published": "2026-12-31T03:00:38.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "52ae2d53b29ff41fb00f99f8",
+      "bodyFingerprint": "2abe14ccbb6609f96cb253b5",
+      "bodyCharacterCount": 987,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-31T11:03:16.864Z",
+      "assessment": {
+        "centralEvent": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 13,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "d16bb186baa273d006d4": {
+      "storyId": "d16bb186baa273d006d4",
+      "url": "https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast",
+      "title": "Best of 2026: Michael Pollan on why AI will never be conscious – podcast",
+      "source": "The Guardian AI",
+      "published": "2026-12-31T05:00:41.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "cff82f2c7434ad7a4d2f3c3e",
+      "bodyFingerprint": "4af34916fc51825bab56dbb2",
+      "bodyCharacterCount": 1208,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-31T11:03:16.869Z",
+      "assessment": {
+        "centralEvent": "Best of 2026: Michael Pollan on why AI will never be conscious – podcast",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "In A World Appears: A Journey into Consciousness, Pollan goes in search of answers about what we know, and don’t know, about consciousness, and why it has proven such an elusive phenomenon.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 10,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "49438959ffed4a98ca58": {
+      "storyId": "49438959ffed4a98ca58",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+      "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+      "source": "The Guardian AI",
+      "published": "2026-12-31T06:00:42.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "33b15e207af6f1a42f101965",
+      "bodyFingerprint": "e1209a4e63a8992d2c6ce2af",
+      "bodyCharacterCount": 7282,
+      "evidenceScope": "article-body",
+      "assessedAt": "2026-12-31T11:03:16.894Z",
+      "assessment": {
+        "centralEvent": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 1,
+            "source": "summary",
+            "excerpt": "Others seem more realistic.",
+            "matchedRule": "/\\b(?:alleged|reportedly|appears?|seems?|unclear|unverified)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 86,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2026-12-31T02:47:01.534Z"
+  "updatedAt": "2026-12-31T11:03:16.894Z"
 }
