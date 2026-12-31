@@ -5,7 +5,7 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
   "formulaFingerprint": "5616a7325b811a3302fe",
   "timeZone": "America/Chicago",
   "weekStartsOn": "Monday",
-  "generatedAt": "2026-12-30T22:00:00.000Z",
+  "generatedAt": "2026-12-31T02:00:00.000Z",
   "daily": [
     {
       "period": "2026-12-30",
@@ -17,11 +17,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-30",
           "firstObservedAt": "2026-12-30T07:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 51.23
         },
         {
@@ -31,11 +31,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
           "peak": 51.15,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-30",
           "firstObservedAt": "2026-12-30T22:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 51.15
         },
         {
@@ -45,11 +45,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
           "peak": 50.68,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-30",
           "firstObservedAt": "2026-12-30T07:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 50.68
         },
         {
@@ -59,11 +59,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg",
           "peak": 50.27,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-30",
           "firstObservedAt": "2026-12-30T07:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 50.27
         },
         {
@@ -101,11 +101,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "TechCrunch AI",
           "image": "",
           "peak": 49.77,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-30",
           "firstObservedAt": "2026-12-30T07:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 49.77
         },
         {
@@ -115,11 +115,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "MIT News AI",
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
           "peak": 49.66,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-30",
           "firstObservedAt": "2026-12-30T07:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 49.66
         },
         {
@@ -129,11 +129,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "Rest of World AI",
           "image": "https://fastly.restofworld.org/uploads/2026/12/illo_ai_suicide_lawsuit_sketch.jpg?width=380&dpr=2&crop=16:9",
           "peak": 49.28,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-30",
           "firstObservedAt": "2026-12-30T07:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 49.28
         },
         {
@@ -143,11 +143,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "404 Media AI",
           "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
           "peak": 49.17,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-30",
           "firstObservedAt": "2026-12-30T07:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 49.17
         }
       ]
@@ -17868,11 +17868,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 9,
+          "observations": 10,
           "daysTracked": 3,
           "peakDate": "2026-12-28",
           "firstObservedAt": "2026-12-28T08:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 51.23
         },
         {
@@ -17882,11 +17882,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
           "peak": 51.15,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-30",
           "firstObservedAt": "2026-12-30T22:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 51.15
         },
         {
@@ -17896,11 +17896,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
           "peak": 50.68,
-          "observations": 5,
+          "observations": 6,
           "daysTracked": 2,
           "peakDate": "2026-12-29",
           "firstObservedAt": "2026-12-29T18:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 50.68
         },
         {
@@ -17924,11 +17924,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg",
           "peak": 50.27,
-          "observations": 7,
+          "observations": 8,
           "daysTracked": 3,
           "peakDate": "2026-12-28",
           "firstObservedAt": "2026-12-29T02:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 50.27
         },
         {
@@ -17980,11 +17980,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "TechCrunch AI",
           "image": "",
           "peak": 49.77,
-          "observations": 3,
+          "observations": 4,
           "daysTracked": 1,
           "peakDate": "2026-12-30",
           "firstObservedAt": "2026-12-30T07:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 49.77
         }
       ]
@@ -20695,11 +20695,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Markup AI",
           "image": "https://mrkp-static-production.themarkup.org/uploads/2026/07/040626_Nurses-AI_CS_MU_01-1200x628.jpg",
           "peak": 51.23,
-          "observations": 85,
+          "observations": 86,
           "daysTracked": 30,
           "peakDate": "2026-12-01",
           "firstObservedAt": "2026-12-01T19:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 51.23
         },
         {
@@ -20723,11 +20723,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "The Verge AI",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
           "peak": 51.15,
-          "observations": 1,
+          "observations": 2,
           "daysTracked": 1,
           "peakDate": "2026-12-30",
           "firstObservedAt": "2026-12-30T22:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 51.15
         },
         {
@@ -20737,11 +20737,11 @@ window.DAILY_DOOMSAYER_ARCHIVE = {
           "source": "WIRED AI",
           "image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
           "peak": 50.68,
-          "observations": 5,
+          "observations": 6,
           "daysTracked": 2,
           "peakDate": "2026-12-29",
           "firstObservedAt": "2026-12-29T18:00:00.000Z",
-          "lastObservedAt": "2026-12-30T22:00:00.000Z",
+          "lastObservedAt": "2026-12-31T02:00:00.000Z",
           "average": 50.68
         }
       ]
