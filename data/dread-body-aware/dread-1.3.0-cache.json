@@ -505397,8 +505397,952 @@
           "vulnerability": 0
         }
       }
+    },
+    "84992e71ae9fb1443ab5": {
+      "storyId": "84992e71ae9fb1443ab5",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "source": "The Verge AI",
+      "published": "2027-01-01T16:56:47.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "7ef25e8308fbf2339c560275",
+      "bodyFingerprint": "663b418e18a84bdfa77bd505",
+      "bodyCharacterCount": 4450,
+      "evidenceScope": "article-body",
+      "assessedAt": "2027-01-01T17:29:31.763Z",
+      "assessment": {
+        "centralEvent": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Emma Roth AI Anthropic News Security Tech Most Popular Most Popular Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas 2026’s biggest power play Nvidia funded an explosion of AI companies — now it might leave th",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 25,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 46.2,
+        "rawScore": 46.2,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "2603d688092f125e24d3": {
+      "storyId": "2603d688092f125e24d3",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+      "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+      "source": "The Guardian AI",
+      "published": "2027-01-01T15:00:23.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "82e9ec5c95426ff333afdc93",
+      "bodyFingerprint": "6ee41519bbc1b314c213495b",
+      "bodyCharacterCount": 18023,
+      "evidenceScope": "article-body",
+      "assessedAt": "2027-01-01T17:29:31.800Z",
+      "assessment": {
+        "centralEvent": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Doomer (n): Someone who believes unchecked AI development will lead to catastrophe including but not limited to human extinction or civilizational collapse, and argues it should be halted immediately (see also: (p)doom ).",
+            "matchedRule": "/\\b(?:global catastrophe|existential event|civilization(?:al)? collapse)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "In 2023, in the early days of the AI boom, one expert told me , “there’s no framework for how to survive” when AI takes all our jobs (see also: AGI ).",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026 Read more Nvidia (n): The single company, based in Silicon Valley, that controls roughly 75-94% of the GPU market – which explains why Donald Trump rushed to bail it",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "That means it can sometimes cheerfully advise you to glue cheese to a pizza or eat a single rock a day.",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 4 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 126,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 48.02,
+        "rawScore": 88.38,
+        "band": "ALARMING",
+        "requestedBand": "CATASTROPHIC",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.365,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "Catastrophic requires confirmed exceptional harm, widespread reach, and at least two extreme conditions.",
+          "The compound Dire conditions are also not established."
+        ],
+        "factors": {
+          "harm": 4,
+          "certainty": 4,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
+    },
+    "98b6b07c6ec551bdadcf": {
+      "storyId": "98b6b07c6ec551bdadcf",
+      "url": "https://www.inc.com/marcel-schwantes/ai-wont-fix-a-toxic-work-culture-heres-what-leaders-must-do-instead/91459416",
+      "title": "AI Could Make Toxic Workplace Cultures Even Worse. Here’s What Leaders Can Do",
+      "source": "Inc. AI",
+      "published": "2027-01-01T15:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "30599d06a2d92e1049e85824",
+      "bodyFingerprint": "f602c0456df2974ae52ffbc3",
+      "bodyCharacterCount": 37,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2027-01-01T17:29:31.805Z",
+      "assessment": {
+        "centralEvent": "AI Could Make Toxic Workplace Cultures Even Worse. Here’s What Leaders Can Do",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "acf4378e6ca041ae43ec": {
+      "storyId": "acf4378e6ca041ae43ec",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+      "title": "Inside the lobbying war over the US AI laws",
+      "source": "The Guardian AI",
+      "published": "2027-01-01T15:00:22.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a81cadf210ccaa2cd0339200",
+      "bodyFingerprint": "65742f3dcb269c5306a0c0e6",
+      "bodyCharacterCount": 18023,
+      "evidenceScope": "article-body",
+      "assessedAt": "2027-01-01T17:29:31.813Z",
+      "assessment": {
+        "centralEvent": "Inside the lobbying war over the US AI laws",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The bill proposed companion chatbot restrictions for those under-18 in California if a bot could foreseeably encourage self-harm, suicidal ideation, violence, substance abuse or disordered eating.",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "In 2025, the eight major tech and social media companies spent about $71m lobbying the federal government – the equivalent of about $330,000 for each day Congress was in session, according to Issue One, a non-profit focused on political ref",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "The White House says the US is leading the global AI race and seeks to maintain that dominance, and to do that, AI companies must be free to develop their models without the red tape of regulation.",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Her measure also would have blocked chatbots from offering unqualified mental health therapy, generating sexually explicit content, or prioritizing emotional validation over user safety.",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 2,
+            "source": "body",
+            "excerpt": "According to the Maine Democratic state representative Amy Kuhn, this means that instead of being pressured by one or two large corporations, lawmakers often find themselves hearing opposition from several local restaurants, arts organizati",
+            "matchedRule": "/\\b(?:multiple|several|two|three|four|five)\\b.*\\b(?:incidents?|attacks?|breaches?|cases?|organizations?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 5 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 108,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 49.34,
+        "rawScore": 49.34,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.485,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 4,
+          "reach": 4,
+          "reversibility": 0,
+          "containment": 1,
+          "recurrence": 2,
+          "vulnerability": 0
+        }
+      }
+    },
+    "c6b1fc2cceda0953bc89": {
+      "storyId": "c6b1fc2cceda0953bc89",
+      "url": "https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon",
+      "title": "Martin Rowson on new year 2027 – cartoon",
+      "source": "The Guardian AI",
+      "published": "2027-01-01T14:18:39.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "020d1268230fa4ec2757c2c6",
+      "bodyFingerprint": "abb17b487ff7a5c7b4371fd0",
+      "bodyCharacterCount": 337,
+      "evidenceScope": "article-body",
+      "assessedAt": "2027-01-01T17:29:31.823Z",
+      "assessment": {
+        "centralEvent": "Martin Rowson on new year 2027 – cartoon",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 2,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "75c77e50ae18f584946f": {
+      "storyId": "75c77e50ae18f584946f",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "source": "The Guardian AI",
+      "published": "2027-01-01T14:11:33.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "832de0f5ad730e1a9fc7808f",
+      "bodyFingerprint": "309fa342f9b5e58daa692574",
+      "bodyCharacterCount": 5357,
+      "evidenceScope": "article-body",
+      "assessedAt": "2027-01-01T17:29:31.830Z",
+      "assessment": {
+        "centralEvent": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "The law appears likely to pass in 2027, with analysis suggesting a second reading as early as April and the final reading two to four months later.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 25,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "a736deeef596fc8efe0b": {
+      "storyId": "a736deeef596fc8efe0b",
+      "url": "https://www.inc.com/connor-jewiss/this-is-the-year-apple-needs-to-make-1-big-change-with-its-software/91459828",
+      "title": "This Is the Year Apple Needs to Make 1 Big Change With Its Software",
+      "source": "Inc. AI",
+      "published": "2027-01-01T14:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "088d09afb301fff8f655590c",
+      "bodyFingerprint": "f53ed53c6cfcf3d9629e335d",
+      "bodyCharacterCount": 83,
+      "evidenceScope": "feed-only",
+      "assessedAt": "2027-01-01T17:29:31.833Z",
+      "assessment": {
+        "centralEvent": "This Is the Year Apple Needs to Make 1 Big Change With Its Software",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 3,
+          "evidenceScope": "feed-only"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "4c8547cb703ac29484a8": {
+      "storyId": "4c8547cb703ac29484a8",
+      "url": "https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources",
+      "title": "CT scans on asymptomatic patients are not the best use of resources | Letter",
+      "source": "The Guardian AI",
+      "published": "2027-01-01T16:13:51.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "b51df792d038060f079651c6",
+      "bodyFingerprint": "8ec211baafa1bdde86070d66",
+      "bodyCharacterCount": 2339,
+      "evidenceScope": "article-body",
+      "assessedAt": "2027-01-01T17:29:31.839Z",
+      "assessment": {
+        "centralEvent": "CT scans on asymptomatic patients are not the best use of resources | Letter",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Detection of ever subtler evidence of damage to blood vessels as the technology evolves will continue to pick up a wider and wider proportion of the population, leading us toward an inescapable fact: almost the entire adult population of th",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Admittedly this approach may impact on some individuals who never would have developed cardiovascular disease – but given that these interventions also reduce the risk of cancer (40% of cases are potentially preventable ) and improve mental",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 10,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 26.2,
+        "rawScore": 26.2,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.2,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 4,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "cf1b098d41075c2dbee8": {
+      "storyId": "cf1b098d41075c2dbee8",
+      "url": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+      "title": "Black Box: The Chatbots | The Line | Episode 5",
+      "source": "The Guardian AI",
+      "published": "2027-01-01T14:00:22.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "89e802488448cbe5ccf51e92",
+      "bodyFingerprint": "1e5e5adbb983fb5c4362b424",
+      "bodyCharacterCount": 449,
+      "evidenceScope": "article-body",
+      "assessedAt": "2027-01-01T17:29:31.844Z",
+      "assessment": {
+        "centralEvent": "Black Box: The Chatbots | The Line | Episode 5",
+        "confidence": "low",
+        "evidence": [],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "No phrase-context rule established material harmful consequences.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": false,
+          "routineOrProtective": false,
+          "segmentCount": 4,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5,
+        "rawScore": 5,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 0,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "739a2bee42024203329b": {
+      "storyId": "739a2bee42024203329b",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "title": "Meet the new tech laws of 2027",
+      "source": "The Verge AI",
+      "published": "2027-01-01T13:00:00.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a866ec519d8db5284309f779",
+      "bodyFingerprint": "0968e374aa17bc13b97b3b84",
+      "bodyCharacterCount": 8665,
+      "evidenceScope": "article-body",
+      "assessedAt": "2027-01-01T17:29:31.853Z",
+      "assessment": {
+        "centralEvent": "Meet the new tech laws of 2027",
+        "confidence": "low",
+        "evidence": [
+          {
+            "factor": "certainty",
+            "level": 4,
+            "source": "body",
+            "excerpt": "It cuts the requirement for mandatory risk management initiatives and annual impact assessments and now applies specifically to “automated decision-making technology” that uses personal data to “materially influence a consequential decision",
+            "matchedRule": "/\\b(?:\\d[\\d,.]*|dozens|hundreds|thousands|millions)\\b.*\\b(?:affected|exposed|lost|killed|injured|displaced|hours?|days?)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected.",
+          "Routine, beneficial, or protective context prevents risk language from becoming harm."
+        ],
+        "rationale": "Local context rules found 1 supported factor; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 43,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 5.25,
+        "rawScore": 5.25,
+        "band": "UNEASY",
+        "requestedBand": "UNEASY",
+        "effectiveBand": "UNEASY",
+        "supportIntensity": 0.05,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [
+          "No material harm anchors the story in Uneasy; contextual risk cannot raise its severity band."
+        ],
+        "factors": {
+          "harm": 0,
+          "certainty": 1,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "24f133e1bd314f2e7c78": {
+      "storyId": "24f133e1bd314f2e7c78",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+      "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+      "source": "The Guardian AI",
+      "published": "2027-01-01T12:00:19.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "3811053fa17248a0879bb8a4",
+      "bodyFingerprint": "ec154126a06272458a0721ce",
+      "bodyCharacterCount": 9246,
+      "evidenceScope": "article-body",
+      "assessedAt": "2027-01-01T17:29:31.862Z",
+      "assessment": {
+        "centralEvent": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“We have seen time and time again that OpenAI is a danger and the company is doing little to stop it,” JB McCuskey, West Virginia’s attorney general, said in October when he filed his suit.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "He said researchers can test how a chatbot may respond to questions about suicide or murder, but that’s different from what has been documented in the lawsuits: people using the chatbots for hours a day and months on end.",
+            "matchedRule": "/\\b(?:confirmed|documented|demonstrated|verified|observed|evidence shows)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 2 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 65,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.65,
+        "rawScore": 25.65,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.15,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 0,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "3a6165930d96738809de": {
+      "storyId": "3a6165930d96738809de",
+      "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "source": "The Guardian AI",
+      "published": "2027-01-01T12:00:19.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "1f17bca20018596226d3d2bc",
+      "bodyFingerprint": "25e07d30a471e63b21fcc4f2",
+      "bodyCharacterCount": 7761,
+      "evidenceScope": "article-body",
+      "assessedAt": "2027-01-01T17:29:31.866Z",
+      "assessment": {
+        "centralEvent": "US school group that educates children using AI prepares to open London branch",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Technology, however good, will never be able to replace the skill and judgment of a teacher.” skip past newsletter promotion after newsletter promotion Matt Wrack, the general secretary of the NASUWT teaching union, said: “In the race by pr",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 3,
+            "source": "body",
+            "excerpt": "A New York Times investigation based on internal school data found that many Alpha pupils were falling short of the company’s own ambitious learning targets.",
+            "matchedRule": "/\\b(?:investigation|researchers?|officials?|court|regulator)\\b.*\\b(?:found|concluded|reported|ruled)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 3,
+            "source": "body",
+            "excerpt": "“There are a lot of pretty decent educational apps out there but how many of them work at the scale of a national or regional education system?” Christodoulou said.",
+            "matchedRule": "/\\b(?:national|nationwide|systemic|regional|statewide|industry-wide)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 3 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 46,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 27.14,
+        "rawScore": 27.14,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.285,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 3,
+          "reach": 3,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "2f5662b0c3b1515ded1b": {
+      "storyId": "2f5662b0c3b1515ded1b",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+      "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+      "source": "The Guardian AI",
+      "published": "2027-01-01T11:00:17.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "a3300bd9051255a8b1ce9020",
+      "bodyFingerprint": "c432583149888b878d9fa839",
+      "bodyCharacterCount": 6442,
+      "evidenceScope": "article-body",
+      "assessedAt": "2027-01-01T17:29:31.872Z",
+      "assessment": {
+        "centralEvent": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 1,
+            "source": "body",
+            "excerpt": "“More consumers are comfortable buying used [devices] once they see clear quality standards and risk protection,” Gattner said, touting ReBuy’s warranty.",
+            "matchedRule": "/\\b(?:risk|warning|concern|vulnerability|flaw|danger|unsafe)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "summary",
+            "excerpt": "As a result, marketplaces for refurbished or used electronics reported rapid, huge growth in 2026.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "summary",
+            "excerpt": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other elec",
+            "matchedRule": "/\\b(?:billions of people|across the world|around the world)\\b/i"
+          }
+        ],
+        "constraints": [
+          "No realized or credibly imminent harmful consequence was detected."
+        ],
+        "rationale": "Local context rules found 3 supported factors; the story remains speculative or preventive.",
+        "diagnostics": {
+          "realized": false,
+          "speculative": true,
+          "routineOrProtective": false,
+          "segmentCount": 46,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 25.05,
+        "rawScore": 25.05,
+        "band": "OMINOUS",
+        "requestedBand": "OMINOUS",
+        "effectiveBand": "OMINOUS",
+        "supportIntensity": 0.095,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 1,
+          "certainty": 1,
+          "reach": 1,
+          "reversibility": 0,
+          "containment": 0,
+          "recurrence": 0,
+          "vulnerability": 0
+        }
+      }
+    },
+    "2e1d2af3602328b64420": {
+      "storyId": "2e1d2af3602328b64420",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "source": "Ars Technica AI",
+      "published": "2027-01-01T12:00:59.000Z",
+      "version": "1.3.0",
+      "formulaVersion": "1.3.0-body-context.1",
+      "formulaFingerprint": "5616a7325b811a3302fe",
+      "analyzerVersion": "1.3.0-context-rules.1",
+      "inputFingerprint": "5ee228c8d9ab5d65389fb082",
+      "bodyFingerprint": "ec6a5f6fd8e2bcd2789f1d06",
+      "bodyCharacterCount": 16043,
+      "evidenceScope": "article-body",
+      "assessedAt": "2027-01-01T17:29:32.003Z",
+      "assessment": {
+        "centralEvent": "Physical AI’s big year came with warning signs of a possible slowdown",
+        "confidence": "high",
+        "evidence": [
+          {
+            "factor": "harm",
+            "level": 2,
+            "source": "body",
+            "excerpt": "Physical AI has also taken the form of drone boats or submersibles traversing the world’s oceans and shipping chokepoints, wheeled or tracked robots trundling across war-scarred battlefields, quadcopters doing surveillance and attack missio",
+            "matchedRule": "/\\b(?:harassment|abuse|fraud|scam|deepfake|surveillance|privacy violation)\\b/i"
+          },
+          {
+            "factor": "certainty",
+            "level": 2,
+            "source": "body",
+            "excerpt": "An analysis of the Spinal Tap curse 4.",
+            "matchedRule": "/\\b(?:reported|according to|study|analysis|researchers? say|experts? say)\\b/i"
+          },
+          {
+            "factor": "reach",
+            "level": 4,
+            "source": "body",
+            "excerpt": "When Ars attended the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) in Pittsburgh from September 27 through October 1, 2026, one of the most well-attended panels was a plenary debate about whether robots should ",
+            "matchedRule": "/\\b(?:global|worldwide|international|across countries|multiple countries)\\b/i"
+          },
+          {
+            "factor": "reversibility",
+            "level": 4,
+            "source": "body",
+            "excerpt": "Do drummers face higher death risk?",
+            "matchedRule": "/\\b(?:irreversible|permanent|cannot be undone|mass casualties|deaths?|fatalities)\\b/i"
+          },
+          {
+            "factor": "containment",
+            "level": 1,
+            "source": "body",
+            "excerpt": "Physical AI has also taken the form of drone boats or submersibles traversing the world’s oceans and shipping chokepoints, wheeled or tracked robots trundling across war-scarred battlefields, quadcopters doing surveillance and attack missio",
+            "matchedRule": "/\\b(?:patched|fixed|blocked|stopped|fully contained|prevented|shut down)\\b/i"
+          },
+          {
+            "factor": "recurrence",
+            "level": 1,
+            "source": "body",
+            "excerpt": "These limitations help explain why many drones and robots deployed on battlefields still rely on remote control by human operators, and why most industrial robotic arms and other factory robots still follow preprogrammed rules and routines ",
+            "matchedRule": "/\\b(?:single|isolated|one-time|one incident|first reported)\\b/i"
+          }
+        ],
+        "constraints": [],
+        "rationale": "Local context rules found 6 supported factors; realized consequences are present.",
+        "diagnostics": {
+          "realized": true,
+          "speculative": true,
+          "routineOrProtective": true,
+          "segmentCount": 94,
+          "evidenceScope": "article-body"
+        }
+      },
+      "score": {
+        "value": 49.55,
+        "rawScore": 49.55,
+        "band": "ALARMING",
+        "requestedBand": "ALARMING",
+        "effectiveBand": "ALARMING",
+        "supportIntensity": 0.505,
+        "direEligible": false,
+        "catastrophicEligible": false,
+        "constraints": [],
+        "factors": {
+          "harm": 2,
+          "certainty": 2,
+          "reach": 4,
+          "reversibility": 4,
+          "containment": 1,
+          "recurrence": 1,
+          "vulnerability": 0
+        }
+      }
     }
   },
   "formulaFingerprint": "5616a7325b811a3302fe",
-  "updatedAt": "2027-01-01T08:26:59.494Z"
+  "updatedAt": "2027-01-01T17:29:32.003Z"
 }
